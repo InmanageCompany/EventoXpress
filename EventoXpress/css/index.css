@@ -1,0 +1,63 @@
+*{
+    box-sizing: border-box;
+}
+
+h1{font-size: 3,5em;    color: white;}
+h2{font-size: 2,5em;    color: white;}
+h3{font-size: 1,5em;    color: white;}
+p{font-size: 1,25em;    color: white;}
+
+body{
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background-color: black;
+}
+
+button{
+    font-size: 1.5em;
+    font-weight: 100;
+    padding: 10px 50px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255);
+    color: white;
+    background-color: black;
+}
+
+button:hover{ 
+    color: rgb(185, 184, 184);
+}
+
+button#apar{
+    font-size: 1.5em;
+    font-weight: 100;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255);
+    color: white;
+    background-color: rgb(15, 15, 15);
+}
+
+button#apar:hover{
+    color: rgb(185, 184, 184);
+}
+
+
+div.apartados{
+    padding: 50px 50px;
+    border-radius: 75px;
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(15, 15, 15);
+}
+
+
+div.container{
+    max-width: 1000px;
+    margin: auto;
+}
+
+nav{
+    font-weight: bold;
+    padding: 5px 5px;
+    border-radius: 20px;
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(15, 15, 15);
+}
