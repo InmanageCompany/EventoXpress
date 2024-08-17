@@ -7,7 +7,8 @@
   <title> home </title>
 
   <link rel="icon" type="image/x-icon" href="" />
-  <link rel="stylesheet" href="<?php echo APP_URL ?>views/css/style.css">
+  <link rel="stylesheet" href="views/css/style.css">
+  <!-- <link rel="stylesheet" href="<?php echo APP_URL ?>views/css/style.css"> -->
 </head>
 
 <body>
