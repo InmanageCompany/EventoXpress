@@ -7,6 +7,8 @@
   <title> home </title>
 
   <link rel="icon" type="image/x-icon" href="" />
+  <!-- <link rel="stylesheet" href="views/css/style.css"> -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="<?php echo APP_URL ?>views/css/style.css">
 </head>
 
@@ -39,36 +41,44 @@
     <?php include_once "views/" . ('../' . ($view ?? "home.php")); ?>
   </div>
 
+  <footer class="ayuda">
 
-  <footer>
-    <section id="footer">
-      <div class="container">
-        <div id="fooizq">
-          <img src="" alt="" id="logo">
-          <h2 id="fooevent"> EVENTOXPRESS </h2>
-          <p> eleginos para poder tener la mejor experiencia en el lugar de tus sueños </p>
-          <img src="" alt="" class="redes">
-          <img src="" alt="" class="redes">
-          <img src="" alt="" class="redes">
-        </div>
+        <img src="views/assets/logop.png" alt="logop" width="65" height="65">  <h2 class="eventoxpress">EVENTOXPRESS</h2>
 
-        <div id="foomed">
-          <p> Conocenos </p> <br>
-          <p> Desarroladores </p> <br>
-          <p> Contacto </p> <br>
-          <p> Terminos y Politica de Privacidad </p> <br>
-        </div>
+        <p class="oracion">Eleginos para poder tener la mejor experiencia en <br> el lugar de tus sueños.</p>
 
-        <div id="fooder">
-          <p id="sub"> Suscribite para recibir novedades, descuentos y adelantos </p>
-          <input type="text" value="Ingresar email           Suscribe">
-          <p> &copy; 2024 Todos los derechos reservados: EventoXpress®</p>
-
+        <div class="social">
+            <a href="#" style="color: #fff; text-decoration: none;">FB</a>
+            <a href="#" class="social2">TW</a>
+            <a href="#" class="social2">IG</a>
 
         </div>
-      </div>
-    </section>
-  </footer>
+
+        <div class="info">
+            <ul>
+                <a href="#" class="info2">Conócenos</a>
+                <br>
+                <a href="#" class="info2">Desarrolladores</a>
+                <br>
+                <a href="#" class="info2">Contacto</a>
+                <br>
+                <a href="#" class="info2">Términos y Política de Privacidad</a>
+            </ul>
+        </div>
+
+        <div class="suscripcion">
+            <p>Suscribite para recibir novedades, descuentos y adelantos.</p>
+            <div class="suscribite">
+                <input type="email" placeholder="Ingresar Email">
+                <button>SUBSCRIBE</button>
+            </div>
+        </div>
+
+        <div class="priv">
+            <p>© 2024 Todos los derechos reservados: EventoXpress®</p>
+        </div>
+        
+    </footer>
 
 </body>
 
