@@ -13,15 +13,47 @@
 
 <body>
   <header>
-    <div class="container">
-      <nav>
-        <p class="logo"> EVENTOXPRESS </p>
-        <!--logo> <a id="imglogo" href="#page-top"><img src="assets/img/OIG.GvTDE.jpg" alt="..." /></a>-->
-        <a href="<?php echo APP_URL ?>events/create.php"> cargar evento</a>
-        <a href="#"> p </a>
-        <a href="#"> t </a>
-      </nav>
-    </div>
+      <div class="container">
+        <nav>
+          <p class="logo"><img src=""> EVENTOXPRESS </p>
+          <div class="search-conteinar"> 
+            <input type="text" placeholder="buscar lugares">
+            <button class="search-button">
+             🔍
+           </button>
+          </div>
+      <!-- Menú de texto "..." -->
+          <div class="menu-icon" onclick="toggleMenu()">
+          <img src="<?php echo '/views/img/menu-icon.jpg'; ?>" alt="MENÜ">
+          </div>
+
+          <script>       
+           document.addEventListener('click', function(event) {
+            const menu = document.querySelector('.dropdown-menu');
+            const menuIcon = document.querySelector('.menu-icon');
+
+            // Verifica si el clic ocurrió dentro del menú o en el ícono del menú
+            if (!menu.contains(event.target) && !menuIcon.contains(event.target)) {
+              menu.style.display = 'none'; // Cierra el menú si se hace clic fuera
+            }
+            });
+
+          function toggleMenu() {
+            const menu = document.querySelector('.dropdown-menu');
+            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+          }
+
+        
+          </script>
+          <!-- Menú desplegable -->
+          <div class="dropdown-menu">
+            <a href="#">Cargar Evento</a>
+            <a href="#">Presenciar</a>
+            <a href="#">Streaming</a>
+            <a href="#">Boleterías</a>
+          </div>
+        </nav>
+      </div>
   </header>
       
   <section id="hero">

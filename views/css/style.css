@@ -18,8 +18,8 @@ button{
     font-weight: 100;
     padding: 10px 50px;
     border-radius: 20px;
-    border: 1px solid rgba(255,255,255);
-    color: white;
+    border: 1px solid rgb(0, 0, 0);
+    color: rgb(163, 141, 141);
     background-color: black;
 }
 
@@ -51,13 +51,97 @@ div.apartados{
 
 div.container{
     max-width: 1000px;
-    margin: auto;
+    margin: 0 auto;
+    background: black;
+    padding: 10px 0;
+    
 }
 
-nav{
+ /* empieza acá???*/
+nav { 
     font-weight: bold;
-    padding: 5px 5px;
-    border-radius: 20px;
-    border: 3px solid rgb(99, 98, 98);
-    background-color: rgb(15, 15, 15);
+    display: flex;
+    justify-content: space-between; /* Distribuye el espacio entre los elementos */
+    align-items: center; /* Centra verticalmente los elementos */
+    background-color: rgb(13,13, 13);
+    padding: 10px 10px;
+    border-radius: 25px;
+    border: 1px solid rgb(32, 32, 32);
+    margin: 2%;
+}           
+nav .logo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    flex-basis: 20%;
+    text-align: left;
+}            
+.search-conteinar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1; /* O ajusta según sea necesario */
+    max-width: 600px; /* Puedes ajustar este valor para hacerlo más largo */
+    margin: 0 20px; /* Centra el contenedor */
+  }
+  .search-conteinar input {
+
+    width: 100%;
+    padding: 10px 20px;
+    border: 1px solid rgb(13, 13, 13);
+    border-radius: 20px 0 0 20px; /* Borde redondeado a la izquierda */
+    background-color: rgb(17, 17, 17); /* Fondo negro */
+    color: rgb(112, 112, 112); /* Texto blanco */
+    font-size: 15.9px;
+  }
+  
+  /* Estilo del texto del placeholder */
+  .search-conteinar input::placeholder {
+    color: rgb(31, 31, 31); /* Color gris claro para el texto del placeholder */
+  }
+
+.search-button {
+  padding: 10px;
+  border: 1px solid rgb(13, 13, 13);
+  border-radius: 0 20px 20px 0; /* Borde redondeado a la derecha */
+  background-color: rgb(13, 13, 13); /* Fondo negro */
+  color: white;
+  cursor: pointer;
+  font-size: 13.5px;
 }
+/* Icono de menú "..." */
+.menu-icon img {
+  width: 30px; /* Ajusta según el tamaño que desees */
+  height: auto;
+  cursor: pointer;
+}
+/* Menú desplegable oculto por defecto */
+.dropdown-menu {
+  display: none; /* Oculto inicialmente */
+  position: absolute;
+  top: 60px; /* Ajusta según el diseño */
+  right: 20px; /* Alineado a la derecha del menú */
+  background-color: rgba(255, 255, 255, 0.8); /* Fondo gris transparente */
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0px 8px 16px rgba(255, 255, 255, 0.2); /* Sombra */
+}
+
+/* Estilos para los enlaces dentro del menú */
+.dropdown-menu a {
+  display: block;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.dropdown-menu a:hover {
+  background-color: rgba(200, 200, 200, 0.3); /* Fondo más claro al pasar el mouse */
+}
+/* hasta acá el haeder */
+
+/* seccion id hero */
