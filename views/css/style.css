@@ -166,3 +166,108 @@ footer{
     transform: translate(865px, -325px);
 }
 
+
+/*Registro*/
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #000;
+    color: #fff;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #131313; /* Color de fondo de la barra de navegación */
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 20px auto; /* Centra horizontalmente */
+    border: 1px solid #333; /* Borde alrededor de la barra de navegación */
+    width: 1200px; /* Ancho de la barra de navegación */
+    height: 25px; /* Alto de la barra de navegación */
+}
+
+.logo {
+    color: #fff; /* Color del texto del logo */
+    font-weight: bold; /*negrita*/
+    transform: translate(5px, 0px);
+}
+
+.menu-icon {
+    color: #fff; /* Color del ícono del menú */
+    font-size: 22px;
+    cursor: pointer;
+    transform: translate(-7px, -2px); /*El 1ro va para la derecha o izq y el 2do va abajo o arriba*/
+}
+
+.eventoxpress h1 {
+    font-size: 35px;
+    transform: translate(0px, -5px);
+}
+
+
+.registrate {
+    background-color: #131313;
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+    transform: translate(450px, 25px);
+}
+
+
+.eventoxpress p {
+    font-size: 14px;
+    color: #fff;
+    transform: translate(0px, -10px);
+}
+
+.eventoxpress {
+    text-align: center;
+    position: relative;
+}
+
+form input, form select {
+    width: 360px;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background-color: #131313;
+    border: 1px solid #404040;
+    color: #fff;
+    font-size: 14px;
+}
+
+form select {
+    width: 380px;
+    height: 40px;
+    color: #fff;
+    border: 1px solid #404040;
+    background-color: #131313;
+    padding-left: 7px;
+}
+
+form input::placeholder {
+    color: #fff;
+}
+
+button {
+    width: 110px;
+    padding: 10px;
+    margin: 20px 0 10px 0;
+    background-color: #131313;
+    border: none;
+    border: 1px solid #404040;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 10px 0; /* Espacio entre campos, ajusta este valor según lo necesites */
+}
+
+.estas {
+    font-size: 14px;
+}

@@ -1,3 +1,15 @@
+<section id="hero">
+    <div class="container">
+      <h1> HACEMOS REALIDAD TU <br> EVENTO SOÑADO</h1>
+      <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil earum sequi quos quis harum ipsam quo fugit illum itaque. Reprehenderit aliquid dolore quam quibusdam voluptatum nemo ex mollitia autem facilis!</p>
+      <div id="imgcontainerhero"></div>
+      <form action="">
+        <button> Registrarse </button>
+        <button> Iniciar Sesion</button>
+      </form>
+    </div>
+  </section>
+
 <section id="Salones">
     <div class="container">
 
