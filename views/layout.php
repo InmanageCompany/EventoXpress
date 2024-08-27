@@ -10,6 +10,7 @@
   <!-- <link rel="stylesheet" href="views/css/style.css"> -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="<?php echo APP_URL ?>views/css/style.css">
+  <script src="views/js/java.js"></script>
 </head>
 
 <body>
@@ -19,8 +20,14 @@
         <p class="logo"> EVENTOXPRESS </p>
         <!--logo> <a id="imglogo" href="#page-top"><img src="assets/img/OIG.GvTDE.jpg" alt="..." /></a>-->
         <a href="<?php echo APP_URL ?>./registro.php"> cargar evento</a>
-        <a href="#"> p </a>
-        <a href="#"> t </a>
+        <div class="dropdown">
+          <img src="#" alt="Button_img" class="dropbtn">
+          <div class="dropdown-content">
+           <a href="#"> Presencial</a>
+           <a href="#"> Streaming</a>
+          </div>
+       </div>
+
       </nav>
     </div>
   </header>

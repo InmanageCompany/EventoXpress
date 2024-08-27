@@ -11,5 +11,5 @@ if (isset($_POST['name']) && isset($_POST['age'])) {
 
 //si no hay post muestro la vista de create
 
-$view = "events/create.php";
-require_once "../views/layout.php";
+$view = "events/prueba.php";
+require_once "views/events/prueba.php";
