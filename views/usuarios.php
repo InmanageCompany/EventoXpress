@@ -1,7 +1,7 @@
 <?php
+// Itera sobre cada usuario en el array $usuarios
 foreach ($usuarios as $usuario) {
-?>
-    <h1><?php echo $usuario['nombre'] ?></h1>
-<?php
+    // Muestra el nombre de cada usuario dentro de un elemento <h1>
+    echo "<h1>" . htmlspecialchars($usuario['nombre']) . "</h1>";
 }
 ?>

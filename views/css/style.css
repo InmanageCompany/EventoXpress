@@ -1,60 +1,79 @@
-*{  /* para que todos tengan como su propio espacio*/
+/* General */
+* {
     box-sizing: border-box;
 }
 
-h1{font-size: 3,5em;    color: white;} /* configuracion de la letra*/
-h2{font-size: 2,5em;    color: white;}
-h3{font-size: 1,5em;    color: white;}
-p{font-size: 1,25em;    color: white;}
-
-body{
-    font-family: 'Inter', sans-serif; /* tipo de letra dentro del body*/
+body {
+    font-family: 'Inter', sans-serif;
     margin: 0;
-    background-color: black; /*color de la letra dentro del body*/
+    background-color: black;
 }
 
-button{
+/* Tipografía */
+/* 
+h1, h2, h3, p {
+    color: white;
+}
+    */
+h1 {
+    font-size: 3.5em;
+    color: white;
+}
+
+h2 {
+    font-size: 2.5em;
+    color: white;
+}
+
+h3 {
+    font-size: 1.5em;
+    color: white;
+}
+
+p {
+    font-size: 1.25em;
+    color: white;
+}
+
+/* Botones */
+button {
     font-size: 1.5em;
     font-weight: 100;
     padding: 10px 50px;
-    border-radius: 20px; /* capacidad para que el borde sea menos cuadrado*/
-    border: 1px solid rgba(255,255,255); /* color del borde*/
-    color: white; /* color de la letra dentro del boton*/
-    background-color: black; /* color del interior del borde*/
-}
-
-button:hover{ 
-    color: rgb(185, 184, 184); /* color de la letra al momento de pasar el mouse encima*/
-}
-
-button#apar{
-    font-size: 1.5em; /*tamaño de la letra dentro del boton*/
-    font-weight: 100; /* ancho del boton */
     border-radius: 20px;
-    border: 1px solid rgba(255,255,255);
+    border: 1px solid rgba(255, 255, 255);
     color: white;
+    background-color: black;
+    cursor: pointer;
+}
+
+button:hover {
+    color: rgb(185, 184, 184);
+}
+
+button#apar {
     background-color: rgb(15, 15, 15);
 }
 
-button#apar:hover{
-    color: rgb(185, 184, 184); /* color de la letra al momento de pasar el mouse encima*/
+button#apar:hover {
+    color: rgb(185, 184, 184);
 }
 
+/* Contenedores */
+div.container {
+    max-width: 1000px;
+    margin: auto;
+}
 
-div.apartados{
-    padding: 50px 50px; /* espacio interior */
+div.apartados {
+    padding: 50px 50px;
     border-radius: 75px;
     border: 3px solid rgb(99, 98, 98);
     background-color: rgb(15, 15, 15);
 }
 
-
-div.container{
-    max-width: 1000px;
-    margin: auto;
-}
-
-nav{
+/* Navegación */
+nav {
     font-weight: bold;
     padding: 5px 5px;
     border-radius: 20px;
@@ -62,33 +81,32 @@ nav{
     background-color: rgb(15, 15, 15);
 }
 
-footer{
+/* Footer */
+footer {
     background-color: #111111;
-    font-family: 'Inter', sans-serif;
-    margin: 0;
-    padding: 0;
-    height: 280px; 
+    height: 280px;
 }
 
-.ayuda img{
+/* Estilos específicos */
+.ayuda img {
     margin-right: 10px;
-    transform: translate(35px, 32px); /* Mueve el texto 50px a la derecha y 20px hacia abajo */
+    transform: translate(35px, 32px);
 }
 
-.eventoxpress{
+.eventoxpress {
     color: #f0f0f0;
     font-size: 32px;
     font-weight: bold;
-    transform: translate(110px, -50px); /* Mueve el texto 50px a la derecha y 20px hacia abajo */
+    transform: translate(110px, -50px);
 }
 
-.oracion{
+.oracion {
     color: #fff;
     font-size: 15px;
     transform: translate(40px, -40px);
 }
 
-.social{
+.social {
     font-size: 20px;
     color: #fff;
     font-weight: bold;
@@ -97,23 +115,22 @@ footer{
     transform: translate(40px);
 }
 
-.social2{
+.social2 {
     color: #fff;
     text-decoration: none;
     margin-left: 30px;
 }
 
-
-.info{
-    font-size: 20;
+.info {
+    font-size: 20px;
     color: #fff;
     display: flex;
-    justify-content: center; /* Centra horizontalmente */
-    align-items: center; /* Centra verticalmente */
+    justify-content: center;
+    align-items: center;
     transform: translate(-50px, -190px);
 }
 
-.info2{
+.info2 {
     display: block;
     margin-bottom: -8px;
     color: #fff;
@@ -121,24 +138,23 @@ footer{
     font-size: 15px;
 }
 
-.suscripcion p{
+.suscripcion p {
     font-weight: bold;
     margin-left: 15px;
     color: #fff;
-    transform: translate(850px, -325px);
+    transform: translate(865px, -325px);
     font-size: 15px;
 }
 
-.suscripcion input{
+.suscripcion input {
     background-color: #111111;
     padding: 30px 30px;
     transform: translate(865px, -325px);
     font-size: 15px;
 }
 
-.suscripcion ::placeholder{
+.suscripcion ::placeholder {
     transform: translate(-80px);
-
 }
 
 .suscribite input[type="email"] {
@@ -148,7 +164,7 @@ footer{
     padding: 13px 100px;
 }
 
-.suscripcion button{
+.suscripcion button {
     justify-content: space-between;
     padding: 10px 18px;
     transform: translate(730px, -325px);
@@ -157,57 +173,45 @@ footer{
     border-radius: 8px;
     background-color: #f0f0f0;
     color: #111111;
-
 }
 
-.priv p{
+.priv p {
     color: #fff;
     font-size: 15px;
     transform: translate(865px, -325px);
 }
 
-
-/*Registro*/
-
-body {
-    font-family: 'Inter', sans-serif;
-    background-color: #000;
-    color: #fff;
-    justify-content: center;
-    align-items: center;
-}
-
+/* Registro */
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #131313; /* Color de fondo de la barra de navegación */
+    background-color: #131313;
     padding: 10px 20px;
     border-radius: 10px;
-    margin: 20px auto; /* Centra horizontalmente */
-    border: 1px solid #333; /* Borde alrededor de la barra de navegación */
-    width: 1200px; /* Ancho de la barra de navegación */
-    height: 25px; /* Alto de la barra de navegación */
+    margin: 20px auto;
+    border: 1px solid #333;
+    width: 1200px;
+    height: 25px;
 }
 
 .logo {
-    color: #fff; /* Color del texto del logo */
-    font-weight: bold; /*negrita*/
+    color: #fff;
+    font-weight: bold;
     transform: translate(5px, 0px);
 }
 
 .menu-icon {
-    color: #fff; /* Color del ícono del menú */
+    color: #fff;
     font-size: 22px;
     cursor: pointer;
-    transform: translate(-7px, -2px); /*El 1ro va para la derecha o izq y el 2do va abajo o arriba*/
+    transform: translate(-7px, -2px);
 }
 
 .eventoxpress h1 {
     font-size: 35px;
     transform: translate(0px, -5px);
 }
-
 
 .registrate {
     background-color: #131313;
@@ -217,19 +221,14 @@ body {
     transform: translate(450px, 25px);
 }
 
-
 .eventoxpress p {
     font-size: 14px;
     color: #fff;
     transform: translate(0px, -10px);
 }
 
-.eventoxpress {
-    text-align: center;
-    position: relative;
-}
-
-form input, form select {
+form input,
+form select {
     width: 360px;
     padding: 10px;
     margin: 10px 0;
@@ -244,58 +243,35 @@ form input, form select {
 form select {
     width: 380px;
     height: 40px;
-    color: #fff;
-    border: 1px solid #404040;
-    background-color: #131313;
     padding-left: 7px;
 }
 
+/* Placeholder dentro del input */
 form input::placeholder {
     color: #fff;
 }
 
-button {
-    width: 110px;
-    padding: 10px;
-    margin: 20px 0 10px 0;
-    background-color: #131313;
-    border: none;
-    border: 1px solid #404040;
-    border-radius: 5px;
-    color: #fff;
-    font-size: 14px;
-    cursor: pointer;
-    margin: 10px 0; /* Espacio entre campos, ajusta este valor según lo necesites */
-}
-
-.estas {
-    font-size: 14px;
-}
-
-/* Estilo del botón imagen */
+/* Menú desplegable */
 .dropbtn {
-    width: 50px; /* Ajusta el tamaño de la imagen */
+    width: 50px;
     height: auto;
     cursor: pointer;
 }
 
-/* Contenedor del menú desplegable */
 .dropdown {
     position: relative;
     display: inline-block;
 }
 
-/* Estilos para las opciones del menú */
 .dropdown-content {
     display: none;
     position: absolute;
     background-color: #080808;
     min-width: 160px;
-    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
     z-index: 1;
 }
 
-/* Estilo de los enlaces dentro del menú */
 .dropdown-content a {
     color: rgb(255, 255, 255);
     padding: 12px 16px;
@@ -303,12 +279,10 @@ button {
     display: block;
 }
 
-/* Estilo para el hover de los enlaces */
 .dropdown-content a:hover {
     background-color: #f1f1f1;
 }
 
-/* Mostrar el menú cuando se activa la clase 'show' */
 .show {
     display: block;
 }
