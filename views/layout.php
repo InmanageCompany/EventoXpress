@@ -2,106 +2,72 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> home </title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
 
-  <link rel="icon" type="image/x-icon" href="" />
-  <link rel="stylesheet" href="views/css/style.css">
-  <!-- <link rel="stylesheet" href="<?php echo APP_URL ?>views/css/style.css"> -->
+    <link rel="icon" type="image/x-icon" href="" />
+    <!-- <link rel="stylesheet" href="views/css/style.css"> -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="<?php echo APP_URL ?>views/css/style.css">
+    <script src="views/js/java.js"></script>
 </head>
 
 <body>
-  <header>
-      <div class="container">
-        <nav>
-          <p class="logo"><img src=""> EVENTOXPRESS </p>
-          <div class="search-conteinar"> 
-            <input type="text" placeholder="buscar lugares">
-            <button class="search-button">
-             🔍
-           </button>
-          </div>
-      <!-- Menú de texto "..." -->
-          <div class="menu-icon" onclick="toggleMenu()">
-          <img src="<?php echo '/views/img/menu-icon.jpg'; ?>" alt="MENÜ">
-          </div>
+    <header>
+        <div class="container">
+            <nav>
+                <p class="logo">EVENTOXPRESS</p>
+                <!-- logo> <a id="imglogo" href="#page-top"><img src="assets/img/OIG.GvTDE.jpg" alt="..." /></a> -->
+                <a href="<?php echo APP_URL ?>./registro.php">Cargar evento</a>
+                <div class="dropdown">
+                    <img src="#" alt="Button_img" class="dropbtn">
+                    <div class="dropdown-content">
+                        <a href="#">Presencial</a>
+                        <a href="#">Streaming</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
 
-          <script>       
-           document.addEventListener('click', function(event) {
-            const menu = document.querySelector('.dropdown-menu');
-            const menuIcon = document.querySelector('.menu-icon');
-
-            // Verifica si el clic ocurrió dentro del menú o en el ícono del menú
-            if (!menu.contains(event.target) && !menuIcon.contains(event.target)) {
-              menu.style.display = 'none'; // Cierra el menú si se hace clic fuera
-            }
-            });
-
-          function toggleMenu() {
-            const menu = document.querySelector('.dropdown-menu');
-            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
-          }
-
-        
-          </script>
-          <!-- Menú desplegable -->
-          <div class="dropdown-menu">
-            <a href="#">Cargar Evento</a>
-            <a href="#">Presenciar</a>
-            <a href="#">Streaming</a>
-            <a href="#">Boleterías</a>
-          </div>
-        </nav>
-      </div>
-  </header>
-      
-  <section id="hero">
-    <div class="container">
-      <h1> HACEMOS REALIDAD TU <br> EVENTO SOÑADO</h1>
-      <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil earum sequi quos quis harum ipsam quo fugit illum itaque. Reprehenderit aliquid dolore quam quibusdam voluptatum nemo ex mollitia autem facilis!</p>
-      <div id="imgcontainerhero"></div>
-      <form action="">
-        <button> Registrarse </button>
-        <button> Iniciar Sesion</button>
-      </form>
+    <div id="contenidoprincipal">
+        <?php include_once "views/" . ('../' . ($view ?? "home.php")); ?>
     </div>
-  </section>
 
-  <div id="contenidoprincipal">
-    <?php include_once "views/" . ('../' . ($view ?? "home.php")); ?>
-  </div>
+    <footer class="ayuda">
+        <img src="views/assets/logop.png" alt="logop" width="65" height="65">
+        <h2 class="eventoxpress">EVENTOXPRESS</h2>
 
+        <p class="oracion">Eleginos para poder tener la mejor experiencia en <br> el lugar de tus sueños.</p>
 
-  <footer>
-    <section id="footer">
-      <div class="container">
-        <div id="fooizq">
-          <img src="" alt="" id="logo">
-          <h2 id="fooevent"> EVENTOXPRESS </h2>
-          <p> eleginos para poder tener la mejor experiencia en el lugar de tus sueños </p>
-          <img src="" alt="" class="redes">
-          <img src="" alt="" class="redes">
-          <img src="" alt="" class="redes">
+        <div class="social">
+            <a href="#" style="color: #fff; text-decoration: none;">FB</a>
+            <a href="#" class="social2">TW</a>
+            <a href="#" class="social2">IG</a>
         </div>
 
-        <div id="foomed">
-          <p> Conocenos </p> <br>
-          <p> Desarroladores </p> <br>
-          <p> Contacto </p> <br>
-          <p> Terminos y Politica de Privacidad </p> <br>
+        <div class="info">
+            <ul>
+                <li><a href="#" class="info2">Conócenos</a></li>
+                <li><a href="#" class="info2">Desarrolladores</a></li>
+                <li><a href="#" class="info2">Contacto</a></li>
+                <li><a href="#" class="info2">Términos y Política de Privacidad</a></li>
+            </ul>
         </div>
 
-        <div id="fooder">
-          <p id="sub"> Suscribite para recibir novedades, descuentos y adelantos </p>
-          <input type="text" value="Ingresar email           Suscribe">
-          <p> &copy; 2024 Todos los derechos reservados: EventoXpress®</p>
-
-
+        <div class="suscripcion">
+            <p>Suscribite para recibir novedades, descuentos y adelantos.</p>
+            <div class="suscribite">
+                <input type="email" placeholder="Ingresar Email">
+                <button>SUBSCRIBE</button>
+            </div>
         </div>
-      </div>
-    </section>
-  </footer>
+
+        <div class="priv">
+            <p>© 2024 Todos los derechos reservados: EventoXpress®</p>
+        </div>
+    </footer>
 
 </body>
 

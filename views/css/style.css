@@ -1,147 +1,288 @@
-*{
+/* General */
+* {
     box-sizing: border-box;
 }
 
-h1{font-size: 3,5em;    color: white;}
-h2{font-size: 2,5em;    color: white;}
-h3{font-size: 1,5em;    color: white;}
-p{font-size: 1,25em;    color: white;}
-
-body{
-    font-family: 'Roboto', sans-serif;
+body {
+    font-family: 'Inter', sans-serif;
     margin: 0;
     background-color: black;
 }
 
-button{
+/* Tipografía */
+/* 
+h1, h2, h3, p {
+    color: white;
+}
+    */
+h1 {
+    font-size: 3.5em;
+    color: white;
+}
+
+h2 {
+    font-size: 2.5em;
+    color: white;
+}
+
+h3 {
+    font-size: 1.5em;
+    color: white;
+}
+
+p {
+    font-size: 1.25em;
+    color: white;
+}
+
+/* Botones */
+button {
     font-size: 1.5em;
     font-weight: 100;
     padding: 10px 50px;
     border-radius: 20px;
-    border: 1px solid rgb(0, 0, 0);
-    color: rgb(163, 141, 141);
+    border: 1px solid rgba(255, 255, 255);
+    color: white;
     background-color: black;
+    cursor: pointer;
 }
 
-button:hover{ 
+button:hover {
     color: rgb(185, 184, 184);
 }
 
-button#apar{
-    font-size: 1.5em;
-    font-weight: 100;
-    border-radius: 20px;
-    border: 1px solid rgba(255,255,255);
-    color: white;
+button#apar {
     background-color: rgb(15, 15, 15);
 }
 
-button#apar:hover{
+button#apar:hover {
     color: rgb(185, 184, 184);
 }
 
+/* Contenedores */
+div.container {
+    max-width: 1000px;
+    margin: auto;
+}
 
-div.apartados{
+div.apartados {
     padding: 50px 50px;
     border-radius: 75px;
     border: 3px solid rgb(99, 98, 98);
     background-color: rgb(15, 15, 15);
 }
 
-
-div.container{
-    max-width: 1000px;
-    margin: 0 auto;
-    background: black;
-    padding: 10px 0;
-    
+/* Navegación */
+nav {
+    font-weight: bold;
+    padding: 5px 5px;
+    border-radius: 20px;
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(15, 15, 15);
 }
 
- /* empieza acá???*/
-nav { 
+/* Footer */
+footer {
+    background-color: #111111;
+    height: 280px;
+}
+
+/* Estilos específicos */
+.ayuda img {
+    margin-right: 10px;
+    transform: translate(35px, 32px);
+}
+
+.eventoxpress {
+    color: #f0f0f0;
+    font-size: 32px;
     font-weight: bold;
+    transform: translate(110px, -50px);
+}
+
+.oracion {
+    color: #fff;
+    font-size: 15px;
+    transform: translate(40px, -40px);
+}
+
+.social {
+    font-size: 20px;
+    color: #fff;
+    font-weight: bold;
+    margin-right: 12px;
+    text-decoration: none;
+    transform: translate(40px);
+}
+
+.social2 {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 30px;
+}
+
+.info {
+    font-size: 20px;
+    color: #fff;
     display: flex;
-    justify-content: space-between; /* Distribuye el espacio entre los elementos */
-    align-items: center; /* Centra verticalmente los elementos */
-    background-color: rgb(13,13, 13);
-    padding: 10px 10px;
-    border-radius: 25px;
-    border: 1px solid rgb(32, 32, 32);
-    margin: 2%;
-}           
-nav .logo{
+    justify-content: center;
+    align-items: center;
+    transform: translate(-50px, -190px);
+}
+
+.info2 {
+    display: block;
+    margin-bottom: -8px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.suscripcion p {
+    font-weight: bold;
+    margin-left: 15px;
+    color: #fff;
+    transform: translate(865px, -325px);
+    font-size: 15px;
+}
+
+.suscripcion input {
+    background-color: #111111;
+    padding: 30px 30px;
+    transform: translate(865px, -325px);
+    font-size: 15px;
+}
+
+.suscripcion ::placeholder {
+    transform: translate(-80px);
+}
+
+.suscribite input[type="email"] {
+    border-radius: 8px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    padding: 13px 100px;
+}
+
+.suscripcion button {
+    justify-content: space-between;
+    padding: 10px 18px;
+    transform: translate(730px, -325px);
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    background-color: #f0f0f0;
+    color: #111111;
+}
+
+.priv p {
+    color: #fff;
+    font-size: 15px;
+    transform: translate(865px, -325px);
+}
+
+/* Registro */
+.navbar {
     display: flex;
     justify-content: space-between;
-    align-items: center; 
-    font-size: 16px;
-    font-weight: bold;
-    color: white;
-    flex-basis: 20%;
-    text-align: left;
-}            
-.search-conteinar {
-    display: flex;
     align-items: center;
-    justify-content: center;
-    flex-grow: 1; /* O ajusta según sea necesario */
-    max-width: 600px; /* Puedes ajustar este valor para hacerlo más largo */
-    margin: 0 20px; /* Centra el contenedor */
-  }
-  .search-conteinar input {
-
-    width: 100%;
+    background-color: #131313;
     padding: 10px 20px;
-    border: 1px solid rgb(13, 13, 13);
-    border-radius: 20px 0 0 20px; /* Borde redondeado a la izquierda */
-    background-color: rgb(17, 17, 17); /* Fondo negro */
-    color: rgb(112, 112, 112); /* Texto blanco */
-    font-size: 15.9px;
-  }
-  
-  /* Estilo del texto del placeholder */
-  .search-conteinar input::placeholder {
-    color: rgb(31, 31, 31); /* Color gris claro para el texto del placeholder */
-  }
-
-.search-button {
-  padding: 10px;
-  border: 1px solid rgb(13, 13, 13);
-  border-radius: 0 20px 20px 0; /* Borde redondeado a la derecha */
-  background-color: rgb(13, 13, 13); /* Fondo negro */
-  color: white;
-  cursor: pointer;
-  font-size: 13.5px;
-}
-/* Icono de menú "..." */
-.menu-icon img {
-  width: 30px; /* Ajusta según el tamaño que desees */
-  height: auto;
-  cursor: pointer;
-}
-/* Menú desplegable oculto por defecto */
-.dropdown-menu {
-  display: none; /* Oculto inicialmente */
-  position: absolute;
-  top: 60px; /* Ajusta según el diseño */
-  right: 20px; /* Alineado a la derecha del menú */
-  background-color: rgba(255, 255, 255, 0.8); /* Fondo gris transparente */
-  border-radius: 10px;
-  padding: 10px;
-  box-shadow: 0px 8px 16px rgba(255, 255, 255, 0.2); /* Sombra */
+    border-radius: 10px;
+    margin: 20px auto;
+    border: 1px solid #333;
+    width: 1200px;
+    height: 25px;
 }
 
-/* Estilos para los enlaces dentro del menú */
-.dropdown-menu a {
-  display: block;
-  padding: 10px;
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
+.logo {
+    color: #fff;
+    font-weight: bold;
+    transform: translate(5px, 0px);
 }
 
-.dropdown-menu a:hover {
-  background-color: rgba(200, 200, 200, 0.3); /* Fondo más claro al pasar el mouse */
+.menu-icon {
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+    transform: translate(-7px, -2px);
 }
-/* hasta acá el haeder */
 
-/* seccion id hero */
+.eventoxpress h1 {
+    font-size: 35px;
+    transform: translate(0px, -5px);
+}
+
+.registrate {
+    background-color: #131313;
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+    transform: translate(450px, 25px);
+}
+
+.eventoxpress p {
+    font-size: 14px;
+    color: #fff;
+    transform: translate(0px, -10px);
+}
+
+form input,
+form select {
+    width: 360px;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background-color: #131313;
+    border: 1px solid #404040;
+    color: #fff;
+    font-size: 14px;
+}
+
+form select {
+    width: 380px;
+    height: 40px;
+    padding-left: 7px;
+}
+
+/* Placeholder dentro del input */
+form input::placeholder {
+    color: #fff;
+}
+
+/* Menú desplegable */
+.dropbtn {
+    width: 50px;
+    height: auto;
+    cursor: pointer;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #080808;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: rgb(255, 255, 255);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.show {
+    display: block;
+}
