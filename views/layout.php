@@ -21,7 +21,7 @@ require_once __DIR__ . '/../config.php'; // Ajusta la ruta según la ubicación 
             <nav>
                 <p class="logo">EVENTOXPRESS</p>
                 <!-- logo> <a id="imglogo" href="#page-top"><img src="assets/img/OIG.GvTDE.jpg" alt="..." /></a> -->
-                <a href="<?php echo APP_URL; ?>/views/registro.php">Cargar evento</a>
+                <a href="registro.php">Cargar evento</a>
                 <div class="dropdown">
                     <img src="#" alt="Button_img" class="dropbtn">
                     <div class="dropdown-content">
