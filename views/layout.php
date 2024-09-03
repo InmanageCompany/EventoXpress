@@ -1,3 +1,6 @@
+<?php
+require_once __DIR__ . '/../config.php'; // Ajusta la ruta según la ubicación de config.php
+?>
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,10 +10,9 @@
     <title>Home</title>
 
     <link rel="icon" type="image/x-icon" href="" />
-    <!-- <link rel="stylesheet" href="views/css/style.css"> -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="<?php echo APP_URL ?>views/css/style.css">
-    <script src="views/js/java.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/java.js"></script>
 </head>
 
 <body>
@@ -19,7 +21,7 @@
             <nav>
                 <p class="logo">EVENTOXPRESS</p>
                 <!-- logo> <a id="imglogo" href="#page-top"><img src="assets/img/OIG.GvTDE.jpg" alt="..." /></a> -->
-                <a href="<?php echo APP_URL ?>./registro.php">Cargar evento</a>
+                <a href="<?php echo APP_URL; ?>/views/registro.php">Cargar evento</a>
                 <div class="dropdown">
                     <img src="#" alt="Button_img" class="dropbtn">
                     <div class="dropdown-content">
@@ -32,11 +34,11 @@
     </header>
 
     <div id="contenidoprincipal">
-        <?php include_once "views/" . ('../' . ($view ?? "home.php")); ?>
+        <?php include_once __DIR__ . '/' . ($view ?? 'home.php'); ?>
     </div>
 
     <footer class="ayuda">
-        <img src="views/assets/logop.png" alt="logop" width="65" height="65">
+        <img src="assets/logop.png" alt="logop" width="65" height="65">
         <h2 class="eventoxpress">EVENTOXPRESS</h2>
 
         <p class="oracion">Eleginos para poder tener la mejor experiencia en <br> el lugar de tus sueños.</p>
