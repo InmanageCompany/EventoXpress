@@ -1,3 +1,4 @@
 {
+    // Configura el puerto que utilizará el servidor local de Live Server.
     "liveServer.settings.port": 5501
-}
+}  
