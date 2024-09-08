@@ -11,7 +11,7 @@ require_once __DIR__ . '/../config.php'; // Ajusta la ruta según la ubicación 
 
     <link rel="icon" type="image/x-icon" href="" />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="<?php echo APP_URL ?>../views/css/style.css">
     <script src="js/java.js"></script>
 </head>
 
@@ -21,7 +21,7 @@ require_once __DIR__ . '/../config.php'; // Ajusta la ruta según la ubicación 
             <nav>
                 <p class="logo">EVENTOXPRESS</p>
                 <!-- logo> <a id="imglogo" href="#page-top"><img src="assets/img/OIG.GvTDE.jpg" alt="..." /></a> -->
-                <a href="registro.php">Cargar evento</a>
+                <a href="<?php echo APP_URL ?>registro.php">Cargar evento</a>
                 <div class="dropdown">
                     <img src="#" alt="Button_img" class="dropbtn">
                     <div class="dropdown-content">
@@ -33,8 +33,8 @@ require_once __DIR__ . '/../config.php'; // Ajusta la ruta según la ubicación 
         </div>
     </header>
 
-    <div id="contenidoprincipal">
-        <?php include_once __DIR__ . '/' . ($view ?? 'home.php'); ?>
+    <div id="container">
+      <?php include_once "views/" . ('../' . ($view ?? "home.php")); ?>
     </div>
 
     <footer class="ayuda">

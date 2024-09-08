@@ -1,21 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-
-    <link rel="icon" type="image/x-icon" href="path/to/favicon.ico" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
-
-<body>
-    <section id="hero">
-        <div class="container">
-            <h1> HACEMOS REALIDAD TU <br> EVENTO SOÑADO</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil earum sequi quos quis harum ipsam quo fugit illum itaque. Reprehenderit aliquid dolore quam quibusdam voluptatum nemo ex mollitia autem facilis!</p>
+<html>
+    <body>
+        <section id="hero">
+            <div class="container">
+                <h1> HACEMOS REALIDAD TU <br> EVENTO SOÑADO</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil earum sequi quos quis harum ipsam quo fugit illum itaque. Reprehenderit aliquid dolore quam quibusdam voluptatum nemo ex mollitia autem facilis!</p>
             <div id="imgcontainerhero"></div>
             <form action="">
                 <button type="submit">Registrarse</button>
@@ -64,5 +52,4 @@
     </section>
 
 </body>
-
 </html>

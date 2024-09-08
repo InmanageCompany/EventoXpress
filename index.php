@@ -1,7 +1,4 @@
 <?php
-// Define la vista a usar
-$view = "home.php";
-
 // Incluye el archivo de configuración de la aplicación
 require_once "config.php";
 
