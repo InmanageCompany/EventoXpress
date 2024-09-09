@@ -281,3 +281,117 @@ form input::placeholder {
 .show {
     display: block;
 }
+
+/* parte del formulario */
+.sub-title{
+    text-align: center;
+}
+.form-container {
+    width: 100%;
+    max-width: 300px; /* Ajusta según el diseño deseado */
+    margin: 0 auto; /* Centra el contenedor */
+    padding: 20px; /* Espacio interior */
+    box-sizing: border-box; /* Incluye padding y border en el ancho total */
+}
+
+.form-group {
+    margin-bottom: 10px; /* Espacio entre grupos de elementos */
+}
+
+.form-group label {
+    display: block; /* Hace que la etiqueta ocupe toda la línea */
+    margin-bottom: 5px; /* Espacio entre la etiqueta y el select */
+}
+
+.form-group select {
+    width: 100%; /* Asegura que el select ocupe todo el ancho del contenedor */
+    max-width: 140px; /* Ajusta el ancho máximo del select */
+    box-sizing: border-box; /* Incluye padding y border en el ancho total */
+}
+.country-select {
+    width: 100%;
+    max-width: 300px;
+    box-sizing: border-box; /* Asegura que el padding y border no excedan el max-width */
+}
+
+/* Cuadrado grande para la información */
+main {
+
+    padding: 20px;
+    border-radius: 15px;
+    width: 550px; 
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(15, 15, 15);
+}
+
+main textarea {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+/* Cuadrado pequeño para la imagen y botones */
+aside {
+   
+    padding: 20px;
+    border-radius: 8px;
+    width: 200px; 
+    
+}
+
+.image-upload {
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(15, 15, 15);
+    padding: 20px;
+    border-radius: 8px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px; 
+}
+
+.image-upload p {
+    margin: 0;
+    padding-bottom: 10px;
+}
+
+.image-upload input[type="file"] {
+    display: block;
+    margin: 0 auto;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column; /* Botones uno debajo del otro */
+    width: 100%; /* Ocupa todo el ancho del contenedor */
+}
+
+.buttons button {
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(99,98,98);
+    border-radius: 50px;
+    color: white;
+    border: none;
+    padding: 10px ;
+    cursor: pointer;
+    width: 100%;
+    margin-bottom:10;
+}
+
+.buttons button:hover {
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(99,98,98);
+}
+.buttons button:hover {
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(99,98,98); /* Color del botón en hover */
+}
+#info{
+    background: #000000;
+    color: rgb(199, 199, 199);
+}
