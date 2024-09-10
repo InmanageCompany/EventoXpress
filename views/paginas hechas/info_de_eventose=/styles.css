@@ -1,3 +1,4 @@
+/* no copiado */
 body {
     background-color: #000;
     color: #fff;
@@ -12,7 +13,9 @@ header {
     padding: 20px;
     border-bottom: 2px solid #fff;
 }
+/* no copiado */
 
+/* copiado */
 .event-info h1 {
     margin: 0;
     font-size: 24px;
@@ -98,13 +101,17 @@ header {
     height: auto;
     border-radius: 10px;
 }
+/* copiado */
 
+/* no copiado */
 footer {
     text-align: center;
     padding: 20px;
     border-top: 2px solid #fff;
 }
+/* no copiado */
 
+/* copiado */
 .buy-btn, .heart-btn {
     background-color: #fff;
     color: #000;
@@ -120,3 +127,4 @@ footer {
     background-color: #f8af33;
     color: #000;
 }
+/* copiado */

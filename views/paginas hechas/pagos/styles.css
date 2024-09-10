@@ -1,3 +1,4 @@
+/* esto no lo copie */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -27,7 +28,9 @@ header h1 {
     font-size: 2rem;
     margin-bottom: 10px;
 }
+/* esto no lo copie */
 
+/* copiado */
 .event-info {
     display: flex;
     margin-bottom: 20px;
@@ -61,7 +64,9 @@ header h1 {
     margin-bottom: 10px;
     font-size: 1.5rem;
 }
+/* copiado */
 
+/* esto no lo copie */
 form {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -80,7 +85,9 @@ form input, form select {
     background-color: #222;
     color: white;
 }
+/* esto no lo copie */
 
+/* copiado */
 .total {
     text-align: right;
     margin-top: 20px;
@@ -116,8 +123,9 @@ form input, form select {
 .actions .cancel:hover {
     background-color: #444;
 }
+/* copiado */
 
-
+/* no copiado */
 body {
     font-family: Arial, sans-serif;
     background-color: #1c1c1c;
@@ -140,7 +148,9 @@ section {
     border-radius: 10px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 }
+/* no copiado */
 
+/* copiado */
 .payment-method h2 {
     font-size: 1.5rem;
     margin-bottom: 10px;
@@ -202,7 +212,9 @@ section {
     font-size: 0.8rem;
     color: #bbb;
 }
+/* copiado */
 
+/* no copiado */
 button {
     background-color: #444;
     color: white;
@@ -216,3 +228,4 @@ button:hover {
     background-color: #555;
 }
 
+/* no copiado */

@@ -1,3 +1,4 @@
+/* parte del boton con distintas opciones (nav)*/
 // Agrega el evento de clic para la imagen
 document.querySelector('.dropbtn').addEventListener('click', function() {
     document.querySelector('.dropdown-content').classList.toggle('show');
@@ -15,3 +16,34 @@ window.onclick = function(event) {
         }
     }
 };
+/* parte del boton con distintas opciones (nav)*/
+
+/* parte del formulario */
+// JavaScript para manejar la selección de provincia
+document.addEventListener('DOMContentLoaded', function() {
+    const selectElement = document.getElementById('province');
+
+    selectElement.addEventListener('change', function() {
+        // Aquí se actualiza el valor seleccionado en la casilla
+        // Si se requiere alguna acción adicional, se puede agregar aquí
+        console.log('Provincia seleccionada:', this.value);
+    });
+});
+/* parte del formulario*/
+
+/* parte de event information */
+document.addEventListener("DOMContentLoaded", function() {
+    const quantityInputs = document.querySelectorAll(".ticket-quantity");
+    quantityInputs.forEach(input => {
+        input.addEventListener("input", updateTotal);
+    });
+
+    function updateTotal() {
+        let row = this.closest("tr");
+        let price = parseInt(this.dataset.price);
+        let quantity = parseInt(this.value);
+        let totalCell = row.querySelector(".ticket-total");
+        totalCell.textContent = `$${(price * quantity).toLocaleString()}`;
+    }
+});
+/* parte de event information */

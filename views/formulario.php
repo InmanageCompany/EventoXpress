@@ -1,29 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    
-    <link rel="icon" type="image/x-icon" href="path/to/favicon.ico" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
 <body>
-<header>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br>
-    <br><br>
-
-</header>
- 
   <div class="container">
         <main>
             <div class="form-left">
@@ -119,7 +94,9 @@
                 </div>
         </aside>
     </div>
+    <!--
     <script>
+        
         // JavaScript para manejar la selección de provincia
         document.addEventListener('DOMContentLoaded', function() {
             const selectElement = document.getElementById('province');
@@ -131,5 +108,5 @@
             });
         });
     </script>
+    -->
 </body>
-</html>

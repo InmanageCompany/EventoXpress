@@ -1,3 +1,4 @@
+/* no copiado */
 /* Estilos básicos */
 body {
     margin: 0;
@@ -42,7 +43,9 @@ header {
     height: 2px;
     background-color: #FFFFFF;
 }
+/* no copiado */
 
+/* copiado */
 /* Estilos del formulario de inicio de sesión */
 .login-container {
     display: flex;
@@ -109,7 +112,9 @@ header {
 .login-box button:hover {
     background-color: #555;
 }
+/* copiado */
 
+/* no copiado */
 /* Estilos del pie de página */
 footer {
     background-color: #1C1C1C;
@@ -197,3 +202,4 @@ footer p {
 .footer-right button:hover {
     background-color: #555;
 }
+/* no copiado */

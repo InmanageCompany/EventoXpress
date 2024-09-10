@@ -1,3 +1,4 @@
+/* no copiado */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -13,7 +14,9 @@ body {
     max-width: 1200px;
     margin: 0 auto;
 }
+/* no copiado */
 
+/* copiado */
 .event-card {
     background-color: #1e1e1e;
     border-radius: 10px;
@@ -70,6 +73,9 @@ body {
     font-weight: bold;
 }
 
+/* hasta aca copie*/
+
+/* no copiado */
 .button-container {
     text-align: center;
     margin: 20px 0;
@@ -89,3 +95,4 @@ body {
 .button-container button:hover {
     background-color: #555;
 }
+/* no copiado */
