@@ -12,4 +12,3 @@ define('APP_URL', '');   // URL de la aplicación
 // if ($conn->connect_error) {
 //     die("Conexión fallida: " . $conn->connect_error);
 // }
-?>
