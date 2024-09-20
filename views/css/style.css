@@ -14,21 +14,11 @@ body {
 h1, h2, h3, p {
     color: white;
 }
-h1 {
-    font-size: 3.5em;
-}
 
-h2 {
-    font-size: 2.5em;
-}
-
-h3 {
-    font-size: 1.5em;
-}
-
-p {
-    font-size: 1.25em;
-}
+h1 { font-size: 3.5em; }
+h2 { font-size: 2.5em; }
+h3 { font-size: 1.5em; }
+p { font-size: 1.25em; }
 
 /* Botones */
 button {
@@ -42,143 +32,30 @@ button {
     cursor: pointer;
 }
 
-button:hover {
-    color: rgb(185, 184, 184);
-}
-
-button#apar {
-    background-color: rgb(15, 15, 15);
-}
-
-button#apar:hover {
-    color: rgb(185, 184, 184);
-}
+button:hover { color: rgb(185, 184, 184); }
+button#apar { background-color: rgb(15, 15, 15); }
 
 /* Contenedores */
-div.container {
+.container {
     max-width: 1000px;
     margin: auto;
+    display: flex;
 }
 
-div.apartados {
-    padding: 50px 50px;
-    border-radius: 75px;
-    border: 3px solid rgb(99, 98, 98);
+.apartados, .registrate, main, aside {
+    padding: 20px;
+    border-radius: 15px;
     background-color: rgb(15, 15, 15);
+    border: 3px solid rgb(99, 98, 98);
 }
+
+.apartados { padding: 50px; }
+.registrate { width: 400px; transform: translate(450px, 25px); }
+main { width: 690px; }
+aside { width: 200px; }
 
 /* Navegación */
-nav {
-    font-weight: bold;
-    padding: 5px 5px;
-    border-radius: 20px;
-    border: 3px solid rgb(99, 98, 98);
-    background-color: rgb(15, 15, 15);
-}
-
-/* Footer */
-footer {
-    background-color: #111111;
-    height: 280px;
-}
-
-/* PARTE de yu (registro)*/
-/* Estilos específicos */
-.ayuda img {
-    margin-right: 10px;
-    transform: translate(35px, 32px);
-}
-
-.eventoxpress {
-    color: #f0f0f0;
-    font-size: 32px;
-    font-weight: bold;
-    transform: translate(110px, -50px);
-}
-
-.oracion {
-    color: #fff;
-    font-size: 15px;
-    transform: translate(40px, -40px);
-}
-
-.social {
-    font-size: 20px;
-    color: #fff;
-    font-weight: bold;
-    margin-right: 12px;
-    text-decoration: none;
-    transform: translate(40px);
-}
-
-.social2 {
-    color: #fff;
-    text-decoration: none;
-    margin-left: 30px;
-}
-
-.info {
-    font-size: 20px;
-    color: #fff;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    transform: translate(-50px, -190px);
-}
-
-.info2 {
-    display: block;
-    margin-bottom: -8px;
-    color: #fff;
-    text-decoration: none;
-    font-size: 15px;
-}
-
-.suscripcion p {
-    font-weight: bold;
-    margin-left: 15px;
-    color: #fff;
-    transform: translate(865px, -325px);
-    font-size: 15px;
-}
-
-.suscripcion input {
-    background-color: #111111;
-    padding: 30px 30px;
-    transform: translate(865px, -325px);
-    font-size: 15px;
-}
-
-.suscripcion ::placeholder {
-    transform: translate(-80px);
-}
-
-.suscribite input[type="email"] {
-    border-radius: 8px;
-    padding: 8px;
-    border: 1px solid #ccc;
-    padding: 13px 100px;
-}
-
-.suscripcion button {
-    justify-content: space-between;
-    padding: 10px 18px;
-    transform: translate(730px, -325px);
-    font-size: 15px;
-    font-weight: bold;
-    border-radius: 8px;
-    background-color: #f0f0f0;
-    color: #111111;
-}
-
-.priv p {
-    color: #fff;
-    font-size: 15px;
-    transform: translate(865px, -325px);
-}
-
-/* Registro */
-.navbar {
+nav, .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -187,48 +64,19 @@ footer {
     border-radius: 10px;
     margin: 20px auto;
     border: 1px solid #333;
-    width: 1200px;
-    height: 25px;
 }
 
-.logo {
-    color: #fff;
-    font-weight: bold;
-    transform: translate(5px, 0px);
-}
+.navbar { width: 1200px; }
 
-.menu-icon {
-    color: #fff;
-    font-size: 22px;
-    cursor: pointer;
-    transform: translate(-7px, -2px);
-}
+.logo, .menu-icon { color: #fff; }
+.menu-icon { font-size: 22px; cursor: pointer; }
 
-.eventoxpress h1 {
-    font-size: 35px;
-    transform: translate(0px, -5px);
-}
-
-.registrate {
-    background-color: #131313;
-    padding: 30px;
-    border-radius: 15px;
-    width: 400px;
-    transform: translate(450px, 25px);
-}
-
-.eventoxpress p {
-    font-size: 14px;
-    color: #fff;
-    transform: translate(0px, -10px);
-}
-
+/* Formulario */
 form input,
 form select {
-    width: 360px;
+    width: calc(100% - 20px);
     padding: 10px;
     margin: 10px 0;
-    border: none;
     border-radius: 5px;
     background-color: #131313;
     border: 1px solid #404040;
@@ -236,24 +84,9 @@ form select {
     font-size: 14px;
 }
 
-form select {
-    width: 380px;
-    height: 40px;
-    padding-left: 7px;
-}
-
-/* Placeholder dentro del input */
-form input::placeholder {
-    color: #fff;
-}
+form select { height: 40px; padding-left: 7px; }
 
 /* Menú desplegable */
-.dropbtn {
-    width: 50px;
-    height: auto;
-    cursor: pointer;
-}
-
 .dropdown {
     position: relative;
     display: inline-block;
@@ -264,7 +97,7 @@ form input::placeholder {
     position: absolute;
     background-color: #080808;
     min-width: 160px;
-    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
     z-index: 1;
 }
 
@@ -275,153 +108,16 @@ form input::placeholder {
     display: block;
 }
 
-.dropdown-content a:hover {
-    background-color: #f1f1f1;
-}
+.dropdown-content a:hover { background-color: #f1f1f1; }
+.show { display: block; }
 
-.show {
-    display: block;
-}
-
-/* parte del formulario */
-.sub-title{
-    text-align: center;
-    padding: 0px;
-}
-.form-container {
-    width: 100%;
-    max-width: 300px; 
-    margin: 0 auto; 
-    padding: 20px; 
-    box-sizing: border-box; 
-}
-.container{
-    display: flex;
-    
-}
-
-.container aside{
-    align-self: center;
-}
-
-.fila1{
-    display: flex;
-    padding-left: 0px; 
-}
-.fila1 .form-group{
-    margin-right: 50px;
-}
-.fila11 {
-    display: flex;
-    padding-left: 0px; 
-}
-
-.fila11 .form-group{
-    margin-right: 50px;
-}
-.movemove{
-    padding-left: 30px;
-}
-
-.form-group {
-    margin-bottom: 5px; 
-}
-
-.form-group select {
-    width: 100%; 
-    max-width: 100px; 
-    box-sizing: border-box;
-}
-.country-select {
-    width: 100%;
-    max-width: 300px;
-    box-sizing: border-box; 
-}
-
-/* Cuadrado grande para la información */
-main {
-
-    padding: 20px;
-    border-radius: 15px;
-    width: 690px; 
-    border: 3px solid rgb(99, 98, 98);
-    background-color: rgb(15, 15, 15);
-}
-
-main textarea {
-    width: 100%;
-    height: 100%;
-    padding: 10px;
-    border: 1px solid #000000;
-    border-radius: 4px;
-    box-sizing: border-box; 
-}
-
-/* Cuadrado pequeño para la imagen y botones */
-aside {
-   
-    padding: 20px;
-    border-radius: 8px;
-    width: 200px; 
-    
-}
-
-.image-upload {
-    border: 3px solid rgb(99, 98, 98);
-    background-color: rgb(15, 15, 15);
-    padding: 20px;
-    border-radius: 8px;
-    width: 100%;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px; 
-}
-
-.image-upload p {
-    margin: 0;
-    padding-bottom: 10px;
-}
-
-.image-upload input[type="file"] {
-    display: block;
-    margin: 0 auto;
-}
-
-.buttons {
-    display: flex;
-    flex-direction: column; 
-    width: 100%;
-}
-
-.buttons button {
-    border: 3px solid rgb(99, 98, 98);
-    background-color: rgb(99,98,98);
-    border-radius: 50px;
-    color: white;
-    border: none;
-    padding: 10px ;
-    cursor: pointer;
-    width: 100%;
-    margin-bottom:10;
-}
-
-#info{
-    background: #000000;
-    color: rgb(199, 199, 199);
-    border: 3px solid rgb(56, 56, 56);
-}
-/* parte del formulario */
-
-/*parte de presential*/
+/* Estilos para tarjetas de evento */
 .event-card {
     background-color: #1e1e1e;
     border-radius: 10px;
     overflow: hidden;
     margin: 10px;
-    flex: 1 1 22%; /* Controla el ancho para filas de 4 tarjetas */
-    box-sizing: border-box;
+    flex: 1 1 22%;
     max-width: 22%;
     min-width: 250px;
     display: flex;
@@ -430,9 +126,7 @@ aside {
     transition: transform 0.3s;
 }
 
-.event-card:hover {
-    transform: scale(1.05);
-}
+.event-card:hover { transform: scale(1.05); }
 
 .event-label {
     background-color: #333;
@@ -452,38 +146,16 @@ aside {
     flex-grow: 1;
 }
 
-.event-info span {
-    font-weight: bold;
-    font-size: 18px;
-}
-
-.event-info p {
-    margin: 5px 0 0;
-    font-size: 14px;
-}
-
-.event-date {
-    background-color: #333;
-    color: #f9f9f9;
-    padding: 10px;
-    text-align: center;
-    font-size: 16px;
-    font-weight: bold;
-}
-/*parte de presential*/
-
-/*parte de succesful payments*/
-.details {
+/* Detalles y pagos */
+.details, .total {
     text-align: left;
-    margin-top: 20px;
-    margin-bottom: 20px;
+    margin: 20px 0;
 }
-.details p {
+
+.details p, .total p {
     margin: 10px 0;
 }
-/*parte de succesful payments*/
 
-/* parte de payments */
 .event-info {
     display: flex;
     margin-bottom: 20px;
@@ -504,287 +176,53 @@ aside {
     border-bottom: 1px solid #555;
 }
 
-.event-details th {
-    text-align: left;
-    font-weight: normal;
-}
+.event-details th { text-align: left; font-weight: normal; }
 
-.buyer-info, .payment-method {
-    margin-bottom: 20px;
-}
-
-.buyer-info h2, .payment-method h2 {
-    margin-bottom: 10px;
-    font-size: 1.5rem;
-}
-
-.total {
-    text-align: right;
-    margin-top: 20px;
-}
-
-.actions {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 20px;
-}
-
-.actions .cancel, .actions .buy {
-    padding: 15px 20px;
-    border-radius: 5px;
-    border: none;
-    cursor: pointer;
-}
-
-.actions .cancel {
-    background-color: #555;
-    color: white;
-}
-
-.actions .buy {
-    background-color: #f04e30;
-    color: white;
-}
-
-.actions .buy:hover {
-    background-color: #e03e20;
-}
-
-.actions .cancel:hover {
-    background-color: #444;
-}
-
-.payment-method h2 {
-    font-size: 1.5rem;
-    margin-bottom: 10px;
-}
-
-.payment-logos {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    margin-bottom: 20px; /* Adds space between logos and the first form field */
-}
-
-.payment-logos img {
-    max-height: 30px;
-}
-
-.payment-row {
-    display: flex;
-    flex-direction: column; /* Stack fields vertically */
-    margin-bottom: 20px;
-}
-
-.payment-row label {
-    font-size: 0.9rem;
-    margin-bottom: 5px;
-}
-
-.payment-row select, .payment-row input {
-    padding: 10px;
-    border-radius: 5px;
-    border: 1px solid #555;
-    background-color: #222;
-    color: white;
-}
-
-.expiry, .cvv {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 10px; /* Separation between Periodo De Validez and Código De Seguridad */
-}
-
-.expiry select {
-    margin-bottom: 5px; /* Space between month and year dropdowns */
-}
-
-.cvv {
-    margin-top: 10px; /* Additional space to separate it from the expiry */
-}
-
-.total {
-    text-align: right;
-    margin-top: 20px;
-    font-size: 1.2rem;
-}
-
-.disclaimer {
-    text-align: center;
-    margin-top: 20px;
-    font-size: 0.8rem;
-    color: #bbb;
-}
-/* parte de payments */
-
-/* parte de login */
+/* Estilos de inicio de sesión */
 .login-container {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-grow: 1;
-    margin-bottom: 40px; /* Aumenta el espacio entre el login y el pie de página */
-    padding-top: 60px;  /* Añade espacio en la parte superior del contenedor */
-    padding-bottom: 60px;  /* Añade espacio en la parte inferior del contenedor */
+    margin-bottom: 40px;
+    padding: 60px 0;
 }
 
 .login-box {
     background-color: #1C1C1C;
-    padding: 60px; /* Aumenta el padding del contenedor del formulario */
+    padding: 60px;
     border-radius: 10px;
     box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
-    width: 350px; /* Aumenta el ancho del formulario */
+    width: 350px;
     text-align: center;
 }
 
-.login-box h1 {
-    margin-bottom: 20px; /* Aumenta el margen inferior del título */
-    font-size: 24px; /* Aumenta el tamaño de la fuente del título */
+.login-box h1, .login-box p {
+    margin: 10px 0;
     color: #FFFFFF;
 }
 
-.login-box p {
-    margin-bottom: 30px; /* Aumenta el margen inferior del texto */
-    font-size: 16px; /* Aumenta el tamaño de la fuente del texto */
-    color: #BBBBBB;
-}
+.login-box h1 { font-size: 24px; }
+.login-box p { font-size: 16px; }
 
 .login-box input {
     width: 100%;
-    padding: 15px; /* Aumenta el padding de los inputs */
-    margin-bottom: 20px; /* Aumenta el margen inferior de los inputs */
-    border: 1px solid #333;
+    padding: 10px;
+    margin: 10px 0;
     border-radius: 5px;
-    background-color: #333;
-    color: #FFF;
-}
-
-.login-box a {
-    color: #AAAAAA;
-    text-decoration: none;
-    font-size: 16px; /* Aumenta el tamaño de la fuente de los links */
-}
-
-.login-box a:hover {
-    color: #FFFFFF;
+    border: 1px solid #ccc;
+    font-size: 14px;
 }
 
 .login-box button {
     width: 100%;
-    padding: 15px; /* Aumenta el padding del botón */
-    border: none;
+    padding: 10px;
     border-radius: 5px;
-    background-color: #444;
+    border: none;
+    background-color: #007BFF;
     color: #FFFFFF;
+    font-size: 16px;
     cursor: pointer;
-    font-size: 18px; /* Aumenta el tamaño de la fuente del botón */
 }
 
-.login-box button:hover {
-    background-color: #555;
-}
-/* parte de login */
-
-/* parte de event information */
-.event-info h1 {
-    margin: 0;
-    font-size: 24px;
-}
-
-.event-info .date {
-    color: #f8af33;
-    font-weight: bold;
-}
-
-.location-info, .contact-info {
-    text-align: right;
-}
-
-.main-content {
-    display: flex;
-    justify-content: space-between;
-    padding: 20px;
-}
-
-.ticket-section {
-    width: 60%;
-    margin-right: 20px;
-}
-
-.user-profile {
-    text-align: left;
-    font-size: 20px;
-    margin-bottom: 10px;
-}
-
-.user-profile img {
-    vertical-align: middle;
-    margin-right: 10px;
-}
-
-.ticket-info {
-    background-color: #333;
-    padding: 20px;
-    border-radius: 10px;
-}
-
-.ticket-info table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-bottom: 20px;
-}
-
-.ticket-info th, .ticket-info td {
-    padding: 15px;
-    border: 1px solid #555;
-    text-align: left;
-}
-
-.ticket-info th {
-    background-color: #666;
-    color: #fff;
-}
-
-.ticket-description {
-    font-size: 14px;
-    color: #bbb;
-    margin-top: 5px;
-}
-
-.ticket-info .disclaimer {
-    font-size: 12px;
-    color: #bbb;
-}
-
-.ticket-total {
-    font-weight: bold;
-    color: #f8af33;
-}
-
-.event-poster {
-    text-align: right;
-    width: 35%;
-}
-
-.event-poster img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 10px;
-}
-
-.buy-btn, .heart-btn {
-    background-color: #fff;
-    color: #000;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
-    margin: 0 5px;
-    cursor: pointer;
-    font-size: 18px;
-}
-
-.buy-btn:hover, .heart-btn:hover {
-    background-color: #f8af33;
-    color: #000;
-}
-/* parte de event information */
+.login-box button:hover { background-color: #0056b3; }
