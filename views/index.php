@@ -3,8 +3,8 @@
         <h1> HACEMOS REALIDAD TU <br> EVENTO SOÑADO</h1>
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil earum sequi quos quis harum ipsam quo fugit illum itaque. Reprehenderit aliquid dolore quam quibusdam voluptatum nemo ex mollitia autem facilis!</p>
         <div id="imgcontainerhero"></div>
-        <a href="<?php echo APP_URL ?>views/registro.php"><button>Registrarse</button></a>
-        <a href="<?php echo APP_URL ?>views/login.php"><button>Iniciar Sesión</button></a>
+        <a href="<?php echo APP_URL ?>../registro.php"><button>Registrarse</button></a>
+        <a href="<?php echo APP_URL ?>../login.php"><button>Iniciar Sesión</button></a>
     </div>
 </section>
 
