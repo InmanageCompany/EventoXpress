@@ -39,15 +39,18 @@
         <div class="container">
             <h1>Beneficios para los Participantes</h1>
             <p>- Acceso Rápido a Eventos: Los participantes pueden explorar una amplia gama de eventos disponibles, filtrados por intereses, ubicación y fecha, facilitando su participación.</p>
-            <p>- Experiencia Personalizada: Gracias a la personalización, los usuarios pueden recibir recomendaciones de eventos según sus preferencias y comportamientos anteriores.</p>
+            <p>- Experiencia Personalizada: Gracias a la personalización, los usuarios pueden recibir recomendaciones de eventos según sus preferencias y comportamientos anteriores.</p> 
         </div>
     </section>
 
     <section class="conclution">
         <div class="container">
-            <h1>Conclusión</h1>
-            <p>Nuestra plataforma no solo conecta a organizadores y participantes de manera efectiva, sino que también crea oportunidades para que ambos maximicen sus beneficios. Ya sea que desees organizar un evento o participar en uno, nuestra solución está diseñada para hacer el proceso más accesible, eficiente y rentable.</p>
+            <div>
+                <h1>Conclusión</h1>
+            </div>
+            <div>
+                <p>Nuestra plataforma no solo conecta a organizadores y participantes de manera efectiva, sino que también crea oportunidades para que ambos maximicen sus beneficios. Ya sea que desees organizar un evento o participar en uno, nuestra solución está diseñada para hacer el proceso más accesible, eficiente y rentable.</p>
+            </div>
         </div>
     </section>
-
 </body>

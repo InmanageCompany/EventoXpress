@@ -1,6 +1,6 @@
 <?php
-// Define la vista //
-$view = "formulario.php";
+// Define la vista que se cargará
+$view = "events_information.php";
 
 // Incluye el archivo de configuración
 require_once "config.php";

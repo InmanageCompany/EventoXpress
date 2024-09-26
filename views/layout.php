@@ -17,7 +17,7 @@
         <div class="container">
             <nav>
                 <p class="logo">EVENTOXPRESS</p>
-                <a href="<?php echo APP_URL ?>views/registro.php">Cargar evento</a>
+                <a class="se" href="<?php echo APP_URL ?>../register.php">Cargar evento</a>
                 <div class="dropdown">
                     <img src="<?php echo APP_URL ?>../views/img/logop.png" alt="Button_img" class="dropbtn">
                     <div class="dropdown-content">

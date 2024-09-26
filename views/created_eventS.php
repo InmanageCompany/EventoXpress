@@ -1,0 +1,26 @@
+<body>
+    <section id="register_successful">
+        <div class="container">
+            <div id="event_createdS">
+                <h1>¡Tu evento se ha creado con exito!</h1>
+                <br>
+                <div class="inforrmation_event">
+                    <p>  Nombre del evento: eventopro</p>
+                    <p>Fecha y hora: 28/08/2024 - 22:00hrs</p>
+                    <p>Ubicación: Argentina </p>
+                </div>
+
+                <div class="aclaration">
+                    <p>Toda la información de tu evento está lista y puedes empezar a invitar a tus amigos y colegas.</p>
+                    <p>Recibirás un correo electrónico con los detalles y un enlace para editar o compartir el evento.</p>
+                    <p>Si necesitas hacer cambios o agregar más detalles, puedes hacerlo en cualquier momento desde tu perfil.</p>
+                    <p>¡Gracias por usar nuestra plataforma para organizar tu evento!</p>
+                </div>
+            </div>
+            <!-- Botón para iniciar sesión -->
+            <form action="">
+                <button type="submit"> Ir al Inicio</button>
+            </form>
+        </div>
+    </section>
+</body>
