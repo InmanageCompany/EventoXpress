@@ -3,7 +3,9 @@
         <!-- Tarjeta 1 -->
         <div class="event-card">
             <div class="event-label">PALERMO</div>
-            <div class="event-image" style="background-image: url('image1.jpg');"></div>
+            <div class="event-image" style="background-image: url('tour.PNG');">
+            <img src="<?php echo APP_URL ?>../views/img/tour.png" alt="Imagen del Evento">
+            </div>
             <div class="event-info">
                 <span>Showroom Palermo</span>
                 <p>Tu showroom o pop up store en Palermo.</p>

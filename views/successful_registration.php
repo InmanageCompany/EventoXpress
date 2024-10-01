@@ -1,13 +1,15 @@
 <body>
     <section id="register_successful">
         <div class="container">
-            <div id="text_register">
+            <div class="text_register">
                 <h1>¡Registro Exitoso!</h1>
-                <p>Ahora formas parte de nustra comunidad.</p>
-                <p>Loguéate con tu correo y disfruta de los mejores eventos.</p>
+                <br>
+                <p class="register_color">Ahora formas parte de nustra comunidad.</p>
+                <p class="register_color">Loguéate con tu correo y disfruta de los mejores eventos.</p>
+                <br>
+                <button type="submit">Iniciar Sesión</button>
             </div>
             <!-- Botón para iniciar sesión -->
-            <button type="submit">Iniciar Sesión</button>
         </div>
     </section>
 </body>

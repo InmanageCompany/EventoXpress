@@ -8,6 +8,7 @@
                 <input type="tel" id="telefono" name="telefono" placeholder="Teléfono" required>
                 <input type="password" id="contraseña" name="contraseña" placeholder="Contraseña" required>
                 <a href="#">¿Olvidaste Tu Contraseña?</a>
+                <br>
                 <button type="submit">Iniciar Sesión</button>
             </form>
             <p><a href="#">¿No Tenés Cuenta? Registrate</a></p>

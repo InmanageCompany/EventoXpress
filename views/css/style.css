@@ -35,7 +35,7 @@ button {
     font-size: 1.5em;
     font-weight: 100;
     padding: 10px 50px;
-    border-radius: 20px;
+    border-radius: 10px;
     border: 1px solid rgba(255, 255, 255);
     color: white;
     background-color: black;
@@ -91,6 +91,28 @@ nav{
 footer {
     background-color: #111111;
     height: 280px;
+}
+
+/*parte del home*/
+section.general{
+    text-align: center;
+}
+
+p#home_costado{
+    padding-right: 550px;
+}
+
+.content {
+    display: flex;
+    justify-content: flex-end;
+    border-radius: 50px;
+}
+
+.imgcircular {
+    width: 50px;
+    height: auto;
+    cursor: pointer;
+    border-radius: 100%;
 }
 
 /* PARTE de yu (registro)*/
@@ -800,3 +822,19 @@ aside {
     color: #000;
 }
 /* parte de event information */
+
+/* parte de successful registration*/
+div.text_register{
+   text-align: center;
+}
+
+p.register_color{
+    color: #818181;
+}
+/* parte de successful registration*/
+
+/* parte de recover password*/
+div.recover{
+    text-align: center;
+}
+/* parte de recover password*/
