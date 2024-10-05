@@ -17,7 +17,7 @@
         <div class="container">
             <nav>
                 <p class="logo">EVENTOXPRESS</p>
-                <a class="se" href="<?php echo APP_URL ?>../recover_password.php">Cargar evento</a>
+                <a class="se" href="<?php echo APP_URL ?>../layout_user.php">Cargar evento</a>
                 <div class="dropdown">
                     <img src="<?php echo APP_URL ?>../views/img/menu.png" alt="Button_img" class="dropbtn">
                     <div class="dropdown-content">
