@@ -845,3 +845,68 @@ div.recover{
     text-align: center;
 }
 /* parte de recover password*/
+
+/* parte de profile */
+.agrupbutton, .profile {
+    display: inline-block; /* Esto hace que los hijos se alineen en línea */
+    justify-content: space-between; /* Espacio entre los elementos */
+}
+
+.agrupbutton{
+    float: left; /* Coloca agrupbutton a la izquierda */
+    margin-right: 20px; /* Espacio entre agrupbutton y profile */
+}
+
+div.profile{
+    padding: 5px 20%;
+    border-radius: 20px;
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(15, 15, 15);
+    padding-left: 30px;
+}
+
+.posbarra{
+    text-align: start;
+}
+
+.barra{
+    border: none;         /* Quita el borde predeterminado */
+  height: 2px;         /* Altura de la línea */
+  background-color: white; /* Color de la línea */
+  margin: 20px 0;      /* Espacio arriba y abajo */
+  width: 50%;
+  margin-top: 50px;
+}
+
+img.profile{
+    width: 400px;
+    height: auto;
+}
+
+.image_profile{
+    text-align: end;
+    height: 23px;
+    width: 881px;
+}
+
+.buttagrup{
+    font-size: 4em;
+    font-weight: 100;
+    padding: 10px 50px;
+    border-top-left-radius: 20px;
+    color: white;
+    background-color: black;
+    cursor: pointer;
+    border-left: 10px solid rgba(255, 255, 255);
+}
+
+p.feature{
+    color: #818181;
+}
+
+.agrupp_p{
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px; 
+}
+/* parte de profile */

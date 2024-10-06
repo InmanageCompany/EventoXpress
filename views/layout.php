@@ -17,8 +17,8 @@
         <div class="container">
             <nav>
                 <p class="logo">EVENTOXPRESS</p>
-                <a class="se" href="<?php echo APP_URL ?>../layout_user.php">Cargar evento</a>
-                <div class="dropdown">
+                <a class="se" href="<?php echo APP_URL ?>../profile.php">Cargar evento</a>
+                <div class="dropdown1">
                     <img src="<?php echo APP_URL ?>../views/img/menu.png" alt="Button_img" class="dropbtn">
                     <div class="dropdown-content">
                         <a href="#">Presencial</a>
