@@ -39,7 +39,7 @@
       <br>
       <button type="submit">Registrarme</button>
     </form>
-    <p class="estas">¿Ya Estás Registrado?</p>
+    <a href="../<?php echo APP_URL?>login.php"><p class="estas">¿Ya Estás Registrado?</p></a>
   </div>
 </div>
 <br><br><br><br>
