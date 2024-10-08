@@ -1,4 +1,6 @@
 <body>
+    <body class="mi-proyecto">
+
     <header>
         <div class="event-info">
             <h1>TU SHOWROOM O POP UP STORE EN PALERMO</h1>
@@ -76,3 +78,6 @@
         <button class="heart-btn">❤️</button>
     </footer>
 </body>
+
+</body>
+</html>

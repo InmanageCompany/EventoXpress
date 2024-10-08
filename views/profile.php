@@ -19,13 +19,16 @@
         </div>
 
         <div class="profile">
+            <div class="image_profile">
+               <img src="<?php echo APP_URL ?>../views/img/foto-de-perfil.png" alt="perfil" class="profile">
+            </div>
+            <div class="buttprofile">
+              <button type="submit" class="buttprofile">Cerrar sesion</button>
+            </div>
             <h1>Mi perfil</h1>
             <h2>Joestar</h2>
             <div class="posbarra">
                 <hr class="barra">
-            </div>
-            <div class="image_profile">
-               <img src="<?php echo APP_URL ?>../views/img/foto-de-perfil.png" alt="perfil" class="profile">
             </div>
             <p class="feature">Nombre:</p>
             <p>Jose Dio</p>
