@@ -102,17 +102,40 @@ p#home_costado{
     padding-right: 550px;
 }
 
-.content {
+#imgcontainerhero {
+    position: relative;
     display: flex;
     justify-content: flex-end;
-    border-radius: 50px;
+    align-items: center;
+    bottom: 500px; /* Ajustamos más el valor de bottom */
+    left: 100px; /* Acercamos más la imagen circular a la grande */
+    z-index: 1; /* Aseguramos que esté encima de la imagen grande */
+}
+
+.puerta {
+    width: 371px;
+    height: 573px;
+    border-top-left-radius: 600px;
+    border-top-right-radius: 600px;
+    overflow: hidden;
+    position: relative;
 }
 
 .imgcircular {
-    width: 50px;
-    height: auto;
-    cursor: pointer;
-    border-radius: 100%;
+    width: 573px;
+    height: 573px;
+    object-fit: cover;
+    object-position: -195px;
+}
+
+.imgcircular2 {
+    width: 300px;
+    height: 300px;
+    border-radius: 1000px;
+    position: absolute;
+    bottom: -45px; /* Ajustamos más el valor de bottom */
+    left: 480px; /* Acercamos más la imagen circular a la grande */
+    z-index: 1; /* Aseguramos que esté encima de la imagen grande */
 }
 
 /* PARTE de yu (registro)*/
