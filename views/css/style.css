@@ -72,6 +72,11 @@ div.apartados {
 
 /* Navegación */
 nav{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 100px;
+
     font-weight: bold;
     padding: 5px 20%;
     border-radius: 20px;
@@ -80,12 +85,45 @@ nav{
     padding-left: 0%;
 }
 
+.menu-icon img {
+    display: block;
+  width: 40px; 
+  height: auto;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  display: none; 
+  position: absolute;
+  top: 60px; 
+  right: 20px; 
+  background-color: rgba(39, 38, 38, 0.8); 
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0px 8px 16px rgba(255, 255, 255, 0.2); 
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: bold;
+}
+.dropdown-menu a:hover {
+  background-color: rgba(190, 183, 183, 0.3); 
+}
+
 
 
 .logo, .se {
     display: inline-block;
     vertical-align: middle; 
+    flex-grow: 1;
 }
+
+
+/* Fin de Navegación */
 
 /* Footer */
 footer {
@@ -384,7 +422,7 @@ main {
 
     padding: 20px;
     border-radius: 15px;
-    width: 690px; 
+    width: 590px; 
     border: 3px solid rgb(99, 98, 98);
     background-color: rgb(15, 15, 15);
 }
@@ -400,10 +438,10 @@ main textarea {
 
 /* Cuadrado pequeño para la imagen y botones */
 aside {
-   
+    display: block;
     padding: 20px;
     border-radius: 8px;
-    width: 200px; 
+    width: 200px;  
     
 }
 
