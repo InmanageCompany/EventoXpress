@@ -42,9 +42,37 @@
     </div>
 
     <footer class="ayuda">
-        <!-- Footer content -->
-        <p>© 2024 Todos los derechos reservados: EventoXpress®</p>
-    </footer>
-</body>
+        <!-- Footer content -->     
+            <img src="views/img/logop.png" alt="logop" width="65" height="65">  <h2 class="eventoxpress">EVENTOXPRESS</h2>
+        <p class="oracion">Eleginos para poder tener la mejor experiencia en <br> el lugar de tus sueños.</p>
+        <div class="social">
+            <a href="#" style="color: #fff; text-decoration: none;">FB</a>
+            <a href="#" class="social2">TW</a>
+            <a href="#" class="social2">IG</a>
 
+            <div class="info">
+            <ul>
+                <a href="#" class="info2">Conócenos</a>
+                <br>
+                <a href="#" class="info2">Desarrolladores</a>
+                <br>
+                <a href="#" class="info2">Contacto</a>
+                <br>
+                <a href="#" class="info2">Términos y Política de Privacidad</a>
+            </ul>
+        </div>
+
+        <div class="suscripcion">
+            <p>Suscribite para recibir novedades, descuentos y adelantos.</p>
+            <div class="suscribite">
+                <input type="email" placeholder="Ingresar Email">
+                <button>SUBSCRIBE</button>
+            </div>
+        </div>
+
+        <div class="priv">
+            <p>© 2024 Todos los derechos reservados: EventoXpress®</p>
+        </div>
+       
+    </footer>
 </html>
