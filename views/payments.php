@@ -1,17 +1,17 @@
 <body>
-    <div class="container">
-        <header>
+    <div class="pagos-container">
+        <header class="pagos-header">
             <h1>Comprando</h1>
             <br>
             <p>Registra Tu Cuenta De EventoXpress Y Disfruta De Tus Eventos Favoritos.</p>
             <br>
         </header>
 
-        <section class="event-info">
-            <div class="event-image">
+        <section class="pagos-event-info">
+            <div class="pagos-event-image">
                 <img src="event-image.png" alt="Evento Imagen">
             </div>
-            <table class="event-details">
+            <table class="pagos-event-details">
                 <thead>
                     <tr>
                         <th>Evento</th>
@@ -47,7 +47,7 @@
             </table>
         </section>
 
-        <section class="buyer-info">
+        <section class="pagos-buyer-info">
             <h2>Datos Del Comprador</h2>
             <br>
             <form>
@@ -71,17 +71,17 @@
             </form>
         </section>
 
-        <section class="payment-method">
+        <section class="pagos-payment-method">
             <h2>Método De Pago</h2>
             <br>
-            <div class="payment-logos">
+            <div class="pagos-payment-logos">
                 <img src="visa-logo.png" alt="Visa">
                 <img src="amex-logo.png" alt="American Express">
                 <img src="mastercard-logo.png" alt="MasterCard">
             </div>
         <br>
             <form>
-                <div class="payment-row">
+                <div class="pagos-payment-row">
                     <label for="payment-method">Seleccione Un Método De Pago:</label>
                     <select id="payment-method" name="payment-method">
                         <option value="visa">Visa</option>
@@ -89,34 +89,34 @@
                     </select>
                 </div>
         
-                <div class="payment-row">
+                <div class="pagos-payment-row">
                     <label for="card-number">Número De Tarjeta</label>
                     <input type="text" id="card-number" name="card-number" placeholder="---- ---- ---- ----">
                 </div>
         
-                <div class="payment-row">
+                <div class="pagos-payment-row">
                     <label for="expiry-date">Periodo De Validez</label>
                     <input type="text" id="expiry-date" name="expiry-date" placeholder="ff/MM/ÑÑÑ" pattern="\d{2}/\d{4}" required>
                 </div>
         
-                <div class="payment-row">
+                <div class="pagos-payment-row">
                     <label for="cvv">Código De Seguridad</label>
                     <input type="text" id="cvv" name="cvv" placeholder="---" pattern="\d{3}" required>
                 </div>
             </form>
         
-            <div class="total">
+            <div class="pagos-total">
                 <h3>Total</h3>
                 <br>
                 <p style="text-align: center;">$39.000</p>
             </div>
         <br>
-            <p class="disclaimer">Por Favor, Revisa Cuidadosamente Tus Datos Antes De Completar La Compra.</p>
+            <p class="pagos-disclaimer">Por Favor, Revisa Cuidadosamente Tus Datos Antes De Completar La Compra.</p>
         </section>
         
-        <div class="actions">
-            <button type="button" class="cancel">Cancelar</button>
-            <button type="button" class="buy">Comprar</button>
+        <div class="pagos-actions">
+            <button type="button" class="pagos-cancel">Cancelar</button>
+            <button type="button" class="pagos-buy">Comprar</button>
         </div>
     </div>
 </body>

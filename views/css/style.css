@@ -544,7 +544,23 @@ aside {
 /* parte del formulario */
 
 /*parte de presential*/
-.event-card {
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+.eventos-main-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.eventos-event-card {
     background-color: #1e1e1e;
     border-radius: 10px;
     overflow: hidden;
@@ -559,39 +575,39 @@ aside {
     transition: transform 0.3s;
 }
 
-.event-card:hover {
+.eventos-event-card:hover {
     transform: scale(1.05);
 }
 
-.event-label {
+.eventos-event-label {
     background-color: #333;
     padding: 20px 10px;
     font-weight: bold;
     color: #f9f9f9;
 }
 
-.event-image {
+.eventos-event-image {
     background-size: cover;
     background-position: center;
     height: 150px;
 }
 
-.event-info {
+.eventos-event-info {
     padding: 10px;
     flex-grow: 1;
 }
 
-.event-info span {
+.eventos-event-info span {
     font-weight: bold;
     font-size: 18px;
 }
 
-.event-info p {
+.eventos-event-info p {
     margin: 5px 0 0;
     font-size: 14px;
 }
 
-.event-date {
+.eventos-event-date {
     background-color: #333;
     color: #f9f9f9;
     padding: 10px;
@@ -599,118 +615,146 @@ aside {
     font-size: 16px;
     font-weight: bold;
 }
+
+.eventos-button-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.eventos-button-container button {
+    background-color: #333;
+    color: #f9f9f9;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.eventos-button-container button:hover {
+    background-color: #555;
+}
+
 /*parte de presential*/
 
 /*parte de succesful payments*/
-.details {
+/* Estilos únicos para la página de compra exitosa */
+.compra-exitosa-body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.compra-exitosa-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+    background-color: #000000;
+}
+
+.compra-exitosa-h1 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.compra-exitosa-details {
     text-align: left;
     margin-top: 20px;
     margin-bottom: 20px;
 }
-.details p {
+
+.compra-exitosa-details p {
     margin: 10px 0;
 }
+
 /*parte de succesful payments*/
 
 /* parte de payments */
-.event-info {
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a;
+    color: white;
+}
+
+.pagos-container {
+    width: 60%;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #333;
+    border-radius: 10px;
+}
+
+.pagos-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.pagos-header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.pagos-event-info {
     display: flex;
     margin-bottom: 20px;
 }
 
-.event-image img {
+.pagos-event-image img {
     max-width: 150px;
     margin-right: 20px;
 }
 
-.event-details {
+.pagos-event-details {
     width: 100%;
     border-collapse: collapse;
 }
 
-.event-details th, .event-details td {
+.pagos-event-details th, .pagos-event-details td {
     padding: 10px;
     border-bottom: 1px solid #555;
 }
 
-.event-details th {
+.pagos-event-details th {
     text-align: left;
     font-weight: normal;
 }
 
-.buyer-info, .payment-method {
+.pagos-buyer-info, .pagos-payment-method {
     margin-bottom: 20px;
 }
 
-.buyer-info h2, .payment-method h2 {
+.pagos-buyer-info h2, .pagos-payment-method h2 {
     margin-bottom: 10px;
     font-size: 1.5rem;
 }
 
-.total {
-    text-align: right;
-    margin-top: 20px;
-}
-
-.actions {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 20px;
-}
-
-.actions .cancel, .actions .buy {
-    padding: 15px 20px;
-    border-radius: 5px;
-    border: none;
-    cursor: pointer;
-}
-
-.actions .cancel {
-    background-color: #555;
-    color: white;
-}
-
-.actions .buy {
-    background-color: #f04e30;
-    color: white;
-}
-
-.actions .buy:hover {
-    background-color: #e03e20;
-}
-
-.actions .cancel:hover {
-    background-color: #444;
-}
-
-.payment-method h2 {
-    font-size: 1.5rem;
-    margin-bottom: 10px;
-}
-
-.payment-logos {
-    display: flex;
-    justify-content: center;
+.pagos-buyer-info form,
+.pagos-payment-method form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: 10px;
-    margin-bottom: 20px; /* Adds space between logos and the first form field */
 }
 
-.payment-logos img {
-    max-height: 30px;
-}
-
-.payment-row {
-    display: flex;
-    flex-direction: column; /* Stack fields vertically */
-    margin-bottom: 20px;
-}
-
-.payment-row label {
-    font-size: 0.9rem;
+.pagos-buyer-info form label,
+.pagos-payment-method form label {
     margin-bottom: 5px;
+    font-size: 0.9rem;
 }
 
-.payment-row select, .payment-row input {
+.pagos-buyer-info form input,
+.pagos-payment-method form input,
+.pagos-payment-method form select {
     padding: 10px;
     border-radius: 5px;
     border: 1px solid #555;
@@ -718,46 +762,74 @@ aside {
     color: white;
 }
 
-.expiry, .cvv {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 10px; /* Separation between Periodo De Validez and Código De Seguridad */
-}
-
-.expiry select {
-    margin-bottom: 5px; /* Space between month and year dropdowns */
-}
-
-.cvv {
-    margin-top: 10px; /* Additional space to separate it from the expiry */
-}
-
-.total {
+.pagos-total {
     text-align: right;
     margin-top: 20px;
-    font-size: 1.2rem;
 }
 
-.disclaimer {
+.pagos-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.pagos-actions .pagos-cancel, .pagos-actions .pagos-buy {
+    padding: 15px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.pagos-actions .pagos-cancel {
+    background-color: #555;
+    color: white;
+}
+
+.pagos-actions .pagos-buy {
+    background-color: #f04e30;
+    color: white;
+}
+
+.pagos-actions .pagos-buy:hover {
+    background-color: #e03e20;
+}
+
+.pagos-actions .pagos-cancel:hover {
+    background-color: #444;
+}
+
+.pagos-disclaimer {
     text-align: center;
     margin-top: 20px;
     font-size: 0.8rem;
     color: #bbb;
 }
+
 /* parte de payments */
 
 /* parte de login */
-.login-container {
+/* Estilos básicos */
+.mi-proyecto body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000000; /* Fondo negro */
+    color: #FFFFFF;
+    min-height: 100vh; /* Aumenta la altura mínima de la página */
+    display: flex;
+    justify-content: center; /* Centra verticalmente el contenido */
+    align-items: center; /* Centra horizontalmente el contenido */
+}
+
+/* Estilos del formulario de inicio de sesión */
+.mi-proyecto .login-container {
     display: flex;
     justify-content: center;
     align-items: center;
     flex-grow: 1;
-    margin-bottom: 40px; /* Aumenta el espacio entre el login y el pie de página */
-    padding-top: 60px;  /* Añade espacio en la parte superior del contenedor */
-    padding-bottom: 60px;  /* Añade espacio en la parte inferior del contenedor */
+    padding: 20px;  /* Espacio alrededor del contenedor del formulario */
 }
 
-.login-box {
+.mi-proyecto .login-box {
     background-color: #1C1C1C;
     padding: 60px; /* Aumenta el padding del contenedor del formulario */
     border-radius: 10px;
@@ -766,19 +838,19 @@ aside {
     text-align: center;
 }
 
-.login-box h1 {
+.mi-proyecto .login-box h1 {
     margin-bottom: 20px; /* Aumenta el margen inferior del título */
     font-size: 24px; /* Aumenta el tamaño de la fuente del título */
     color: #FFFFFF;
 }
 
-.login-box p {
+.mi-proyecto .login-box p {
     margin-bottom: 30px; /* Aumenta el margen inferior del texto */
     font-size: 16px; /* Aumenta el tamaño de la fuente del texto */
     color: #BBBBBB;
 }
 
-.login-box input {
+.mi-proyecto .login-box input {
     width: 100%;
     padding: 15px; /* Aumenta el padding de los inputs */
     margin-bottom: 20px; /* Aumenta el margen inferior de los inputs */
@@ -788,17 +860,17 @@ aside {
     color: #FFF;
 }
 
-.login-box a {
+.mi-proyecto .login-box a {
     color: #AAAAAA;
     text-decoration: none;
     font-size: 16px; /* Aumenta el tamaño de la fuente de los links */
 }
 
-.login-box a:hover {
+.mi-proyecto .login-box a:hover {
     color: #FFFFFF;
 }
 
-.login-box button {
+.mi-proyecto .login-box button {
     width: 100%;
     padding: 15px; /* Aumenta el padding del botón */
     border: none;
@@ -809,99 +881,127 @@ aside {
     font-size: 18px; /* Aumenta el tamaño de la fuente del botón */
 }
 
-.login-box button:hover {
+.mi-proyecto .login-box button:hover {
     background-color: #555;
 }
+
 /* parte de login */
 
 /* parte de event information */
-.event-info h1 {
+.mi-proyecto body {
+    background-color: #000; /* Fondo negro */
+    color: #fff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.mi-proyecto header, 
+.mi-proyecto .main-content, 
+.mi-proyecto footer {
+    background-color: transparent; /* Transparente para mantener el fondo negro visible */
+}
+
+.mi-proyecto header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    border-bottom: 2px solid #fff;
+}
+
+.mi-proyecto .event-info h1 {
     margin: 0;
     font-size: 24px;
 }
 
-.event-info .date {
+.mi-proyecto .event-info .date {
     color: #f8af33;
     font-weight: bold;
 }
 
-.location-info, .contact-info {
+.mi-proyecto .location-info, .mi-proyecto .contact-info {
     text-align: right;
 }
 
-.main-content {
+.mi-proyecto .main-content {
     display: flex;
     justify-content: space-between;
     padding: 20px;
 }
 
-.ticket-section {
+.mi-proyecto .ticket-section {
     width: 60%;
     margin-right: 20px;
 }
 
-.user-profile {
+.mi-proyecto .user-profile {
     text-align: left;
     font-size: 20px;
     margin-bottom: 10px;
 }
 
-.user-profile img {
+.mi-proyecto .user-profile img {
     vertical-align: middle;
     margin-right: 10px;
 }
 
-.ticket-info {
+.mi-proyecto .ticket-info {
     background-color: #333;
     padding: 20px;
     border-radius: 10px;
 }
 
-.ticket-info table {
+.mi-proyecto .ticket-info table {
     width: 100%;
     border-collapse: collapse;
     margin-bottom: 20px;
 }
 
-.ticket-info th, .ticket-info td {
+.mi-proyecto .ticket-info th, .mi-proyecto .ticket-info td {
     padding: 15px;
     border: 1px solid #555;
     text-align: left;
 }
 
-.ticket-info th {
+.mi-proyecto .ticket-info th {
     background-color: #666;
     color: #fff;
 }
 
-.ticket-description {
+.mi-proyecto .ticket-description {
     font-size: 14px;
     color: #bbb;
     margin-top: 5px;
 }
 
-.ticket-info .disclaimer {
+.mi-proyecto .ticket-info .disclaimer {
     font-size: 12px;
     color: #bbb;
 }
 
-.ticket-total {
+.mi-proyecto .ticket-total {
     font-weight: bold;
     color: #f8af33;
 }
 
-.event-poster {
+.mi-proyecto .event-poster {
     text-align: right;
     width: 35%;
 }
 
-.event-poster img {
+.mi-proyecto .event-poster img {
     max-width: 100%;
     height: auto;
     border-radius: 10px;
 }
 
-.buy-btn, .heart-btn {
+.mi-proyecto footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #fff;
+}
+
+.mi-proyecto .buy-btn, .mi-proyecto .heart-btn {
     background-color: #fff;
     color: #000;
     padding: 10px 20px;
@@ -912,10 +1012,11 @@ aside {
     font-size: 18px;
 }
 
-.buy-btn:hover, .heart-btn:hover {
+.mi-proyecto .buy-btn:hover, .mi-proyecto .heart-btn:hover {
     background-color: #f8af33;
     color: #000;
 }
+
 /* parte de event information */
 
 /* parte de successful registration*/
@@ -983,9 +1084,29 @@ img.profile{
     padding: 10px 50px;
     border-top-left-radius: 20px;
     color: white;
-    background-color: black;
+    background-color: #152942;
     cursor: pointer;
     border-left: 10px solid rgba(255, 255, 255);
+    border-top: 0px;
+    border-right: 0px;
+    border-bottom: 0px;
+}
+
+div.buttprofile{
+    text-align: end;
+    height: 23px;
+    width: 881px;
+}
+
+button.buttprofile{
+    font-size: 1,5em;
+    font-weight: 100;
+    padding: 10px 50px;
+    border-top-left-radius: 20px;
+    color: white;
+    background-color: rgb(73, 73, 73);
+    cursor: pointer;
+    border: 1px;
 }
 
 p.feature{
