@@ -1,6 +1,4 @@
-<body>
-  
-  <div class="eventoxpress">
+<div class="eventoxpress">
     <div class="registrate">
       <h1>Regístrate</h1>
     <p>Registra tu cuenta en Eventoxpress y disfruta de tus eventos favoritos.</p>
@@ -45,4 +43,3 @@
   </div>
 </div>
 <br><br><br><br>
-</body>
