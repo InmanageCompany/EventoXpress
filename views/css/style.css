@@ -176,6 +176,16 @@ p#home_costado{
     z-index: 1; /* Aseguramos que esté encima de la imagen grande */
 }
 
+ul {
+    list-style-type: none; /* Elimina los marcadores predeterminados */
+    padding: 0; /* Elimina el padding */
+}
+
+ul li::marker {
+    font-size: 2em; /* Cambia el tamaño del marcador */
+    content: '•'; /* Usa un marcador personalizado, aquí un punto */
+}
+
 /* PARTE de yu (registro)*/
 /* Estilos específicos */
 .ayuda img {
