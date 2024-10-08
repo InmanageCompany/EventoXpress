@@ -1,6 +1,9 @@
 <body>
   <div class="container">
-        <main>
+        <br>
+            <br> 
+            <main>
+           
                 <div class="form-left">
                     <!-- Cuadrado grande para la información -->
                     <form >  
