@@ -43,8 +43,8 @@
                     </script>
                     <!-- Menú desplegable -->
                     <div class="dropdown-menu">
-                        <a href="#">Presencial</a>
-                        <a href="#">Streaming</a>
+                        <a href="<?php echo APP_URL?> ../presential.php">Presencial</a>
+                        <a href="<?php echo APP_URL?> ../streaming.php">Streaming</a>
                     </div>
                 </div>    
                 </nav>
