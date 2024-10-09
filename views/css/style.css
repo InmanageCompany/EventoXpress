@@ -243,7 +243,7 @@ p#home_costado{
     display: flex;
     justify-content: flex-end;
     align-items: center;
-    bottom: 500px; /* Ajustamos más el valor de bottom */
+    bottom: 300px; /* Ajustamos más el valor de bottom */
     left: 100px; /* Acercamos más la imagen circular a la grande */
     z-index: 1; /* Aseguramos que esté encima de la imagen grande */
 }

@@ -4,7 +4,7 @@
         <p id="home_costado">En EventoXpress, hace realidad tus sueños con eventos únicos e inolvidables. Nos encargamos de ser los intermediarios entre los usuarios y organizadores para que disfrutes al máximo de tu evento. </p>
         <div id="register-login-box">
             <a href="../<?php echo APP_URL?>register.php"><button id="register_right">Registrarse</button></a>
-            <button id="login_left">Iniciar Sesión</button>
+            <a href="../<?php echo APP_URL?>login.php"><button id="login_left">Iniciar Sesión</button></a>
         </div>
         <div id="imgcontainerhero">
                 <div class="content">

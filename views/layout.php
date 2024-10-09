@@ -43,8 +43,8 @@
                     </script>
                     <!-- Menú desplegable -->
                     <div class="dropdown-menu">
-                        <a href="<?php echo APP_URL?> ../presential.php">Presencial</a>
-                        <a href="<?php echo APP_URL?> ../streaming.php">Streaming</a>
+                        <a href="../<?php echo APP_URL?>presential.php">Presencial</a>
+                        <a href="../<?php echo APP_URL?>streaming.php">Streaming</a>
                     </div>
                 </div>    
                 </nav>
@@ -112,8 +112,5 @@
                 <p style="font-size:14px">© 2024 Todos los derechos reservados: EventoXpress®</p>
             </div>
          </div>
-        
-
     </footer>
-
 </html>

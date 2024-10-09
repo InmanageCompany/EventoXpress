@@ -1,6 +1,6 @@
 <?php
 // Define la vista a usar
-$view = "changer_password.php";
+$view = "change_password.php";
 
 // Incluye el archivo de configuración de la aplicación
 require_once "config.php";
