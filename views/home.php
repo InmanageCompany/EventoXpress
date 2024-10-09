@@ -2,10 +2,6 @@
     <div class="container">
         <h1> HACE REALIDAD TU <br> EVENTO SOÑADO</h1>
         <p id="home_costado">En EventoXpress, hace realidad tus sueños con eventos únicos e inolvidables. Nos encargamos de ser los intermediarios entre los usuarios y organizadores para que disfrutes al máximo de tu evento. </p>
-        <div id="register-login-box">
-            <a href="../<?php echo APP_URL?>register.php"><button id="register_right">Registrarse</button></a>
-            <a href="../<?php echo APP_URL?>login.php"><button id="login_left">Iniciar Sesión</button></a>
-        </div>
         <div id="imgcontainerhero">
                 <div class="content">
                     <img src="<?php echo APP_URL ?>../views/img/salon2.jpeg" class="imgcircular2">
@@ -13,6 +9,14 @@
                         <img src="<?php echo APP_URL ?>../views/img/salon1.jpeg" class="imgcircular">
                     </div>
                 </div>
+        </div>
+        <div id="register-login-box">
+            <form action="../<?php echo APP_URL?>register.php">
+                <button id="register_right">Registrarse</button>
+            </form>
+            <form action="../<?php echo APP_URL?>login.php">
+                <button id="login_left">Iniciar Sesión</button>
+            </form>
         </div>
     </div>
 </section>

@@ -240,7 +240,7 @@ p#home_costado{
     align-items: center;
     bottom: 300px; /* Ajustamos más el valor de bottom */
     left: 100px; /* Acercamos más la imagen circular a la grande */
-    z-index: 1; /* Aseguramos que esté encima de la imagen grande */
+    z-index: 0; /* Aseguramos que esté encima de la imagen grande */
 }
 
 .puerta {

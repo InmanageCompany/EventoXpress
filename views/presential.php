@@ -1,15 +1,18 @@
 <body>
     <div class="eventos-main-container">
         <!-- Tarjeta 1 -->
-        <div class="eventos-event-card">
-            <div class="eventos-event-label">PALERMO</div>
-            <div class="eventos-event-image" style="background-image: url('image1.jpg');"></div>
-            <div class="eventos-event-info">
-                <span>Showroom Palermo</span>
-                <p>Tu showroom o pop up store en Palermo.</p>
+        <a href="../<?php echo APP_URL?>login.php">
+            <div class="eventos-event-card">
+                <div class="eventos-event-label">PALERMO</div>
+                <div class="eventos-event-image" style="background-image: url('image1.jpg');"></div>
+                <div class="eventos-event-info">
+                    <span>Showroom Palermo</span>
+                    <p>Tu showroom o pop up store en Palermo.</p>
+                </div>
+                s<div class="eventos-event-date">05 Ago 2024<br>10 Hrs</div>
             </div>
-            <div class="eventos-event-date">05 Ago 2024<br>10 Hrs</div>
-        </div>
+        </a>
+        
         
         <!-- Tarjeta 2 -->
         <div class="eventos-event-card">

@@ -3,13 +3,13 @@
     <section class="aparevent">
         <div class="container">
             <!-- Evento 1 -->
-            <div class="aparevents">
-                <img src="<?php echo APP_URL ?>../views/img/showroom.png" alt="Imagen del Evento" class="imgevents">
-                <p></p>
-                <p>Nombre del evento:</p>
-                <h2>Fecha:</h2><p>dd/mm/aaaa</p>
-                <h2>Hora:</h2><p>hh:mm</p>
-            </div>
+                <div class="aparevents">
+                    <img src="<?php echo APP_URL ?>../views/img/showroom.png" alt="Imagen del Evento" class="imgevents">
+                    <p></p>
+                    <p>Nombre del evento:</p>
+                    <h2>Fecha:</h2><p>dd/mm/aaaa</p>
+                    <h2>Hora:</h2><p>hh:mm</p>
+                </div>
 
             <!-- Evento 2 -->
             <div class="aparevents">
