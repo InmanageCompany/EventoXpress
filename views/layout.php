@@ -58,39 +58,62 @@
 
    
 </body> 
-<footer class="ayuda">
-        <!-- Footer content -->     
-            <img src="views/img/logop.png" alt="logop" width="65" height="65">  <h2 class="eventoxpress">EVENTOXPRESS</h2>
-        <p class="oracion">Eleginos para poder tener la mejor experiencia en <br> el lugar de tus sueños.</p>
-        <div class="social">
-            <a href="#" style="color: #fff; text-decoration: none;">FB</a>
-            <a href="#" class="social2">TW</a>
-            <a href="#" class="social2">IG</a>
-
-            <div class="info">
-            <ul>
-                <a href="#" class="info2">Conócenos</a>
-                <br>
-                <a href="#" class="info2">Desarrolladores</a>
-                <br>
-                <a href="#" class="info2">Contacto</a>
-                <br>
-                <a href="#" class="info2">Términos y Política de Privacidad</a>
-            </ul>
-        </div>
-
-        <div class="suscripcion">
-            <p>Suscribite para recibir novedades, descuentos y adelantos.</p>
-            <div class="suscribite">
-                <input type="email" placeholder="Ingresar Email">
-                <button>SUBSCRIBE</button>
+    <footer class="everything">
+        <div class="group-1">
+            <div class="box">
+                 <figure>
+                     <a href="#">
+                        <img src="views/img/icon.png" alt="icon" width="365">
+                    </a>
+                </figure>
             </div>
-        </div>
+            <div class="box">
+                <p>Eleginos para poder tener la mejor experiencia en <br> lugar de tus sueños.</p>
+            </div>
+            <div class="fb">
+                <a href="#">
+                    <img src="views/img/icon-facebook.png" alt="fb">
+                </a>
+            </div>
+            <div class="tw">
+                <a href="#">
+                   <img src="views/img/icn-twitter.png" alt="tw">
+                </a>
+            </div>
+            <div class="ig">
+                <a href="#">
+                    <img src="views/img/dashicons--instagram.png" alt="ig">
+                </a>
+            </div>
+            <div class="inf">
+                <ul>
+                    <a href="#" class="inf-2">Conócenos</a>
+                    <br>
+                    <a href="#" class="inf-2">Desarrolladores</a>
+                    <br>
+                    <a href="#" class="inf-2">Contacto</a>
+                    <br>
+                    <a href="#" class="inf-2">Términos y Política de Privacidad</a>
+                </ul>
+            </div>
+                <!-- Footer content -->     
 
-        <div class="priv">
-            <p>© 2024 Todos los derechos reservados: EventoXpress®</p>
-        </div>
-       
+            <div class="subscribe">
+                    <p>Suscribite para recibir novedades, descuentos y adelantos.</p>
+            </div>
+            <div class="email">
+                <input type="email" placeholder="Ingresar Email">
+            </div>
+            <!-- <div class="btn-subscribe">
+                <button style="width: 115px; background-color: #fff; color: #000; height: 40px;
+                font-size: 14px; font-weight: bold; border-radius: 8px;">SUBSCRIBE</button>
+            </div> -->
+            <div class="rights">
+                <p style="font-size:14px">© 2024 Todos los derechos reservados: EventoXpress®</p>
+            </div>
+         </div>
+        
+
     </footer>
 
 </html>

@@ -40,6 +40,7 @@
                 <li><p>Acceso Rápido a Eventos: Los participantes pueden explorar una amplia gama de eventos disponibles, filtrados por intereses, ubicación y fecha, facilitando su participación.</p></li>
                 <li><p>Experiencia Personalizada: Gracias a la personalización, los usuarios pueden recibir recomendaciones de eventos según sus preferencias y comportamientos anteriores.</p></li>
             </ul>
-            
+            <br>
+            <br>
         </div>
 </section>

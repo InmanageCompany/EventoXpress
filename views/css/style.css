@@ -8,6 +8,7 @@ body {
     margin: 0;
     background-color: black;
     color: white;
+    overflow-x: hidden;
 }
 
 /* Tipografía */
@@ -139,6 +140,94 @@ footer {
     background-color: #111111;
     height: 280px;
 }
+
+.box img{
+    width: 320px;
+    transform: translate(50px, 120%);
+}
+
+.box p{
+    font-size: 14px;
+    transform: translate(50px, 215%);
+}
+
+
+.fb img{
+    width: 25px;
+    height: 25px;
+    transform: translate(50px, 390%);
+}
+
+.tw img{
+    width: 22px;
+    height: 22px;
+    transform: translate(120px, 313%);
+}
+
+.ig img{
+    width: 25px;
+    height: 25px;
+    transform: translate(190px, 170%);
+}
+
+.inf{
+    color: #fff;
+    position: absolute;
+    top: 1510px;
+    left: 530px;
+}
+
+.inf-2{
+    display: block;
+    margin-bottom: -8px;
+    color: #fff;
+    text-decoration: none; /*saca la línea del texto*/
+    font-size: 14px;
+}
+
+.subscribe p{
+    font-size: 14px;
+    position: absolute;
+    top: 1500px;
+    left: 920px;
+    font-weight: 600;
+}
+
+.email input{
+    position: absolute;
+    top: 1535px;
+    left: 920px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #111111;
+    font-size: 14px;
+    color: #fff;
+    width: 365px;
+    height: 43px;
+    text-indent: 10px; /*ingresar email, lo mueve hacia la derecha*/
+}
+
+.btn-subscribe{
+    background-color: #fff;
+    color: #000;
+    position: absolute;
+    top: 1535px;
+    left: 1175px;
+    width: 115px;
+    height: 44px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.rights{
+    font-size: 14px;
+    position: absolute;
+    top: 1595px;
+    left: 920px;
+}
+
 
 /*parte del home*/
 section.general{
