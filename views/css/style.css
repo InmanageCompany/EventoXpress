@@ -232,3 +232,98 @@ body#home #register {
 body#home #login {
     margin-left: 0.52%;
 }
+
+/* parte de successful registration*/
+body#successful_registration div.text_register{
+    text-align: center;
+ }
+ 
+ body#successful_registration p.register_color{
+     color: #818181;
+ }
+
+
+ body#successful_registration button {
+    font-size: 1.5em;
+    font-weight: 100;
+    padding: 10px 50px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255);
+    color: white;
+    background-color: black;
+    cursor: pointer;
+}
+
+
+body#successful_registration button:hover {
+    color: rgb(185, 184, 184);
+}
+/* parte de successful registration*/
+
+
+/* parte de recover password*/
+body#recover_password main.container{
+    max-width: 1000px;
+    margin: auto;
+}
+
+body#recover_password main.recover{
+    text-align: center;
+    padding: 50px;
+    border-radius: 20px;
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(15, 15, 15);
+}
+
+
+body#recover_password button {
+    font-size: 1.5em;
+    font-weight: 100;
+    padding: 10px 50px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255);
+    color: white;
+    background-color: black;
+    cursor: pointer;
+}
+
+
+body#recover_password button:hover {
+    color: rgb(185, 184, 184);
+}
+
+
+body#recover_password form input, form select {
+    width: 360px;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background-color: #131313;
+    border: 1px solid #404040;
+    color: #fff;
+    font-size: 14px;
+}
+
+
+body#recover_password form select {
+    width: 380px;
+    height: 40px;
+    padding-left: 7px;
+}
+
+
+/* Placeholder dentro del input */
+body#recover_password form input::placeholder{
+    color: #fff;
+}
+
+
+body#recover_password a.link_recover{
+    color: #818181;
+}
+
+
+
+/* parte de recover password*/
+
