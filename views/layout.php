@@ -14,86 +14,48 @@
 <body>
     <header>
         <div class="container">
-             
             <nav>
-                <p class="logo"> EVENTOXPRESS </p>
-                <a class="se" href="<?php echo APP_URL ?>../">Cargar evento</a>
+                <a class="logo" href="<?php echo APP_URL ?>../index.php">EVENTOXPRESS</a>
+
+                <!-- Menu dentro del nav -->
                 <div class="dropdown2">
                     <div class="menu-icon" onclick="toggleMenu()">
-                     <img src="<?php echo APP_URL ?>../views/img/menu.png" alt="Menú" class="dropbtn">
+                        <img src="<?php echo APP_URL ?>../views/img/menu.png" alt="Menú" class="dropbtn">
                     </div>
-                    <div class="dropdown-content">
-                        <a href="#">Presencial</a>
-                        <a href="#">Streaming</a>
-                    </div>
-                </div>    
+                    <ul class="dropdown-menu">
+                        <li><a href="<?php echo APP_URL ?>../presential.php">Presencial</a></li>
+                        <li><a href="#">Streaming</a></li>
+                    </ul>
+                </div>
             </nav>
-            
+        </div>
     </header>
-    
-    
+
     <main class="container">
         <?php include_once "views/" . ('../' . ($view ?? "home.php")); ?>
     </main>
 
     <footer class="everything">
-        <div class="group-1">
-            <div class="box">
-                <figure>
-                    <a href="#">
-                        <img src="views/img/icon.png" alt="Icono de EventoXpress" width="365">
-                    </a>
-                </figure>
-            </div>
-            <div class="box">
-                <p>Elíjanos para poder tener la mejor experiencia en <br> el lugar de tus sueños.</p>
-            </div>
-            <div class="social-icons">
-                <a href="#" aria-label="Facebook">
-                    <img src="views/img/icon-facebook.png" alt="Facebook">
-                </a>
-                <a href="#" aria-label="Twitter">
-                    <img src="views/img/icn-twitter.png" alt="Twitter">
-                </a>
-                <a href="#" aria-label="Instagram">
-                    <img src="views/img/dashicons--instagram.png" alt="Instagram">
-                </a>
-            </div>
-            <div class="inf">
-                <ul>
-                    <li><a href="#" class="inf-2">Conócenos</a></li>
-                    <li><a href="#" class="inf-2">Desarrolladores</a></li>
-                    <li><a href="#" class="inf-2">Contacto</a></li>
-                    <li><a href="#" class="inf-2">Términos y Política de Privacidad</a></li>
-                </ul>
-            </div>
-            <div class="subscribe">
-                <p>Suscríbete para recibir novedades, descuentos y adelantos.</p>
-                <div class="email">
-                    <input type="email" placeholder="Ingresar Email" aria-label="Correo electrónico para suscripción">
-                    <button type="button">SUBSCRIBE</button>
-                </div>
-            </div>
-            <div class="rights">
-                <p style="font-size:14px">© 2024 Todos los derechos reservados: EventoXpress®</p>
-            </div>
-         </div>
+        <!-- Contenido del footer -->
     </footer>
 
+    <!-- Script para manejar el menú desplegable -->
     <script>
-        document.addEventListener('click', function(event) {
-            const menu = document.querySelector('.dropdown-menu');
-            const menuIcon = document.querySelector('.menu-icon');
-
-            if (!menu.contains(event.target) && !menuIcon.contains(event.target)) {
-                menu.style.display = 'none'; 
-            }
-        });
-
         function toggleMenu() {
             const menu = document.querySelector('.dropdown-menu');
             menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
         }
+
+        document.addEventListener('click', function(event) {
+            const menu = document.querySelector('.dropdown-menu');
+            const menuIcon = document.querySelector('.menu-icon');
+
+            // Cierra el menú si se hace clic fuera de él
+            if (!menu.contains(event.target) && !menuIcon.contains(event.target)) {
+                menu.style.display = 'none';
+            }
+        });
     </script>
 </body>
+
 </html>
