@@ -1,15 +1,15 @@
-<body>
+<body id="events_exten">
     <!-- Sección para mostrar los eventos -->
     <section class="aparevent">
         <div class="container">
             <!-- Evento 1 -->
-                <div class="aparevents">
-                    <img src="<?php echo APP_URL ?>../views/img/showroom.png" alt="Imagen del Evento" class="imgevents">
-                    <p></p>
-                    <p>Nombre del evento:</p>
-                    <h2>Fecha:</h2><p>dd/mm/aaaa</p>
-                    <h2>Hora:</h2><p>hh:mm</p>
-                </div>
+            <div class="aparevents">
+                <img src="<?php echo APP_URL ?>../views/img/showroom.png" alt="Imagen del Evento" class="imgevents">
+                <p>Localización del evento</p>
+                <p>Nombre del evento</p>
+                <h2>Fecha:</h2><p>dd/mm/aaaa</p>
+                <h2>Hora:</h2><p>hh:mm</p>
+            </div>
 
             <!-- Evento 2 -->
             <div class="aparevents">
@@ -161,6 +161,6 @@
     </section>
 
     <form action="#" id="morevents"> <!-- Botón para más eventos -->
-        <button id="butext">Ver más eventos</button>
+        <button type="submit" id="butext">Ver más eventos</button>
     </form>
 </body>

@@ -1,15 +1,17 @@
-<body>
+<body id="recover_password">
     <div class="container">
-        <div class="recover">
-            <h1> Recuperar contraseña</h1>
+        <header>
+            <h1>Recuperar Contraseña</h1>
+        </header>
+        <main class="recover">
             <p>Escribe la dirección de correo electrónico que usaste para registrarte. Te enviaremos un correo con tu nueva contraseña.</p>
             <form>
                 <input type="email" id="email" name="email" placeholder="Correo Electrónico" required>
                 <br>
-                <button type="submit"> Recuperar contraseña</button>
+                <button type="submit" aria-label="Recuperar contraseña">Recuperar Contraseña</button>
             </form>
-            <p>¿No Tenés Cuenta?<a href="#">Registrate</a></p>
-            <p> O por lo contrario, <a href="#"> ¿Ya estas registrado?</a></p>
-        </div>
+            <p>¿No tenés cuenta? <a href="#">Regístrate</a></p>
+            <p>O, por el contrario, <a href="#">¿Ya estás registrado?</a></p>
+        </main>
     </div>
 </body>

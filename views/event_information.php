@@ -1,10 +1,8 @@
-<body>
-    <body class="mi-proyecto">
-
+<body id="event_information">
     <header>
         <div class="event-info">
             <h1>TU SHOWROOM O POP UP STORE EN PALERMO</h1>
-            <p><span class="date">Lunes 5 De Agosto 2024 - 10:00hrs</span></p>
+            <p><span class="date">Lunes 5 de agosto 2024 - 10:00 hrs</span></p>
         </div>
         <div class="location-info">
             <p>VARIAS LOCACIONES</p>
@@ -24,7 +22,7 @@
                 <table>
                     <thead>
                         <tr>
-                            <th>Tipo De Ticket</th>
+                            <th>Tipo de Ticket</th>
                             <th>Valor</th>
                             <th>Cantidad</th>
                             <th>Total</th>
@@ -78,6 +76,3 @@
         <button class="heart-btn">❤️</button>
     </footer>
 </body>
-
-</body>
-</html>

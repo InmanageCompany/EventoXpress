@@ -1,210 +1,147 @@
-<body>
+<body id="form_eventP">
   <div class="container">
-        <main>
-                <div class="form-left">
-                    <!-- Cuadrado grande para la información -->
-                    <form >  
-                        <h2 class="sub-title">Crea tu evento presencial</h2>
+    <main>
+      <div class="form-left">
+        <!-- Cuadrado grande para la información -->
+        <form>
+          <h2 class="sub-title">Crea tu evento presencial</h2>
 
-                        <div class="movemove">
-                                    <h3>ingrese Los Datos De Tu Evento </h3>
-                                    <div class="fila1">
-                                        <div class="form-group" >
-                                            <label for="country-destination">País Destino:</label><br>
-                                            <select id="country-destination" name="country-destination">
-                                                <option value="" disabled selected>Elija un país</option>
-                                                <option value="country1">Argentina</option>
-                                                <option value="country2">Venezuela</option>
-                                                <option value="country3">Uruguay</option>
-                                            </select>
-                                        </div>
+          <div class="movemove">
+            <h3>Ingresa los datos de tu evento</h3>
+            <div class="fila1">
+              <div class="form-group">
+                <label for="country-destination">País Destino:</label><br>
+                <select id="country-destination" name="country-destination">
+                  <option value="" disabled selected>Elija un país</option>
+                  <option value="country1">Argentina</option>
+                  <option value="country2">Venezuela</option>
+                  <option value="country3">Uruguay</option>
+                </select>
+              </div>
 
-                                        <div class="form-group" >
-                                            <label for="event-type">Tipo de Evento:</label><br>
-                                            <select id="event-type" name="event-type">
-                                                <option value="" disabled selected>Elija un tipo de evento</option>
-                                                <option value="event1">Público</option>
-                                                <option value="event2">Privado</option>
-                                            </select>
-                                        </div>
-                                    </div>
-                                        <!--  FILA 2, 3, 4 y 5-->
-                                        <div class="form-group">
-                                            <label for="event-type">Este Evento Es Para Personas Mayores De Edad:</label><br>
-                                            <select id="event-type" name="event-type">
-                                                <option value="" disabled selected>...</option>
-                                                <option value="event1">si</option>
-                                                <option value="event2">nao pringao</option>
-                                            </select>
-                                        </div>
-                                
-                                
-                                    <label for="destination">Nombre Del Evento:</label><br>
-                                    <input type="text" id="destination" name="destination" placeholder="Escribí Acá el nombre De Tu Evento">
-                                    <br><!-- C-E--><br>
-                                    <label for="destination">Escribe La Categoria Del Evento</label><br>
-                                    <input type="text" id="destination" name="destination" placeholder="Escribí Hasta 3 Categorias">
-                                    <br><br>
-                                    <label for="info">Descripcion Del Evento</label>
-                                    <textarea id="info" name="info" rows="10" placeholder="descripcion..."></textarea>
-                                <!-- terminan las filas -->
-                                <br><br> 
-                                    <div class="form-group">
-                                        <label for="event-type">Fecha y Hora De Inicio De Tu Evento</label><br>
-                                        <select id="event-type" name="event-type">
-                                            <option value="" disabled selected>01</option>
-                                            <option value="event1">si</option>
-                                            <option value="event2">nao pringao</option>
-                                        </select>
-                                        <select id="event-type" name="event-type">
-                                            <option value="" disabled selected>Agosto</option>
-                                            <option value="event1">si</option>
-                                            <option value="event2">nao pringao</option>
-                                        </select>
-                                        <select id="event-type" name="event-type">
-                                            <option value="" disabled selected>2024</option>
-                                            <option value="event1">si</option>
-                                            <option value="event2">nao pringao</option>
-                                        </select>
-                                        <select id="event-type" name="event-type">
-                                            <option value="" disabled selected>Hora</option>
-                                            <option value="event1">si</option>
-                                            <option value="event2">nao pringao</option>
-                                        </select>
-                                    </div>
+              <div class="form-group">
+                <label for="event-type">Tipo de Evento:</label><br>
+                <select id="event-type" name="event-type">
+                  <option value="" disabled selected>Elija un tipo de evento</option>
+                  <option value="event1">Público</option>
+                  <option value="event2">Privado</option>
+                </select>
+              </div>
+            </div>
 
-                                    <div class="form-group" >
-                                            <label for="event-type">Fecha y Hora De Finalización De Tu Evento</label><br>
-                                                <select id="event-type" name="event-type">
-                                                    <option value="" disabled selected>01</option>
-                                                    <option value="event1">si</option>
-                                                    <option value="event2">nao pringao</option>
-                                                </select>
-                                                <select id="event-type" name="event-type">
-                                                    <option value="" disabled selected>Agosto</option>
-                                                    <option value="event1">si</option>
-                                                    <option value="event2">nao pringao</option>
-                                                </select>
-                                                <select id="event-type" name="event-type">
-                                                    <option value="" disabled selected>2024</option>
-                                                    <option value="event1">si</option>
-                                                    <option value="event2">nao pringao</option>
-                                                </select>
-                                                <select id="event-type" name="event-type">
-                                                    <option value="" disabled selected>Hora</option>
-                                                    <option value="event1">si</option>
-                                                    <option value="event2">nao pringao</option>
-                                                </select>
-                                    </div>
-                                    <br>
-                                        <div class="fila1">
-                                            <div class="form-group" >
-                                                <label for="country-destination">Provincia:</label><br>
-                                                <select id="country-destination" name="country-destination">
-                                                    <option value="" disabled selected>selecionar</option>
-                                                    <option value="country1">chubut</option>
-                                                    <option value="country2">Rio Negro</option>
-                                                    <option value="country3">Mendoza</option>
-                                                </select>
-                                            </div>
+            <div class="form-group">
+              <label for="age-restriction">Este evento es para personas mayores de edad:</label><br>
+              <select id="age-restriction" name="age-restriction">
+                <option value="" disabled selected>Seleccione...</option>
+                <option value="yes">Sí</option>
+                <option value="no">No</option>
+              </select>
+            </div>
 
-                                            <div class="form-group" >
-                                                <label for="event-type">Localidad:</label><br>
-                                                <select id="event-type" name="event-type">
-                                                    <option value="" disabled selected>Selecionar</option>
-                                                    <option value="event1">montevideo</option>
-                                                    <option value="event2">cañuelas</option>
-                                                </select>
-                                            </div>
-                                        </div> 
-                                        
-                                        
-                                                <!-- C-E--><br>
-                                                <label for="destination">Dirección:</label><br>
-                                                <input type="text" id="destination" name="destination" placeholder="Escribí La Dirección Acá">
-                                            
-                                                <br><br>
-                                                <div class="form-group">
-                                                    <label for="country-destination">Ingresa El Numero De Entradas Disponibles:</label>
-                                                <br>  <select id="country-destination" name="country-destination">
-                                                        <option value="" disabled selected>Elija un país</option>
-                                                        <option value="country1">Argentina</option>
-                                                        <option value="country2">Venezuela</option>
-                                                        <option value="country3">Uruguay</option>
-                                                    </select>
-                                                </div>
+            <label for="event-name">Nombre del Evento:</label><br>
+            <input type="text" id="event-name" name="event-name" placeholder="Escriba aquí el nombre de su evento" required>
+            <br><br>
+            <label for="event-category">Escribe la categoría del evento:</label><br>
+            <input type="text" id="event-category" name="event-category" placeholder="Escriba hasta 3 categorías">
+            <br><br>
+            <label for="event-description">Descripción del Evento:</label>
+            <textarea id="event-description" name="event-description" rows="10" placeholder="Descripción..." required></textarea>
 
-                                            <br><br>
-                                                <!-- fila11-->
-                                            <div class="fila11">     
-                                                <div class="form-group">
-                                                    <label for="country-destination">VIP Platinum:</label>
-                                                    <select id="country-destination" name="country-destination">
-                                                        <option value="" disabled selected>0</option>
-                                                        <option value="country1"> Arg</option>
-                                                        <option value="country2">US</option>
-                                                        <option value="country3">EU</option>
-                                                    </select>
-                                                </div>
-                                        
-                                                <div class="form-group">
-                                                    <label for="country-destination">Premium:</label>
-                                                    <select id="country-destination" name="country-destination">
-                                                        <option value="" disabled selected>0</option>
-                                                        <option value="country1"> Arg</option>
-                                                        <option value="country2">US</option>
-                                                        <option value="country3">EU</option>
-                                                    </select>
-                                                </div>
+            <br><br>
+            <div class="form-group">
+              <label for="event-start">Fecha y Hora de Inicio del Evento:</label><br>
+              <input type="date" id="event-start-date" name="event-start-date" required>
+              <input type="time" id="event-start-time" name="event-start-time" required>
+            </div>
 
-                                                <div class="form-group">
-                                                    <label for="country-destination">General:</label>
-                                                    <select id="country-destination" name="country-destination">
-                                                        <option value="" disabled selected>0</option>
-                                                        <option value="country1"> Arg</option>
-                                                        <option value="country2">US</option>
-                                                        <option value="country3">EU</option>
-                                                    </select>
-                                                </div>
-                                            </div>
-                    </div>
-              </form>
-             </div>
+            <div class="form-group">
+              <label for="event-end">Fecha y Hora de Finalización del Evento:</label><br>
+              <input type="date" id="event-end-date" name="event-end-date" required>
+              <input type="time" id="event-end-time" name="event-end-time" required>
+            </div>
+            <br>
+            <div class="fila1">
+              <div class="form-group">
+                <label for="province">Provincia:</label><br>
+                <select id="province" name="province">
+                  <option value="" disabled selected>Seleccionar</option>
+                  <option value="chubut">Chubut</option>
+                  <option value="rio-negro">Río Negro</option>
+                  <option value="mendoza">Mendoza</option>
+                </select>
+              </div>
 
+              <div class="form-group">
+                <label for="locality">Localidad:</label><br>
+                <select id="locality" name="locality">
+                  <option value="" disabled selected>Seleccionar</option>
+                  <option value="montevideo">Montevideo</option>
+                  <option value="cañuelas">Cañuelas</option>
+                </select>
+              </div>
+            </div>
 
-        </main>
-        <aside>
-            <!-- Cuadrado pequeño para la imagen y botones -->
-            <div class="form-right">
-              
-                <div class="image-upload">
-                    <p>Inserte una imagen:</p>
-                    <input type="file" id="image" name="image">
-                </div>
-                
-                <br>
-            
-               
-            </div> 
-            <div class="buttons">
-                    <button type="button">Cancelar</button> <br>
-                    <button type="button">crear</button>
-                </div>
-        </aside>
-    </div>
-    <!--
-    <script>
-        
-        // JavaScript para manejar la selección de provincia
-        document.addEventListener('DOMContentLoaded', function() {
-            const selectElement = document.getElementById('province');
+            <br>
+            <label for="address">Dirección:</label><br>
+            <input type="text" id="address" name="address" placeholder="Escriba la dirección aquí" required>
 
-            selectElement.addEventListener('change', function() {
-                // Aquí se actualiza el valor seleccionado en la casilla
-                // Si se requiere alguna acción adicional, se puede agregar aquí
-                console.log('Provincia seleccionada:', this.value);
-            });
-        });
-    </script>
-    -->
+            <br><br>
+            <div class="form-group">
+              <label for="available-tickets">Número de Entradas Disponibles:</label>
+              <br>
+              <input type="number" id="available-tickets" name="available-tickets" min="1" placeholder="Ingrese la cantidad" required>
+            </div>
+
+            <br><br>
+            <!-- fila11-->
+            <div class="fila11">
+              <div class="form-group">
+                <label for="vip-tickets">VIP Platinum:</label>
+                <input type="number" id="vip-tickets" name="vip-tickets" min="0 value="0" placeholder="0">
+              </div>
+
+              <div class="form-group">
+                <label for="premium-tickets">Premium:</label>
+                <input type="number" id="premium-tickets" name="premium-tickets" min="0" value="0" placeholder="0">
+              </div>
+
+              <div class="form-group">
+                <label for="general-tickets">General:</label>
+                <input type="number" id="general-tickets" name="general-tickets" min="0" value="0" placeholder="0">
+              </div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </main>
+    <aside>
+      <!-- Cuadrado pequeño para la imagen y botones -->
+      <div class="form-right">
+        <div class="image-upload">
+          <p>Inserte una imagen:</p>
+          <input type="file" id="image" name="image" required>
+        </div>
+
+        <br>
+      </div>
+      <div class="buttons">
+        <button type="button">Cancelar</button> <br>
+        <button type="submit" form="eventForm">Crear</button>
+      </div>
+    </aside>
+  </div>
+  <!--
+  <script>
+      // JavaScript para manejar la selección de provincia
+      document.addEventListener('DOMContentLoaded', function() {
+          const selectElement = document.getElementById('province');
+
+          selectElement.addEventListener('change', function() {
+              // Aquí se actualiza el valor seleccionado en la casilla
+              // Si se requiere alguna acción adicional, se puede agregar aquí
+              console.log('Provincia seleccionada:', this.value);
+          });
+      });
+  </script>
+  -->
 </body>
