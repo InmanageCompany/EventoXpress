@@ -14,23 +14,24 @@
 <body>
     <header>
         <div class="container">
+             
             <nav>
-                <p class="logo"><img src="" alt="Logo de EventoXpress"> EVENTOXPRESS </p>
-            
-                <div class="drop-down1">
+                <p class="logo"> EVENTOXPRESS </p>
+                <a class="se" href="<?php echo APP_URL ?>../">Cargar evento</a>
+                <div class="dropdown2">
                     <div class="menu-icon" onclick="toggleMenu()">
-                        <img src="<?php echo 'views/img/menu.png'; ?>" alt="Abrir menú">
+                     <img src="<?php echo APP_URL ?>../views/img/menu.png" alt="Menú" class="dropbtn">
                     </div>
-                    
-                    <div class="dropdown-menu">
-                        <a href="../<?php echo APP_URL?>presential.php">Presencial</a>
-                        <a href="../<?php echo APP_URL?>streaming.php">Streaming</a>
+                    <div class="dropdown-content">
+                        <a href="#">Presencial</a>
+                        <a href="#">Streaming</a>
                     </div>
                 </div>    
             </nav>
-        </div>
+            
     </header>
-
+    
+    
     <main class="container">
         <?php include_once "views/" . ('../' . ($view ?? "home.php")); ?>
     </main>

@@ -25,7 +25,7 @@
                     </div>
                 </div>
                 
-                <div class="dropdown1">
+                <div class="dropdown2">
                     <img src="<?php echo APP_URL ?>../views/img/menu.png" alt="Menú" class="dropbtn">
                     <div class="dropdown-content">
                         <a href="#">Presencial</a>
