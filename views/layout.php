@@ -16,7 +16,6 @@
         <div class="container">
             <nav>
                 <a class="logo" href="<?php echo APP_URL ?>../index.php">EVENTOXPRESS</a>
-
                 <!-- Menu dentro del nav -->
                 <div class="dropdown2">
                     <div class="menu-icon" onclick="toggleMenu()">
