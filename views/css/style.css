@@ -265,7 +265,6 @@ body#successful_registration div.text_register{
      color: #818181;
  }
 
-
  body#successful_registration button {
     font-size: 1.5em;
     font-weight: 100;
@@ -277,12 +276,10 @@ body#successful_registration div.text_register{
     cursor: pointer;
 }
 
-
 body#successful_registration button:hover {
     color: rgb(185, 184, 184);
 }
 /* parte de successful registration*/
-
 
 /* parte de recover password*/
 body#recover_password main.container{
@@ -298,7 +295,6 @@ body#recover_password main.recover{
     background-color: rgb(15, 15, 15);
 }
 
-
 body#recover_password button {
     font-size: 1.5em;
     font-weight: 100;
@@ -310,11 +306,9 @@ body#recover_password button {
     cursor: pointer;
 }
 
-
 body#recover_password button:hover {
     color: rgb(185, 184, 184);
 }
-
 
 body#recover_password form input, form select {
     width: 360px;
@@ -328,19 +322,16 @@ body#recover_password form input, form select {
     font-size: 14px;
 }
 
-
 body#recover_password form select {
     width: 380px;
     height: 40px;
     padding-left: 7px;
 }
 
-
 /* Placeholder dentro del input */
 body#recover_password form input::placeholder{
     color: #fff;
 }
-
 
 body#recover_password a.link_recover{
     color: #818181;
@@ -373,13 +364,11 @@ body#change_password form input, form select {
     font-size: 14px;
 }
 
-
 body#change_password form select {
     width: 380px;
     height: 40px;
     padding-left: 7px;
 }
-
 
 /* Placeholder dentro del input */
 body#change_password form input::placeholder{
@@ -396,7 +385,6 @@ body#change_password button {
     background-color: black;
     cursor: pointer;
 }
-
 
 body#change_password button:hover {
     color: rgb(185, 184, 184);
