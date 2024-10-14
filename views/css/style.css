@@ -322,8 +322,200 @@ body#recover_password form input::placeholder{
 body#recover_password a.link_recover{
     color: #818181;
 }
-
-
-
 /* parte de recover password*/
 
+/* parte de changer password*/
+body#change_password div.container{
+    max-width: 1000px;
+    margin: auto;
+}
+
+body#change_password div.cover{
+    text-align: center;
+    padding: 50px;
+    border-radius: 20px;
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(15, 15, 15);
+}
+
+body#change_password form input, form select {
+    width: 360px;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background-color: #131313;
+    border: 1px solid #404040;
+    color: #fff;
+    font-size: 14px;
+}
+
+
+body#change_password form select {
+    width: 380px;
+    height: 40px;
+    padding-left: 7px;
+}
+
+
+/* Placeholder dentro del input */
+body#change_password form input::placeholder{
+    color: #fff;
+}
+
+body#change_password button {
+    font-size: 1.5em;
+    font-weight: 100;
+    padding: 10px 50px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255);
+    color: white;
+    background-color: black;
+    cursor: pointer;
+}
+
+
+body#change_password button:hover {
+    color: rgb(185, 184, 184);
+}
+/* parte de changer password*/
+
+/* parte de profile */
+body#profile main.container{
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column; /* Cambia a row si deseas que estén uno al lado del otro */
+    align-items: center; /* Centra horizontalmente */
+}
+
+body#profile .agrupbutton, .profile-info {
+    margin: 1000px; /* Espaciado entre los elementos */
+}
+
+body#profile .agrupbutton{
+    float: left; /* Coloca agrupbutton a la izquierda */
+    margin-right: 20px; /* Espacio entre agrupbutton y profile */
+}
+
+body#profile div.profile-info{
+    padding: 5px 20%;
+    border-radius: 20px;
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(15, 15, 15);
+    padding-left: 30px;
+    margin-left: 495px;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+
+body#profile .posbarra{
+    text-align: start;
+}
+
+body#profile .barra{
+    border: none;         /* Quita el borde predeterminado */
+  height: 2px;         /* Altura de la línea */
+  background-color: white; /* Color de la línea */
+  margin: 20px 0;      /* Espacio arriba y abajo */
+  width: 50%;
+  margin-top: 50px;
+}
+
+body#profile img.profile{
+    width: 350px;
+    height: auto;
+    margin-left: 450px;
+}
+
+body#profile .image_profile{
+    text-align: end;
+    height: 23px;
+    width: 735px;
+}
+
+body#profile #buttagrup{
+    font-size: 4em;
+    font-weight: 100;
+    padding: 22px 125px;
+    border-top-left-radius: 20px;
+    color: white;
+    background-color: rgba(17, 17, 17);
+    cursor: pointer;
+    border-left: 10px solid rgba(255, 255, 255);
+    border-top: 0px;
+    border-right: 0px;
+    border-bottom: 0px;
+}
+
+body#profile #buttagrup2{
+    font-size: 4em;
+    font-weight: 100;
+    padding: 22px 71px;
+    color: white;
+    background-color: rgba(36, 36, 36);
+    cursor: pointer;
+    border-top: 0px;
+    border-right: 0px;
+    border-bottom: 0px;
+}
+
+body#profile #buttagrup3{
+    font-size: 4em;
+    font-weight: 100;
+    padding: 22px 110px;
+    color: white;
+    background-color: rgb(55, 55, 55);
+    cursor: pointer;
+    border-top: 0px;
+    border-right: 0px;
+    border-bottom: 0px;
+}
+
+body#profile #buttagrup4{
+    font-size: 4em;
+    font-weight: 100;
+    padding: 22px 50px;
+    color: white;
+    background-color: rgba(76, 76, 76);
+    cursor: pointer;
+    border-top: 0px;
+    border-right: 0px;
+    border-bottom: 0px;
+}
+
+body#profile #buttagrup5{
+    font-size: 4em;
+    font-weight: 100;
+    padding: 22.5px 154px;
+    border-bottom-left-radius: 20px;
+    color: white;
+    background-color: rgba(98, 98, 98);
+    cursor: pointer;
+    border-top: 0px;
+    border-right: 0px;
+    border-bottom: 0px;
+}
+
+body#profile button.buttprofile{
+    font-weight: 100;
+    padding: 10px 50px;
+    color: white;
+    background-color: rgb(73, 73, 73);
+    cursor: pointer;
+    border: 1px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+body#profile p.feature{
+    color: #818181;
+}
+
+body#profile .agrupp_p{
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px; 
+}
+/* parte de profile */
