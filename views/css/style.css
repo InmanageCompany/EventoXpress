@@ -6,7 +6,7 @@
 body {
     font-family: 'Inter', sans-serif;
     margin: 0;
-    padding: 0px;
+    padding: 0;
     background-color: black;
     color: white;
     overflow-x: hidden;
@@ -134,8 +134,31 @@ nav {
     color: white;
 }
 
+/* Footer */
+.grid-footer {
+    background-color: rgb(17, 17, 17);
+    width: 100%;
+    height: 400px;
+    align-items: center;
+    justify-content: center;
+
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+}
+
+.eventoxpress {
+    font-weight: bold;
+    opacity: 75%;
+    font-size: 40px;
+    cursor: pointer; /* Cambia el cursor para indicar que es clicable */
+}
+
+#column2 {
+    text-align: center;
+}
+
 /* Estilos específicos para la página de inicio */
-body#home {
+body#home #gral-home {
     margin: 0% 5.55%;
 }
 
@@ -225,11 +248,11 @@ body#home #register-login-box button:hover {
     color: rgb(152, 151, 136);
 }
 
-body#home #register {
+body#home .register {
     margin-right: 0.52%;
 }
 
-body#home #login {
+body#home .login {
     margin-left: 0.52%;
 }
 

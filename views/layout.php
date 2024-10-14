@@ -34,8 +34,35 @@
         <?php include_once "views/" . ('../' . ($view ?? "home.php")); ?>
     </main>
 
-    <footer class="everything">
-        <!-- Contenido del footer -->
+    <footer class="grid-footer">
+        <div id="column1">
+            <div style="display: flex; justify-content: center; align-items: center;">
+                <img src="views/img/logop.png" alt="Logo de EventoXpress" width="70" height="70">  
+                <p class="eventoxpress">EVENTOXPRESS</p>
+            </div>
+            <p class="oracion">Elíjanos para poder tener la mejor experiencia en <br> el lugar de tus sueños.</p>
+            <div class="social">
+                <a href="#" style="color: #fff; text-decoration: none;">FB</a>
+                <a href="https://x.com/azucar_pochoclo/likes" class="social2">TW</a>
+                <a href="#" class="social2">IG</a>
+            </div>
+        </div>
+
+        <div class="column2">
+            <a href="#" class="info2">Conócenos</a><br>
+            <a href="#" class="info2">Desarrolladores</a><br>
+            <a href="#" class="info2">Contacto</a><br>
+            <a href="#" class="info2">Términos y Política de Privacidad</a><br>
+        </div>
+
+        <div class="column3">
+            <p>Suscríbete para recibir novedades, descuentos y adelantos.</p>
+            <div class="suscribite">
+                <input type="email" placeholder="Ingresar Email" aria-label="Correo electrónico para suscripción">
+                <button type="button">SUSCRIBITE</button>
+            </div>
+            <p>© 2024 Todos los derechos reservados: EventoXpress®</p>
+        </div>
     </footer>
 
     <!-- Script para manejar el menú desplegable -->
@@ -53,6 +80,19 @@
             if (!menu.contains(event.target) && !menuIcon.contains(event.target)) {
                 menu.style.display = 'none';
             }
+        });
+
+
+        // Seleccionar el elemento con la clase "eventoxpress"
+        const eventoxpressElement = document.querySelector('.eventoxpress');
+
+        // Agregar evento de clic
+        eventoxpressElement.addEventListener('click', function() {
+            // Función para desplazarse hacia arriba con suavidad
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
         });
     </script>
 </body>
