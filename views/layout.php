@@ -38,7 +38,7 @@
         <div id="column1">
             <div style="display: flex; justify-content: center; align-items: center;">
                 <img src="views/img/logop.png" alt="Logo de EventoXpress" width="70" height="70" style="margin-rigth: 7px">  
-                <p class="eventoxpress" style="margin-left: 7px">EVENTOXPRESS</p>
+                <p id="EveXpr" style="margin-left: 7px">EVENTOXPRESS</p>
             </div>
             <p class="oracion">Elíjanos para poder tener la mejor experiencia en <br> el lugar de tus sueños.</p>
             <div class="social">
@@ -84,7 +84,7 @@
 
 
         // Seleccionar el elemento con la clase "eventoxpress"
-        const eventoxpressElement = document.querySelector('.eventoxpress');
+        const eventoxpressElement = document.querySelector('#EveXpr');
 
         // Agregar evento de clic
         eventoxpressElement.addEventListener('click', function() {
