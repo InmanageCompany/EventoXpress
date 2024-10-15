@@ -394,16 +394,14 @@ body#change_password button:hover {
 
 /* parte de profile */
 body#profile main.container{
-    max-width: 1400px;
+    max-width: 1315px;
     margin: auto;
     display: flex;
     flex-direction: column; /* Cambia a row si deseas que estén uno al lado del otro */
     align-items: center; /* Centra horizontalmente */
 }
 
-body#profile .agrupbutton, .profile-info {
-    margin: 1000px; /* Espaciado entre los elementos */
-}
+
 
 body#profile .agrupbutton{
     float: left; /* Coloca agrupbutton a la izquierda */
@@ -449,7 +447,7 @@ body#profile .image_profile{
 body#profile #buttagrup{
     font-size: 4em;
     font-weight: 100;
-    padding: 22px 125px;
+    padding: 22px 130px;
     border-top-left-radius: 20px;
     color: white;
     background-color: rgba(17, 17, 17);
@@ -463,7 +461,7 @@ body#profile #buttagrup{
 body#profile #buttagrup2{
     font-size: 4em;
     font-weight: 100;
-    padding: 22px 71px;
+    padding: 22px 76px;
     color: white;
     background-color: rgba(36, 36, 36);
     cursor: pointer;
@@ -475,7 +473,7 @@ body#profile #buttagrup2{
 body#profile #buttagrup3{
     font-size: 4em;
     font-weight: 100;
-    padding: 22px 110px;
+    padding: 22px 115px;
     color: white;
     background-color: rgb(55, 55, 55);
     cursor: pointer;
@@ -487,7 +485,7 @@ body#profile #buttagrup3{
 body#profile #buttagrup4{
     font-size: 4em;
     font-weight: 100;
-    padding: 22px 50px;
+    padding: 22px 55px;
     color: white;
     background-color: rgba(76, 76, 76);
     cursor: pointer;
@@ -499,7 +497,7 @@ body#profile #buttagrup4{
 body#profile #buttagrup5{
     font-size: 4em;
     font-weight: 100;
-    padding: 22.5px 154px;
+    padding: 22.5px 158px;
     border-bottom-left-radius: 20px;
     color: white;
     background-color: rgba(98, 98, 98);
