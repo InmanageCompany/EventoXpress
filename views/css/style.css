@@ -530,3 +530,135 @@ body#profile .agrupp_p{
     gap: 10px; 
 }
 /* parte de profile */
+
+
+
+
+/*parte de register*/
+
+
+body#register{
+    text-align: center;
+}
+
+
+body#register div.eventoxpress{
+    background-color: #131313;
+    padding: 30px;
+    border-radius: 40px;
+    width: 45%;
+    margin: -50px auto 0 auto;
+}
+
+
+body#register form input, form select{
+    background-color: #000;
+    color: #fff;
+    width: 430px;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 2px solid #404040;
+}
+
+
+body#register form input{
+    padding: 11px;
+}
+
+
+body#register ::placeholder{
+    color: #fff;
+}
+
+
+body#register button{
+    border: 2px solid #404040;
+    background-color: #000;
+    color: #fff;
+    width: 115px;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer; /* Cambia el cursor al pasar el mouse */
+}
+
+
+body#register button:hover {
+    color: rgb(152, 151, 136); /*Aplica color cuando el mouse esta en el botón*/
+}
+
+
+
+
+body#register select{
+    appearance: none; /* Elimina la flecha predeterminada */
+}
+
+
+body#register select#country{
+    box-sizing: border-box; /* Incluir padding en el ancho */
+    background-image: url('/24-4.12-eventoxpress/views/img/icon-world.png'); /* Ruta corregida */
+    background-repeat: no-repeat; /*Para que la imagen no se repita en el contenedor*/
+    background-position: right 10px center; /* Ajuste del icono */
+    background-size: 28px; /* Tamaño del icono */
+}
+
+
+body#register input[type="date"]{
+    font-family: 'Inter', sans-serif;
+}
+
+
+/*parte de log_out*/
+
+
+body#log_out{
+    text-align: center;
+}
+
+
+body#log_out #logout{
+    background-color: #131313;
+    padding: 35px;
+    border-radius: 40px;
+    width: 40%;
+    margin: -50px auto 0 auto;
+    border: 4px solid #404040;
+}
+
+
+body#log_out main#textlogout{
+    margin: -22px auto 0 auto;
+}
+
+
+body#log_out #confirm-logout{
+    background-color: #000;
+    border: 2px solid #404040;
+    color: #fff;
+    width: 140px;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer; /* Cambia el cursor al pasar el mouse */
+}
+
+
+body#log_out #cancel-logout{
+    background-color: #000;
+    border: 2px solid #404040;
+    color: #fff;
+    width: 115px;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer; /* Cambia el cursor al pasar el mouse */
+}
+
+
+body#log_out #confirm-logout:hover {
+    color: rgb(152, 151, 136); /*Aplica color cuando el mouse esta en el botón*/
+}
+
+
+body#log_out #cancel-logout:hover {
+    color: rgb(152, 151, 136); /*Aplica color cuando el mouse esta en el botón*/
+}
