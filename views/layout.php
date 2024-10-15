@@ -37,22 +37,22 @@
     <footer class="grid-footer">
         <div id="column1">
             <div style="display: flex; justify-content: center; align-items: center;">
-                <img src="views/img/logop.png" alt="Logo de EventoXpress" width="70" height="70">  
-                <p class="eventoxpress">EVENTOXPRESS</p>
+                <img src="views/img/logop.png" alt="Logo de EventoXpress" width="70" height="70" style="margin-rigth: 7px">  
+                <p class="eventoxpress" style="margin-left: 7px">EVENTOXPRESS</p>
             </div>
             <p class="oracion">Elíjanos para poder tener la mejor experiencia en <br> el lugar de tus sueños.</p>
             <div class="social">
-                <a href="#" style="color: #fff; text-decoration: none;">FB</a>
-                <a href="https://x.com/azucar_pochoclo/likes" class="social2">TW</a>
-                <a href="#" class="social2">IG</a>
+                <img src="<?php echo APP_URL ?>../views/icons/facebook.svg"></img>
+                <img src="<?php echo APP_URL ?>../views/icons/twitterX.svg"></img>
+                <img src="<?php echo APP_URL ?>../views/icons/instagram.svg"></img>
             </div>
         </div>
 
         <div class="column2">
-            <a href="#" class="info2">Conócenos</a><br>
-            <a href="#" class="info2">Desarrolladores</a><br>
-            <a href="#" class="info2">Contacto</a><br>
-            <a href="#" class="info2">Términos y Política de Privacidad</a><br>
+            <a href="#" class="info2" style="font-size: 18px">Conócenos</a><br>
+            <a href="#" class="info2" style="font-size: 18px">Desarrolladores</a><br>
+            <a href="#" class="info2" style="font-size: 18px">Contacto</a><br>
+            <a href="#" class="info2" style="font-size: 18px">Términos y Política de Privacidad</a><br>
         </div>
 
         <div class="column3">
