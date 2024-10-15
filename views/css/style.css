@@ -637,3 +637,214 @@ body#log_out #confirm-logout:hover {
 body#log_out #cancel-logout:hover {
     color: rgb(152, 151, 136); /*Aplica color cuando el mouse esta en el botón*/
 }
+
+/*parte de william*/
+
+/*william pagos*/
+.pagos-container {
+    width: 60%;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #333;
+    border-radius: 10px;
+}
+
+.pagos-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.pagos-header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.pagos-event-info {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.pagos-event-image img {
+    max-width: 150px;
+    margin-right: 20px;
+}
+
+.pagos-event-details {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pagos-event-details th, .pagos-event-details td {
+    padding: 10px;
+    border-bottom: 1px solid #555;
+}
+
+.pagos-event-details th {
+    text-align: left;
+    font-weight: normal;
+}
+
+.pagos-buyer-info, .pagos-payment-method {
+    margin-bottom: 20px;
+}
+
+.pagos-buyer-info h2, .pagos-payment-method h2 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.pagos-buyer-info form,
+.pagos-payment-method form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.pagos-buyer-info form label,
+.pagos-payment-method form label {
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+}
+
+.pagos-buyer-info form input,
+.pagos-payment-method form input,
+.pagos-payment-method form select {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #555;
+    background-color: #222;
+    color: white;
+}
+
+.pagos-total {
+    text-align: right;
+    margin-top: 20px;
+}
+
+.pagos-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.pagos-actions .pagos-cancel, .pagos-actions .pagos-buy {
+    padding: 15px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.pagos-actions .pagos-cancel {
+    background-color: #555;
+    color: white;
+}
+
+.pagos-actions .pagos-buy {
+    background-color: #f04e30;
+    color: white;
+}
+
+.pagos-actions .pagos-buy:hover {
+    background-color: #e03e20;
+}
+
+.pagos-actions .pagos-cancel:hover {
+    background-color: #444;
+}
+
+.pagos-disclaimer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #bbb;
+}
+
+/* inicio de presencial sin login william*/
+
+
+.eventos-main-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.eventos-event-card {
+    background-color: #1e1e1e;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px;
+    flex: 1 1 22%; /* Controla el ancho para filas de 4 tarjetas */
+    box-sizing: border-box;
+    max-width: 22%;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s;
+}
+
+.eventos-event-card:hover {
+    transform: scale(1.05);
+}
+
+.eventos-event-label {
+    background-color: #333;
+    padding: 20px 10px;
+    font-weight: bold;
+    color: #f9f9f9;
+}
+
+.eventos-event-image {
+    background-size: cover;
+    background-position: center;
+    height: 150px;
+}
+
+.eventos-event-info {
+    padding: 10px;
+    flex-grow: 1;
+}
+
+.eventos-event-info span {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.eventos-event-info p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+.eventos-event-date {
+    background-color: #333;
+    color: #f9f9f9;
+    padding: 10px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.eventos-button-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.eventos-button-container button {
+    background-color: #333;
+    color: #f9f9f9;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.eventos-button-container button:hover {
+    background-color: #555;
+}
+
+

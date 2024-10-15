@@ -1,4 +1,4 @@
-<body id="login">
+<body id="mi-proyecto">
     <div class="login-container">
         <div class="login-box">
             <header>
