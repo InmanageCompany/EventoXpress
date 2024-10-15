@@ -45,6 +45,14 @@ a {
 }
 
 /* Parte del layout (nav y footer) */
+/* Layout general de la página */
+.main-container {
+    margin: 50px 0;
+    padding: 20px;
+    background-color: #222;
+    border-radius: 10px;
+    color: white;
+}
 
 /* Nav */
 nav {
@@ -125,15 +133,6 @@ nav {
     display: block; /* Cambia a block para mostrar los elementos */
 }
 
-/* Layout general de la página */
-.main-container {
-    margin: 50px 0;
-    padding: 20px;
-    background-color: #222;
-    border-radius: 10px;
-    color: white;
-}
-
 /* Footer */
 .grid-footer {
     background-color: rgb(17, 17, 17);
@@ -153,7 +152,12 @@ nav {
     cursor: pointer; /* Cambia el cursor para indicar que es clicable */
 }
 
-/* Estilos específicos para la página de inicio */
+footer.grid-footer .column3 #btn-subscribe {
+    background-color: #000;
+}
+
+
+/* Parte home */
 body#home #gral-home {
     margin: 0% 5.55%;
 }
@@ -252,6 +256,7 @@ body#home .login {
     margin-left: 0.52%;
 }
 
+
 /* parte de successful registration*/
 body#successful_registration div.text_register{
     text-align: center;
@@ -275,7 +280,7 @@ body#successful_registration div.text_register{
 body#successful_registration button:hover {
     color: rgb(185, 184, 184);
 }
-/* parte de successful registration*/
+
 
 /* parte de recover password*/
 body#recover_password main.container{
@@ -332,7 +337,7 @@ body#recover_password form input::placeholder{
 body#recover_password a.link_recover{
     color: #818181;
 }
-/* parte de recover password*/
+
 
 /* parte de changer password*/
 body#change_password div.container{
@@ -385,7 +390,7 @@ body#change_password button {
 body#change_password button:hover {
     color: rgb(185, 184, 184);
 }
-/* parte de changer password*/
+
 
 /* parte de profile */
 body#profile main.container{
@@ -525,18 +530,12 @@ body#profile .agrupp_p{
     flex-wrap: wrap; 
     gap: 10px; 
 }
-/* parte de profile */
-
-
 
 
 /*parte de register*/
-
-
 body#register{
     text-align: center;
 }
-
 
 body#register div.eventoxpress{
     background-color: #131313;
@@ -545,7 +544,6 @@ body#register div.eventoxpress{
     width: 45%;
     margin: -50px auto 0 auto;
 }
-
 
 body#register form input, form select{
     background-color: #000;
@@ -557,16 +555,13 @@ body#register form input, form select{
     border: 2px solid #404040;
 }
 
-
 body#register form input{
     padding: 11px;
 }
 
-
 body#register ::placeholder{
     color: #fff;
 }
-
 
 body#register button{
     border: 2px solid #404040;
@@ -578,18 +573,13 @@ body#register button{
     cursor: pointer; /* Cambia el cursor al pasar el mouse */
 }
 
-
 body#register button:hover {
     color: rgb(152, 151, 136); /*Aplica color cuando el mouse esta en el botón*/
 }
 
-
-
-
 body#register select{
     appearance: none; /* Elimina la flecha predeterminada */
 }
-
 
 body#register select#country{
     box-sizing: border-box; /* Incluir padding en el ancho */
@@ -599,19 +589,15 @@ body#register select#country{
     background-size: 28px; /* Tamaño del icono */
 }
 
-
 body#register input[type="date"]{
     font-family: 'Inter', sans-serif;
 }
 
 
 /*parte de log_out*/
-
-
 body#log_out{
     text-align: center;
 }
-
 
 body#log_out #logout{
     background-color: #131313;
@@ -622,11 +608,9 @@ body#log_out #logout{
     border: 4px solid #404040;
 }
 
-
 body#log_out main#textlogout{
     margin: -22px auto 0 auto;
 }
-
 
 body#log_out #confirm-logout{
     background-color: #000;
@@ -638,7 +622,6 @@ body#log_out #confirm-logout{
     cursor: pointer; /* Cambia el cursor al pasar el mouse */
 }
 
-
 body#log_out #cancel-logout{
     background-color: #000;
     border: 2px solid #404040;
@@ -649,11 +632,9 @@ body#log_out #cancel-logout{
     cursor: pointer; /* Cambia el cursor al pasar el mouse */
 }
 
-
 body#log_out #confirm-logout:hover {
     color: rgb(152, 151, 136); /*Aplica color cuando el mouse esta en el botón*/
 }
-
 
 body#log_out #cancel-logout:hover {
     color: rgb(152, 151, 136); /*Aplica color cuando el mouse esta en el botón*/

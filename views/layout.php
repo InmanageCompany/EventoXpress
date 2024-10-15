@@ -59,7 +59,7 @@
             <p>Suscríbete para recibir novedades, descuentos y adelantos.</p>
             <div class="suscribite">
                 <input type="email" placeholder="Ingresar Email" aria-label="Correo electrónico para suscripción">
-                <button type="button">SUSCRIBITE</button>
+                <button id="btn-subscribe" type="button">SUSCRIBITE</button>
             </div>
             <p>© 2024 Todos los derechos reservados: EventoXpress®</p>
         </div>
