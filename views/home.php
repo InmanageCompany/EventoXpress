@@ -1,4 +1,4 @@
-<body id="home">
+<main id="home">
     <section id="gral-home">
         <section id="hero">
             <div id="home-info-top">
@@ -61,4 +61,4 @@
             </div>
         </section>
     </section>
-</body>
+</main>

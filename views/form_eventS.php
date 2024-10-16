@@ -1,4 +1,4 @@
-<body id="form_eventP">
+<main id="form_eventP">
   <div class="container">
     <main>
       <div class="form-left">
@@ -111,4 +111,4 @@
       </div>
     </aside>
   </div>
-</body>
+</main>

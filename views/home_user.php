@@ -1,4 +1,4 @@
-<body id="home_user">
+<main id="home_user">
     <section id="hero">
         <div class="container">
             <header>
@@ -17,4 +17,4 @@
             </div>
         </div>
     </section>
-</body>
+</main>

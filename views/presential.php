@@ -1,4 +1,4 @@
-<body id="presential">
+<main id="presential">
     <div class="eventos-main-container">
         <header>
             <h1>Eventos en Palermo</h1>
@@ -98,4 +98,4 @@
     <div class="eventos-button-container">
         <button>Ver Más Eventos</button>
     </div>
-</body>
+</main>

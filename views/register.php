@@ -1,4 +1,4 @@
-<body id="register">
+<main id="register">
     <div class="eventoxpress">
         <header>
             <h1>Regístrate</h1>
@@ -55,4 +55,4 @@
         </main>
     </div>
     <br><br><br><br>
-</body>
+</main>

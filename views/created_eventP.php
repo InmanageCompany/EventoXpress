@@ -1,4 +1,4 @@
-<body id="created_eventP">
+<main id="created_eventP">
     <section id="register_successful">
         <div class="container">
             <div id="event_createdP">
@@ -23,4 +23,4 @@
             </form>
         </div>
     </section>
-</body>
+</main>

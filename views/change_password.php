@@ -1,4 +1,4 @@
-<body id="change_password">
+<main id="change_password">
     <div class="container">
         <div class="cover">
             <h1>Cambiar contraseña</h1>
@@ -16,4 +16,4 @@
             </form>
         </div>
     </div>
-</body>
+</main>

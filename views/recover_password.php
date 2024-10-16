@@ -1,4 +1,4 @@
-<body id="recover_password">
+<main id="recover_password">
     <div class="container">
         <main class="recover">
             <h1>Recuperar Contraseña</h1>
@@ -14,4 +14,4 @@
             <p>O, por el contrario, <a href="<?php echo APP_URL ?>../login.php" class="link_recover">¿Ya estás registrado?</a></p>
         </main>
     </div>
-</body>
+</main>

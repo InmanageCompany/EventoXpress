@@ -1,4 +1,4 @@
-<body id="events_exten">
+<main id="events_exten">
     <!-- Sección para mostrar los eventos -->
     <section class="aparevent">
         <div class="container">
@@ -163,4 +163,4 @@
     <form action="#" id="morevents"> <!-- Botón para más eventos -->
         <button type="submit" id="butext">Ver más eventos</button>
     </form>
-</body>
+<main>

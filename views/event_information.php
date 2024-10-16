@@ -1,4 +1,4 @@
-<body id="event_information">
+<main id="event_information">
     <header>
         <div class="event-info">
             <h1>TU SHOWROOM O POP UP STORE EN PALERMO</h1>
@@ -75,4 +75,4 @@
         <button class="buy-btn">Comprar</button>
         <button class="heart-btn">❤️</button>
     </footer>
-</body>
+</main>

@@ -1,4 +1,4 @@
-<body id="profile">
+<main id="profile">
     <div class="container">
         <div class="agrupbutton">
         <form action="">
@@ -57,4 +57,4 @@
         </div>
     </div>
     <br><br><br><br>
-</body>
+</main>

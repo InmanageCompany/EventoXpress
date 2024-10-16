@@ -1,4 +1,4 @@
-<body id="log_out">
+<main id="log_out">
     <section id="logout">
         <div class="container">
             <header>
@@ -23,5 +23,5 @@
     <br>
     <br>
     <br>
-</body>
+</main>
 

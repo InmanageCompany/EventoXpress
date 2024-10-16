@@ -1,4 +1,4 @@
-<body id="successful_registration">
+<main id="successful_registration">
     <section id="register_successful">
         <div class="container">
             <div class="text_register">
@@ -12,4 +12,4 @@
             </div>
         </div>
     </section>
-</body>
+</main>

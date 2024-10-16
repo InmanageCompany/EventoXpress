@@ -158,11 +158,11 @@ footer.grid-footer .column3 #btn-subscribe {
 
 
 /* Parte home */
-body#home #gral-home {
+main#home #gral-home {
     margin: 0% 5.55%;
 }
 
-body#home #imgcontainerhero {
+main#home #imgcontainerhero {
     width: 471px;
     height: 565px;
     position: absolute; /* Cambia a absolute */
@@ -172,7 +172,7 @@ body#home #imgcontainerhero {
     right: 100px; /* Acercamos más la imagen circular a la grande */
 }
 
-body#home .puerta {
+main#home .puerta {
     width: 321px;
     height: 523px;
     border-top-left-radius: 600px;
@@ -184,14 +184,14 @@ body#home .puerta {
     z-index: 0;
 }
 
-body#home .imgcircular {
+main#home .imgcircular {
     width: 523px;
     height: 523px;
     object-fit: cover;
     object-position: -195px;
 }
 
-body#home .imgcircular2 {
+main#home .imgcircular2 {
     width: 250px;
     height: 250px;
     border-radius: 1000px;
@@ -201,38 +201,38 @@ body#home .imgcircular2 {
     z-index: 1; /* Asegura que esté encima si es necesario */
 }
 
-body#home #home-title {
+main#home #home-title {
     font-size: 75px;
     font-weight: bold;
     opacity: 75%;
     margin-bottom: 1.5%;
 }
 
-body#home #home-container-presentation {
+main#home #home-container-presentation {
     width: 740px;
     height: 418px;
 }
 
-body#home #home-info-presentation {
+main#home #home-info-presentation {
     font-size: 25px;
     opacity: 75%;
     margin-bottom: 1.5%;
 }
 
-body#home #home-info-top {
+main#home #home-info-top {
     display: flex;
     align-items: center;
 }
 
-body#home #hero {
+main#home #hero {
     margin: 0% 0% 9.23% 0%;
 }
 
-body#home ul li::marker {
+main#home ul li::marker {
     font-size: 2em; /* Cambia el tamaño del marcador */
 }
 
-body#home #register-login-box button {
+main#home #register-login-box button {
     color: rgb(255, 255, 255);
     font-size: 24px;
     font-weight: bold;
@@ -244,29 +244,29 @@ body#home #register-login-box button {
     cursor: pointer; /* Cambia el cursor al pasar el mouse */
 }
 
-body#home #register-login-box button:hover {
+main#home #register-login-box button:hover {
     color: rgb(152, 151, 136);
 }
 
-body#home .register {
+main#home .register {
     margin-right: 0.52%;
 }
 
-body#home .login {
+main#home .login {
     margin-left: 0.52%;
 }
 
 
 /* parte de successful registration*/
-body#successful_registration div.text_register{
+main#successful_registration div.text_register{
     text-align: center;
  }
  
- body#successful_registration p.register_color{
+ main#successful_registration p.register_color{
      color: #818181;
  }
 
- body#successful_registration button {
+ main#successful_registration button {
     font-size: 1.5em;
     font-weight: 100;
     padding: 10px 50px;
@@ -277,18 +277,18 @@ body#successful_registration div.text_register{
     cursor: pointer;
 }
 
-body#successful_registration button:hover {
+main#successful_registration button:hover {
     color: rgb(185, 184, 184);
 }
 
 
 /* parte de recover password*/
-body#recover_password main.container{
+main#recover_password main.container{
     max-width: 1000px;
     margin: auto;
 }
 
-body#recover_password main.recover{
+main#recover_password main.recover{
     text-align: center;
     padding: 50px;
     border-radius: 20px;
@@ -296,7 +296,7 @@ body#recover_password main.recover{
     background-color: rgb(15, 15, 15);
 }
 
-body#recover_password button {
+main#recover_password button {
     font-size: 1.5em;
     font-weight: 100;
     padding: 10px 50px;
@@ -307,11 +307,11 @@ body#recover_password button {
     cursor: pointer;
 }
 
-body#recover_password button:hover {
+main#recover_password button:hover {
     color: rgb(185, 184, 184);
 }
 
-body#recover_password form input, form select {
+main#recover_password form input, form select {
     width: 360px;
     padding: 10px;
     margin: 10px 0;
@@ -323,29 +323,29 @@ body#recover_password form input, form select {
     font-size: 14px;
 }
 
-body#recover_password form select {
+main#recover_password form select {
     width: 380px;
     height: 40px;
     padding-left: 7px;
 }
 
 /* Placeholder dentro del input */
-body#recover_password form input::placeholder{
+main#recover_password form input::placeholder{
     color: #fff;
 }
 
-body#recover_password a.link_recover{
+main#recover_password a.link_recover{
     color: #818181;
 }
 
 
 /* parte de changer password*/
-body#change_password div.container{
+main#change_password div.container{
     max-width: 1000px;
     margin: auto;
 }
 
-body#change_password div.cover{
+main#change_password div.cover{
     text-align: center;
     padding: 50px;
     border-radius: 20px;
@@ -356,7 +356,7 @@ body#change_password div.cover{
     padding-bottom: 40px;
 }
 
-body#change_password form input, form select {
+main#change_password form input, form select {
     width: 360px;
     padding: 10px;
     margin: 10px 0;
@@ -368,18 +368,18 @@ body#change_password form input, form select {
     font-size: 14px;
 }
 
-body#change_password form select {
+main#change_password form select {
     width: 380px;
     height: 40px;
     padding-left: 7px;
 }
 
 /* Placeholder dentro del input */
-body#change_password form input::placeholder{
+main#change_password form input::placeholder{
     color: #fff;
 }
 
-body#change_password button {
+main#change_password button {
     font-size: 1.5em;
     font-weight: 100;
     padding: 10px 50px;
@@ -390,13 +390,13 @@ body#change_password button {
     cursor: pointer;
 }
 
-body#change_password button:hover {
+main#change_password button:hover {
     color: rgb(185, 184, 184);
 }
 
 
 /* parte de profile */
-body#profile main.container{
+main#profile main.container{
     max-width: 1315px;
     margin: auto;
     display: flex;
@@ -406,12 +406,12 @@ body#profile main.container{
 
 
 
-body#profile .agrupbutton{
+main#profile .agrupbutton{
     float: left; /* Coloca agrupbutton a la izquierda */
     margin-right: 20px; /* Espacio entre agrupbutton y profile */
 }
 
-body#profile div.profile-info{
+main#profile div.profile-info{
     padding: 5px 20%;
     border-radius: 20px;
     border: 3px solid rgb(99, 98, 98);
@@ -422,11 +422,11 @@ body#profile div.profile-info{
     border-bottom-left-radius: 0px;
 }
 
-body#profile .posbarra{
+main#profile .posbarra{
     text-align: start;
 }
 
-body#profile .barra{
+main#profile .barra{
     border: none;         /* Quita el borde predeterminado */
   height: 2px;         /* Altura de la línea */
   background-color: white; /* Color de la línea */
@@ -435,19 +435,19 @@ body#profile .barra{
   margin-top: 50px;
 }
 
-body#profile img.profile{
+main#profile img.profile{
     width: 350px;
     height: auto;
     margin-left: 450px;
 }
 
-body#profile .image_profile{
+main#profile .image_profile{
     text-align: end;
     height: 23px;
     width: 735px;
 }
 
-body#profile #buttagrup{
+main#profile #buttagrup{
     font-size: 4em;
     font-weight: 100;
     padding: 22px 130px;
@@ -461,7 +461,7 @@ body#profile #buttagrup{
     border-bottom: 0px;
 }
 
-body#profile #buttagrup2{
+main#profile #buttagrup2{
     font-size: 4em;
     font-weight: 100;
     padding: 22px 76px;
@@ -473,7 +473,7 @@ body#profile #buttagrup2{
     border-bottom: 0px;
 }
 
-body#profile #buttagrup3{
+main#profile #buttagrup3{
     font-size: 4em;
     font-weight: 100;
     padding: 22px 115px;
@@ -485,7 +485,7 @@ body#profile #buttagrup3{
     border-bottom: 0px;
 }
 
-body#profile #buttagrup4{
+main#profile #buttagrup4{
     font-size: 4em;
     font-weight: 100;
     padding: 22px 55px;
@@ -497,7 +497,7 @@ body#profile #buttagrup4{
     border-bottom: 0px;
 }
 
-body#profile #buttagrup5{
+main#profile #buttagrup5{
     font-size: 4em;
     font-weight: 100;
     padding: 22.5px 158px;
@@ -510,7 +510,7 @@ body#profile #buttagrup5{
     border-bottom: 0px;
 }
 
-body#profile button.buttprofile{
+main#profile button.buttprofile{
     font-weight: 100;
     padding: 10px 50px;
     color: white;
@@ -522,11 +522,11 @@ body#profile button.buttprofile{
     font-weight: bold;
 }
 
-body#profile p.feature{
+main#profile p.feature{
     color: #818181;
 }
 
-body#profile .agrupp_p{
+main#profile .agrupp_p{
     display: flex;
     flex-wrap: wrap; 
     gap: 10px; 
@@ -534,11 +534,11 @@ body#profile .agrupp_p{
 
 
 /*parte de register*/
-body#register{
+main#register{
     text-align: center;
 }
 
-body#register div.eventoxpress{
+main#register div.eventoxpress{
     background-color: #131313;
     padding: 30px;
     border-radius: 40px;
@@ -546,7 +546,7 @@ body#register div.eventoxpress{
     margin: -50px auto 0 auto;
 }
 
-body#register form input, form select{
+main#register form input, form select{
     background-color: #000;
     color: #fff;
     width: 430px;
@@ -556,15 +556,15 @@ body#register form input, form select{
     border: 2px solid #404040;
 }
 
-body#register form input{
+main#register form input{
     padding: 11px;
 }
 
-body#register ::placeholder{
+main#register ::placeholder{
     color: #fff;
 }
 
-body#register button{
+main#register button{
     border: 2px solid #404040;
     background-color: #000;
     color: #fff;
@@ -574,15 +574,15 @@ body#register button{
     cursor: pointer; /* Cambia el cursor al pasar el mouse */
 }
 
-body#register button:hover {
+main#register button:hover {
     color: rgb(152, 151, 136); /*Aplica color cuando el mouse esta en el botón*/
 }
 
-body#register select{
+main#register select{
     appearance: none; /* Elimina la flecha predeterminada */
 }
 
-body#register select#country{
+main#register select#country{
     box-sizing: border-box; /* Incluir padding en el ancho */
     background-image: url('/24-4.12-eventoxpress/views/img/icon-world.png'); /* Ruta corregida */
     background-repeat: no-repeat; /*Para que la imagen no se repita en el contenedor*/
@@ -590,17 +590,17 @@ body#register select#country{
     background-size: 28px; /* Tamaño del icono */
 }
 
-body#register input[type="date"]{
+main#register input[type="date"]{
     font-family: 'Inter', sans-serif;
 }
 
 
 /*parte de log_out*/
-body#log_out{
+main#log_out{
     text-align: center;
 }
 
-body#log_out #logout{
+main#log_out #logout{
     background-color: #131313;
     padding: 35px;
     border-radius: 40px;
@@ -609,11 +609,11 @@ body#log_out #logout{
     border: 4px solid #404040;
 }
 
-body#log_out main#textlogout{
+main#log_out main#textlogout{
     margin: -22px auto 0 auto;
 }
 
-body#log_out #confirm-logout{
+main#log_out #confirm-logout{
     background-color: #000;
     border: 2px solid #404040;
     color: #fff;
@@ -623,7 +623,7 @@ body#log_out #confirm-logout{
     cursor: pointer; /* Cambia el cursor al pasar el mouse */
 }
 
-body#log_out #cancel-logout{
+main#log_out #cancel-logout{
     background-color: #000;
     border: 2px solid #404040;
     color: #fff;
@@ -633,11 +633,11 @@ body#log_out #cancel-logout{
     cursor: pointer; /* Cambia el cursor al pasar el mouse */
 }
 
-body#log_out #confirm-logout:hover {
+main#log_out #confirm-logout:hover {
     color: rgb(152, 151, 136); /*Aplica color cuando el mouse esta en el botón*/
 }
 
-body#log_out #cancel-logout:hover {
+main#log_out #cancel-logout:hover {
     color: rgb(152, 151, 136); /*Aplica color cuando el mouse esta en el botón*/
 }
 

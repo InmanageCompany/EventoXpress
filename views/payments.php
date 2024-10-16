@@ -1,4 +1,4 @@
-<body id="payments">
+<main id="payments">
     <div class="pagos-container">
         <header class="pagos-header">
             <h1>Comprando</h1>
@@ -118,4 +118,4 @@
             </div>
         </main>
     </div>
-</body>
+</main>

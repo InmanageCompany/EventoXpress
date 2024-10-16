@@ -1,4 +1,4 @@
-<body class="succesful_payments">
+<main class="succesful_payments">
     <div class="compra-exitosa-container">
         <h1 class="compra-exitosa-h1">¡Compra Exitosa!</h1>
         <p>Tu transacción ha sido completada con éxito.</p>
@@ -13,4 +13,4 @@
         <p>Prepárate para el evento: guarda la fecha en tu calendario y asegúrate de estar listo para disfrutar de esta experiencia.</p>
         <p>Contacto: Si tienes alguna pregunta o necesitas asistencia, no dudes en contactarnos a través de <a href="mailto:williamhumbertoromero020308@gmail.com">williamhumbertoromero020308@gmail.com</a>.</p>
     </div>
-</body>
+</main>

@@ -1,4 +1,4 @@
-<body id="mi-proyecto">
+<main id="mi-proyecto">
     <div class="login-container">
         <div class="login-box">
             <header>
@@ -24,4 +24,4 @@
             <p><a href="../<?php echo APP_URL ?>register.php">¿No tienes cuenta? Regístrate</a></p>
         </div>
     </div>
-</body>
+</main>
