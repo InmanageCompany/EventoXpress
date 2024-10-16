@@ -7,7 +7,7 @@
             <br>
         </header>
         <main class="registrate">
-            <form>
+            <form action="<?php echo APP_URL?>../successful_registration.php">
                 <input type="text" id="fullname" name="fullname" placeholder="Nombre Completo" required>
                 <br>
                 <input type="text" id="username" name="username" placeholder="Nombre de Usuario" required>
@@ -48,7 +48,7 @@
                 <br>
                 <br>
             </form>
-            <a href="../<?php echo APP_URL?>login.php">
+            <a href="../<?php echo APP_URL?>login_email.php">
                 <p class="estas">¿Ya Estás Registrado?</p>
             </a>
             <br>

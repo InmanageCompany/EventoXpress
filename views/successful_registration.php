@@ -7,7 +7,7 @@
                 <p class="register_color">Ahora formas parte de nuestra comunidad.</p>
                 <p class="register_color">Loguéate con tu correo y disfruta de los mejores eventos.</p>
                 <br><br>
-                <button type="button" onclick="window.location.href='../<?php echo APP_URL ?>login.php'">Iniciar Sesión</button>
+                <button type="button" onclick="window.location.href='../<?php echo APP_URL ?>login_email.php'">Iniciar Sesión</button>
                 <!-- Botón para iniciar sesión -->
             </div>
         </div>

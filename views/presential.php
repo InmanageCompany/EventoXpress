@@ -6,7 +6,7 @@
 
         <main>
             <!-- Tarjeta 1 -->
-            <a href="../<?php echo APP_URL?>login.php" class="eventos-event-card">
+            <a href="../<?php echo APP_URL?>login_email.php" class="eventos-event-card">
                 <div class="eventos-event-label">PALERMO</div>
                 <div class="eventos-event-image" style="background-image: url('image1.jpg');" aria-label="Imagen de Showroom Palermo"></div>
                 <div class="eventos-event-info">

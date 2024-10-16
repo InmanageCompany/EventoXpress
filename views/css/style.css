@@ -158,7 +158,7 @@ footer.grid-footer .column3 #btn-subscribe {
 
 
 /* Parte home */
-main#home #gral-home {
+main#home {
     margin: 0% 5.55%;
 }
 
@@ -641,9 +641,8 @@ main#log_out #cancel-logout:hover {
     color: rgb(152, 151, 136); /*Aplica color cuando el mouse esta en el botón*/
 }
 
-/*parte de william*/
 
-/*william pagos*/
+/*pagos*/
 .pagos-container {
     width: 60%;
     margin: 50px auto;
@@ -762,9 +761,8 @@ main#log_out #cancel-logout:hover {
     color: #bbb;
 }
 
-/* inicio de presencial sin login william*/
 
-
+/* inicio de presencial*/
 .eventos-main-container {
     display: flex;
     flex-wrap: wrap;
@@ -851,8 +849,7 @@ main#log_out #cancel-logout:hover {
 }
 
 /*parte de login*/
-
-main#mi-proyecto{
+main#login{
     text-align: center;
     background-color: #131313;
     padding: 35px;
@@ -862,7 +859,7 @@ main#mi-proyecto{
     color: #fff;
 }
 
-main#mi-proyecto div.form-group input{
+main#login div.form-group input{
     background-color: #000;
     width: 400px;
     padding: 10px;
@@ -871,11 +868,11 @@ main#mi-proyecto div.form-group input{
     border: 2px solid #404040;
     color: #fff;
 }
-main#mi-proyecto ::placeholder{
+main#login ::placeholder{
     color: #fff;
 }
 
-main#mi-proyecto button{
+main#login button{
     background-color: #000;
     border: 2px solid #404040;
     color: #fff;
@@ -885,6 +882,6 @@ main#mi-proyecto button{
     cursor: pointer; /* Cambia el cursor al pasar el mouse */
 }
 
-main#mi-proyecto button[type="submit"]:hover{
+main#login button[type="submit"]:hover{
     color: rgb(152, 151, 136); 
 }

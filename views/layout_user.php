@@ -15,22 +15,26 @@
     <header>
         <div class="container">
             <nav>
-                <p class="logo">EVENTOXPRESS</p>
-                <a class="se" href="<?php echo APP_URL ?>../">Cargar evento</a>
-                <div class="dropdown">
-                    <img src="<?php echo APP_URL ?>../views/img/mingcute--user.png" alt="Usuario" class="dropbtn">
-                    <div class="dropdown-content">
-                        <a href="#">Mi Perfil</a>
-                        <a href="#">Cerrar sesión</a>
-                    </div>
-                </div>
-                
+                <a class="logo" href="<?php echo APP_URL ?>../home_user.php">EVENTOXPRESS</a>
+                <!-- Menu dentro del nav -->
                 <div class="dropdown2">
-                    <img src="<?php echo APP_URL ?>../views/img/menu.png" alt="Menú" class="dropbtn">
-                    <div class="dropdown-content">
-                        <a href="#">Presencial</a>
-                        <a href="#">Streaming</a>
+                    <div class="menu-icon" onclick="toggleMenu()">
+                        <img src="<?php echo APP_URL ?>../views/img/mingcute--user.png" alt="Usuario" class="dropbtn">
                     </div>
+                    <ul class="dropdown-menu">
+                        <li><a href="<?php echo APP_URL ?>../my_profile.php">Mi Perfil</a></li>
+                        <li><a href="<?php echo APP_URL ?>../log_out.php">Cerrar sesión</a></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown2">
+                    <div class="menu-icon" onclick="toggleMenu()">
+                        <img src="<?php echo APP_URL ?>../views/img/menu.png" alt="Menú" class="dropbtn">
+                    </div>
+                    <ul class="dropdown-menu">
+                        <li><a href="<?php echo APP_URL ?>../presential.php">Presencial</a></li>
+                        <li><a href="#">Streaming</a></li>
+                    </ul>
                 </div>
             </nav>
         </div>
@@ -40,39 +44,66 @@
         <?php include_once "views/" . ('../' . ($view ?? "home_user.php")); ?>
     </main>
 
-    <footer class="ayuda">
-        <img src="views/img/logop.png" alt="Logo de EventoXpress" width="65" height="65">  
-        <h2 class="eventoxpress">EVENTOXPRESS</h2>
-        <p class="oracion">Elíjanos para poder tener la mejor experiencia en <br> el lugar de tus sueños.</p>
-        <div class="social">
-            <a href="#" style="color: #fff; text-decoration: none;">FB</a>
-            <a href="#" class="social2">TW</a>
-            <a href="#" class="social2">IG</a>
-        </div>
-
-        <div class="info">
-            <ul>
-                <li><a href="#" class="info2">Conócenos</a></li>
-                <li><a href="#" class="info2">Desarrolladores</a></li>
-                <li><a href="#" class="info2">Contacto</a></li>
-                <li><a href="#" class="info2">Términos y Política de Privacidad</a></li>
-            </ul>
-        </div>
-
-        <div class="suscripcion">
-            <p>Suscríbete para recibir novedades, descuentos y adelantos.</p>
-            <div class="suscribite">
-                <input type="email" placeholder="Ingresar Email" aria-label="Correo electrónico para suscripción">
-                <button type="button">SUBSCRIBE</button>
+    <footer class="grid-footer">
+        <div id="column1">
+            <div style="display: flex; justify-content: center; align-items: center;">
+                <img src="views/img/logop.png" alt="Logo de EventoXpress" width="70" height="70" style="margin-rigth: 7px">  
+                <p id="EveXpr" style="margin-left: 7px">EVENTOXPRESS</p>
+            </div>
+            <p class="oracion">Elíjanos para poder tener la mejor experiencia en <br> el lugar de tus sueños.</p>
+            <div class="social">
+                <img src="<?php echo APP_URL ?>../views/icons/facebook.svg"></img>
+                <img src="<?php echo APP_URL ?>../views/icons/twitterX.svg"></img>
+                <img src="<?php echo APP_URL ?>../views/icons/instagram.svg"></img>
             </div>
         </div>
 
-        <div class="priv">
+        <div class="column2">
+            <a href="#" class="info2" style="font-size: 18px">Conócenos</a><br>
+            <a href="#" class="info2" style="font-size: 18px">Desarrolladores</a><br>
+            <a href="#" class="info2" style="font-size: 18px">Contacto</a><br>
+            <a href="#" class="info2" style="font-size: 18px">Términos y Política de Privacidad</a><br>
+        </div>
+
+        <div class="column3">
+            <p>Suscríbete para recibir novedades, descuentos y adelantos.</p>
+            <div class="suscribite">
+                <input type="email" placeholder="Ingresar Email" aria-label="Correo electrónico para suscripción">
+                <button id="btn-subscribe" type="button">SUSCRIBITE</button>
+            </div>
             <p>© 2024 Todos los derechos reservados: EventoXpress®</p>
         </div>
     </footer>
 
-    <script src="<?php echo APP_URL ?>../views/js/java.js"></script>
-</body>
+    <!-- Script para manejar el menú desplegable -->
+    <script>
+        function toggleMenu() {
+            const menu = document.querySelector('.dropdown-menu');
+            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+        }
 
+        document.addEventListener('click', function(event) {
+            const menu = document.querySelector('.dropdown-menu');
+            const menuIcon = document.querySelector('.menu-icon');
+
+            // Cierra el menú si se hace clic fuera de él
+            if (!menu.contains(event.target) && !menuIcon.contains(event.target)) {
+                menu.style.display = 'none';
+            }
+        });
+
+
+        // Seleccionar el elemento con la clase "eventoxpress"
+        const eventoxpressElement = document.querySelector('#EveXpr');
+
+        // Agregar evento de clic
+        eventoxpressElement.addEventListener('click', function() {
+            // Función para desplazarse hacia arriba con suavidad
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
 </html>

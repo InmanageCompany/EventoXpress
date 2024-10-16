@@ -13,12 +13,12 @@
             <button type="submit" id="buttagrup3">Favoritos</button>
         </form>
 
-        <form action="">
+        <form action="<?php echo APP_URL ?>../index.php">
             <button type="submit" id="buttagrup4">Cerrar sesion</button>
         </form>
 
-        <form action="">
-            <button type="submit" id="buttagrup5">Volver</button>
+        <form>
+            <button onclick="history.back()" type="button" id="buttagrup5">Volver</button>
         </form>
         </div>
 

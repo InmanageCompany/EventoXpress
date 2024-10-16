@@ -1,8 +1,8 @@
 <?php
-// Define la vista que se cargará
-$view = "events_exten.php";
+// Define la vista a usar
+$view = "login_phone.php";
 
-// Incluye el archivo de configuración
+// Incluye el archivo de configuración de la aplicación
 require_once "config.php";
 
 // Incluye el archivo de diseño de la vista

@@ -1,4 +1,4 @@
-<main id="mi-proyecto">
+<main id="login">
     <div class="login-container">
         <div class="login-box">
             <header>
@@ -8,14 +8,14 @@
             </header>
             <form action="../<?php echo APP_URL ?>home_user.php" method="POST">
                 <div class="form-group">
-                    <input type="email" id="email" name="email" placeholder="Correo Electrónico" required>
+                    <input type="tel" id="phone" name="phone" placeholder="Télefono" required>
                 </div>
                 <div class="form-group">
                     <input type="password" id="password" name="password" placeholder="Contraseña" required>
                     <br><br>
-                    <a>¿Querés iniciar sesión con teléfono?</a>
+                    <a href="../<?php echo APP_URL ?>login_email.php">¿Querés iniciar sesión con correo electronico?</a>
                     <br><br>
-                    <a href="../<?php echo APP_URL ?>change_password.php">¿Olvidaste tu contraseña?</a>
+                    <a href="../<?php echo APP_URL ?>recover_password.php">¿Olvidaste tu contraseña?</a>
                 </div>
                 <br>
                 <button type="submit">Iniciar Sesión</button>

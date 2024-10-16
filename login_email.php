@@ -1,6 +1,6 @@
 <?php
 // Define la vista a usar
-$view = "login.php";
+$view = "login_email.php";
 
 // Incluye el archivo de configuración de la aplicación
 require_once "config.php";

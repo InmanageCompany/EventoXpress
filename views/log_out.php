@@ -10,12 +10,14 @@
             <br>
             <br>
             <div class="button-container">
-                <!-- Botón para confirmar el cierre de sesión -->
-                <button class="confirmation" id="confirm-logout" aria-label="Confirmar cierre de sesión">Sí, estoy seguro</button>
-                <br>
-                <br>
-                <!-- Botón para cancelar el cierre de sesión -->
-                <button class="confirmation" id="cancel-logout" aria-label="Cancelar cierre de sesión">No, gracias</button>
+                <form action="<?php echo APP_URL ?>../index.php">
+                    <!-- Botón para confirmar el cierre de sesión -->
+                    <button class="confirmation" id="confirm-logout" aria-label="Confirmar cierre de sesión">Sí, estoy seguro</button>
+                    <br>
+                    <br>
+                    <!-- Botón para cancelar el cierre de sesión -->
+                    <button type="button" onclick="history.back()" class="confirmation" id="cancel-logout" aria-label="Cancelar cierre de sesión">No, gracias</button>
+                </form>
             </div>
             <br>
         </div>

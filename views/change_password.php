@@ -3,7 +3,7 @@
         <div class="cover">
             <h1>Cambiar contraseña</h1>
             <p>Crea una nueva contraseña. Debe tener al menos 8 caracteres, incluyendo una mayúscula, una minúscula y un número.</p>
-            <form>
+            <form action="#">
                 <input type="password" id="old_password" name="old_password" placeholder="Contraseña anterior" required>
                 <br>
                 <input type="password" id="new_password" name="new_password" placeholder="Contraseña nueva" required>
