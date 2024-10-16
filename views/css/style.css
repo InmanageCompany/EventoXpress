@@ -884,3 +884,7 @@ main#mi-proyecto button{
     border-radius: 8px;
     cursor: pointer; /* Cambia el cursor al pasar el mouse */
 }
+
+main#mi-proyecto button[type="submit"]:hover{
+    color: rgb(152, 151, 136); 
+}
