@@ -1,6 +1,6 @@
 <?php
 // Define la vista //
-$view = "created_eventS.php";
+$view = "message_created_eventS.php";
 
 // Incluye el archivo de configuración
 require_once "config.php";

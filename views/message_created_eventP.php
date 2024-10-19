@@ -1,4 +1,4 @@
-<main id="message_eventP">
+<main id="message_created_eventP">
     <section id="register_successful">
         <div class="container">
             <div id="event_createdP">
