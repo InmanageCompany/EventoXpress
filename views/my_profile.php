@@ -13,7 +13,7 @@
             <button type="submit" id="buttagrup3">Favoritos</button>
         </form>
 
-        <form action="<?php echo APP_URL ?>../index.php">
+        <form action="<?php echo APP_URL ?>../log_out.php">
             <button type="submit" id="buttagrup4">Cerrar sesion</button>
         </form>
 
