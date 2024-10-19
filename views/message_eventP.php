@@ -1,13 +1,13 @@
-<main id="created_eventS">
+<main id="message_eventP">
     <section id="register_successful">
         <div class="container">
-            <div id="event_createdS">
+            <div id="event_createdP">
                 <h1>¡Tu evento se ha creado con éxito!</h1>
                 <br>
                 <div class="information_event">
-                    <p>Nombre del evento: eventopro</p>
-                    <p>Fecha y hora: 28/08/2024 - 22:00 hrs</p>
-                    <p>Ubicación: Argentina</p>
+                    <p>Nombre del evento: todo mal</p>
+                    <p>Fecha y hora: 28/08/2024 - 13:30 hrs</p>
+                    <p>Ubicación: Av. Jujuy 25</p>
                 </div>
 
                 <div class="clarification">

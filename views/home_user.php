@@ -16,39 +16,4 @@
         </div>
     </section>
 
-    <section class="general">
-        <!-- Que es -->
-        <div style="width: 900px; text-align: center; margin: 0% 23%;">
-            <p style="font-size: 75px; font-weight: bold; margin-bottom: 2.73%;">EventoXpress</p>
-            <p style="font-size: 30px; margin-bottom: 2.73%;">Nuestra plataforma en línea es un recurso integral diseñado para transformar la manera en que se crean, gestionan y participan en eventos. Actuamos como un intermediario eficaz entre organizadores, participantes y proveedores de servicios, facilitando cada paso del proceso.</p>
-        </div>
-
-        <!-- Beneficios para organizadores -->
-        <div style="margin: 0% 6.24%;">
-            <div>
-                <p style="text-align: center; font-size: 64px; font-weight: bold; margin-bottom: 2.73%;">Beneficios para Organizadores</p>
-                <ul>
-                    <li>
-                        <p style="font-size: 30px;">Monetización de Habilidades y Recursos: Los organizadores pueden monetizar sus habilidades y recursos al ofrecer eventos pagos, talleres y servicios especializados directamente a través de la plataforma.</p>
-                    </li>
-                    <li>
-                        <p style="font-size: 30px; margin-bottom: 2.73%;">Visibilidad y Alcance: Al publicar sus eventos en nuestra plataforma, los organizadores pueden llegar a una audiencia más amplia, maximizando la asistencia y el impacto de sus eventos.</p>
-                    </li>
-                </ul>
-            </div>
-
-            <!-- Beneficios para participantes -->
-            <div>
-                <p style="text-align: center; font-size: 64px; font-weight: bold; margin-bottom: 2.73%;">Beneficios para los Participantes</p>
-                <ul>
-                    <li>
-                        <p style="font-size: 30px;">Acceso Rápido a Eventos: Los participantes pueden explorar una amplia gama de eventos disponibles, filtrados por intereses, ubicación y fecha, facilitando su participación.</p>
-                    </li>
-                    <li>
-                        <p style="font-size: 30px; margin-bottom: 5.73%;">Experiencia Personalizada: Gracias a la personalización, los usuarios pueden recibir recomendaciones de eventos según sus preferencias y comportamientos anteriores.</p>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </section>
 </main>
