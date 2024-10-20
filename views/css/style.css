@@ -763,7 +763,13 @@ main#log_out #cancel-logout:hover {
 
 
 /* inicio de presencial*/
-.eventos-main-container {
+
+#presential {
+    margin: 0;
+    padding: 0;
+}
+
+#presential .presential-main-container {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -772,12 +778,12 @@ main#log_out #cancel-logout:hover {
     margin: 0 auto;
 }
 
-.eventos-event-card {
+#presential .presential-event-card {
     background-color: #1e1e1e;
     border-radius: 10px;
     overflow: hidden;
     margin: 10px;
-    flex: 1 1 22%; /* Controla el ancho para filas de 4 tarjetas */
+    flex: 1 1 22%;
     box-sizing: border-box;
     max-width: 22%;
     min-width: 250px;
@@ -787,39 +793,39 @@ main#log_out #cancel-logout:hover {
     transition: transform 0.3s;
 }
 
-.eventos-event-card:hover {
+#presential .presential-event-card:hover {
     transform: scale(1.05);
 }
 
-.eventos-event-label {
+#presential .presential-event-label {
     background-color: #333;
     padding: 20px 10px;
     font-weight: bold;
     color: #f9f9f9;
 }
 
-.eventos-event-image {
+#presential .presential-event-image {
     background-size: cover;
     background-position: center;
     height: 150px;
 }
 
-.eventos-event-info {
+#presential .presential-event-info {
     padding: 10px;
     flex-grow: 1;
 }
 
-.eventos-event-info span {
+#presential .presential-event-info span {
     font-weight: bold;
     font-size: 18px;
 }
 
-.eventos-event-info p {
+#presential .presential-event-info p {
     margin: 5px 0 0;
     font-size: 14px;
 }
 
-.eventos-event-date {
+#presential .presential-event-date {
     background-color: #333;
     color: #f9f9f9;
     padding: 10px;
@@ -828,12 +834,12 @@ main#log_out #cancel-logout:hover {
     font-weight: bold;
 }
 
-.eventos-button-container {
+#presential .presential-button-container {
     text-align: center;
     margin: 20px 0;
 }
 
-.eventos-button-container button {
+#presential .presential-button-container button {
     background-color: #333;
     color: #f9f9f9;
     border: none;
@@ -844,9 +850,10 @@ main#log_out #cancel-logout:hover {
     transition: background-color 0.3s;
 }
 
-.eventos-button-container button:hover {
+#presential .presential-button-container button:hover {
     background-color: #555;
 }
+
 
 /*parte de login*/
 main#login{
