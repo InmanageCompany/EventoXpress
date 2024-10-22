@@ -764,95 +764,52 @@ main#log_out #cancel-logout:hover {
 
 /* inicio de presencial*/
 
-#presential {
-    margin: 0;
-    padding: 0;
-}
-
-#presential .presential-main-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
+main#presential {
+    background-color: #f5f5f5;
     padding: 20px;
-    max-width: 1200px;
-    margin: 0 auto;
 }
 
-#presential .presential-event-card {
-    background-color: #1e1e1e;
+main#presential .presential-main-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+main#presential .presential-event-card {
+    background-color: #fff;
+    padding: 20px;
     border-radius: 10px;
-    overflow: hidden;
-    margin: 10px;
-    flex: 1 1 22%;
-    box-sizing: border-box;
-    max-width: 22%;
-    min-width: 250px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    transition: transform 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-#presential .presential-event-card:hover {
-    transform: scale(1.05);
-}
-
-#presential .presential-event-label {
-    background-color: #333;
-    padding: 20px 10px;
-    font-weight: bold;
-    color: #f9f9f9;
-}
-
-#presential .presential-event-image {
+main#presential .presential-event-image {
+    height: 150px;
     background-size: cover;
     background-position: center;
-    height: 150px;
 }
 
-#presential .presential-event-info {
-    padding: 10px;
-    flex-grow: 1;
+main#presential .presential-event-info {
+    margin-top: 10px;
 }
 
-#presential .presential-event-info span {
-    font-weight: bold;
-    font-size: 18px;
-}
-
-#presential .presential-event-info p {
-    margin: 5px 0 0;
-    font-size: 14px;
-}
-
-#presential .presential-event-date {
-    background-color: #333;
-    color: #f9f9f9;
-    padding: 10px;
+main#presential .presential-button-container {
     text-align: center;
-    font-size: 16px;
-    font-weight: bold;
+    margin-top: 20px;
 }
 
-#presential .presential-button-container {
-    text-align: center;
-    margin: 20px 0;
-}
-
-#presential .presential-button-container button {
-    background-color: #333;
-    color: #f9f9f9;
-    border: none;
+main#presential .presential-button-container button {
+    background-color: #131313;
+    color: white;
     padding: 10px 20px;
-    font-size: 16px;
+    border: none;
     border-radius: 5px;
     cursor: pointer;
-    transition: background-color 0.3s;
 }
 
-#presential .presential-button-container button:hover {
-    background-color: #555;
+main#presential .presential-button-container button:hover {
+    background-color: #000;
 }
+
 
 
 /*parte de login*/
