@@ -7,7 +7,7 @@
             <br>
         </header>
         <main class="registrate">
-            <form action="<?php echo APP_URL?>../drivers/driver_registro2.php" method="POST">
+            <form action="<?php echo APP_URL ?>../drivers/driver_registro2.php" method="POST">
                 <input type="text" name="fullname" placeholder="Nombre Completo" required>
                 <br>
                 <input type="text" name="username" placeholder="Nombre de Usuario" required>
@@ -30,12 +30,11 @@
                 <br>
                 <select name="country" placeholder="Seleccionar País" required>
                     <option value="" disabled selected>Seleccionar País</option>
-                    <option value="arg">Argentina</option>
-                    <option value="par">Paraguay</option>
-                    <option value="chi">Chile</option>
-                    <option value="bol">Bolivia</option>
-                    <option value="per">Perú</option>
-                    <option value="uru">Uruguay</option>
+                    <?php
+                    foreach ($countries as $country) {
+                        echo "<option value='" . $country['id'] . "'>" . $country['country_name'] . "</option>";
+                    }
+                    ?>
                 </select>
                 <br>
                 <input type="password" name="password" placeholder="Ingrese Una Contraseña" required>
@@ -48,7 +47,7 @@
                 <br>
                 <br>
             </form>
-            <a href="../<?php echo APP_URL?>login_email.php">
+            <a href="../<?php echo APP_URL ?>login_email.php">
                 <p class="estas">¿Ya Estás Registrado?</p>
             </a>
             <br>
