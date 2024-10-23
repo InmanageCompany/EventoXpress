@@ -1,0 +1,254 @@
+-- phpMyAdmin SQL Dump
+-- version 5.2.1
+-- https://www.phpmyadmin.net/
+--
+-- Servidor: 127.0.0.1
+-- Tiempo de generación: 23-10-2024 a las 03:14:27
+-- Versión del servidor: 10.4.32-MariaDB
+-- Versión de PHP: 8.2.12
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+
+--
+-- Base de datos: `eventoxpress`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Estructura de tabla para la tabla `categories`
+--
+
+CREATE TABLE `categories` (
+  `id` int(4) NOT NULL,
+  `name` varchar(64) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+-- --------------------------------------------------------
+
+--
+-- Estructura de tabla para la tabla `countries`
+--
+
+CREATE TABLE `countries` (
+  `id` int(4) NOT NULL,
+  `country_name` tinytext NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+-- --------------------------------------------------------
+
+--
+-- Estructura de tabla para la tabla `genders`
+--
+
+CREATE TABLE `genders` (
+  `id` int(4) NOT NULL,
+  `gender_name` tinytext NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+-- --------------------------------------------------------
+
+--
+-- Estructura de tabla para la tabla `locations`
+--
+
+CREATE TABLE `locations` (
+  `id` int(4) NOT NULL,
+  `country_id` int(4) NOT NULL,
+  `locality` varchar(64) NOT NULL,
+  `province` varchar(32) NOT NULL,
+  `address` varchar(64) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+-- --------------------------------------------------------
+
+--
+-- Estructura de tabla para la tabla `type_venue`
+--
+
+CREATE TABLE `type_venue` (
+  `id` int(4) NOT NULL,
+  `name` varchar(64) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+-- --------------------------------------------------------
+
+--
+-- Estructura de tabla para la tabla `users`
+--
+
+CREATE TABLE `users` (
+  `id` int(4) NOT NULL,
+  `gender_id` int(4) NOT NULL,
+  `country_id` int(4) NOT NULL,
+  `full_name` text NOT NULL,
+  `user_name` tinytext NOT NULL,
+  `dni` int(16) NOT NULL,
+  `e_mail` varchar(32) NOT NULL,
+  `birthdate` date DEFAULT NULL,
+  `phone` int(16) NOT NULL,
+  `photo` int(8) NOT NULL,
+  `password` varchar(32) NOT NULL,
+  `created_at` date NOT NULL,
+  `deleted_at` date NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+-- --------------------------------------------------------
+
+--
+-- Estructura de tabla para la tabla `venues`
+--
+
+CREATE TABLE `venues` (
+  `id` int(4) NOT NULL,
+  `type_venue_id` int(4) NOT NULL,
+  `user_id` int(4) NOT NULL,
+  `category_id` int(4) NOT NULL,
+  `locations_id` int(4) NOT NULL,
+  `description` varchar(6000) NOT NULL,
+  `beginning` date NOT NULL,
+  `ending` date NOT NULL,
+  `image` int(11) NOT NULL,
+  `name` varchar(64) NOT NULL,
+  `suitable_for_all_audiences` int(2) NOT NULL,
+  `created_at` tinyint(1) NOT NULL,
+  `deleted_at` date NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Índices para tablas volcadas
+--
+
+--
+-- Indices de la tabla `categories`
+--
+ALTER TABLE `categories`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indices de la tabla `countries`
+--
+ALTER TABLE `countries`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indices de la tabla `genders`
+--
+ALTER TABLE `genders`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indices de la tabla `locations`
+--
+ALTER TABLE `locations`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `locations_id_countries` (`country_id`);
+
+--
+-- Indices de la tabla `type_venue`
+--
+ALTER TABLE `type_venue`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indices de la tabla `users`
+--
+ALTER TABLE `users`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `gender_id` (`gender_id`),
+  ADD KEY `country_id` (`country_id`);
+
+--
+-- Indices de la tabla `venues`
+--
+ALTER TABLE `venues`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `users_id_venues` (`user_id`),
+  ADD KEY `typeVenueId_id_venues` (`type_venue_id`),
+  ADD KEY `categoryId_id_venues` (`category_id`),
+  ADD KEY `locationsId_id_venues` (`locations_id`);
+
+--
+-- AUTO_INCREMENT de las tablas volcadas
+--
+
+--
+-- AUTO_INCREMENT de la tabla `categories`
+--
+ALTER TABLE `categories`
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT de la tabla `countries`
+--
+ALTER TABLE `countries`
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT de la tabla `genders`
+--
+ALTER TABLE `genders`
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT de la tabla `locations`
+--
+ALTER TABLE `locations`
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT de la tabla `type_venue`
+--
+ALTER TABLE `type_venue`
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT de la tabla `users`
+--
+ALTER TABLE `users`
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT de la tabla `venues`
+--
+ALTER TABLE `venues`
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
+
+--
+-- Restricciones para tablas volcadas
+--
+
+--
+-- Filtros para la tabla `locations`
+--
+ALTER TABLE `locations`
+  ADD CONSTRAINT `locations_id_countries` FOREIGN KEY (`country_id`) REFERENCES `countries` (`id`);
+
+--
+-- Filtros para la tabla `users`
+--
+ALTER TABLE `users`
+  ADD CONSTRAINT `users_ibfk_1` FOREIGN KEY (`gender_id`) REFERENCES `genders` (`id`),
+  ADD CONSTRAINT `users_ibfk_2` FOREIGN KEY (`country_id`) REFERENCES `countries` (`id`);
+
+--
+-- Filtros para la tabla `venues`
+--
+ALTER TABLE `venues`
+  ADD CONSTRAINT `categoryId_id_venues` FOREIGN KEY (`category_id`) REFERENCES `categories` (`id`),
+  ADD CONSTRAINT `locationsId_id_venues` FOREIGN KEY (`locations_id`) REFERENCES `locations` (`id`),
+  ADD CONSTRAINT `typeVenueId_id_venues` FOREIGN KEY (`type_venue_id`) REFERENCES `type_venue` (`id`),
+  ADD CONSTRAINT `users_id_venues` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`);
+COMMIT;
+
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
