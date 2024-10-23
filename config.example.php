@@ -1,7 +1,9 @@
 <?php
 // Definición de las constantes de configuración para la base de datos
-define('DB_USER', '');   // Nombre de usuario de la base de datos
+define('DB_SERVER', 'localhost');
+define('DB_USER', 'root');   // Nombre de usuario de la base de datos
 define('DB_PASS', '');   // Contraseña de la base de datos
+define('DB_NAME', 'eventoxpress');
 define('APP_URL', '');   // URL de la aplicación
 
 // Acá va la conexión a la base de datos

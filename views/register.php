@@ -7,7 +7,7 @@
             <br>
         </header>
         <main class="registrate">
-            <form action="<?php echo APP_URL?>../successful_registration.php">
+            <form action="<?php echo APP_URL?>../drivers/driver_registro2.php" method="POST">
                 <input type="text" name="fullname" placeholder="Nombre Completo" required>
                 <br>
                 <input type="text" name="username" placeholder="Nombre de Usuario" required>

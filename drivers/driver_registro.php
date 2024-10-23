@@ -10,35 +10,18 @@ $gender = $_POST['gender'];
 $phone = $_POST['phone'];
 $country = $_POST['country'];
 $password = $_POST['password'];
-$password_repeat = $_POST['password-repeat'];
+$password_repeat = $_POST['password_repeat'];
 
-// datos de la DB
-$servidor = "localhost";
-$usuario = "root";
-$clave = "";
-$base = "eventoxpress";
+
 
 // conexion a DB
 $ResConec = mysqli_connect($servidor,$usuario,$clave,$base);
+$cad = "INSERT INTO `users`(`id`, `gender_id`, `country_id`, `full_name`, `user_name`, `dni`, `e_mail`, `birthdate`, `phone`, `photo`, `password`, `created_at`, `deleted_at`) VALUES ('[value-1]','$gender','$country','[value-4]','[value-5]','[value-6]','[value-7]','[value-8]','[value-9]','[value-10]','[value-11]','[value-12]','[value-13]')";
 
-if (isset($fullname) && isset($username) && isset($email) && isset($dni) && isset($birthdate) && isset($gender) && isset($phone) && isset($country) && isset($password)) && isset($password_repeat){
 
-    $options_genders = array("masc", "fem", "otr", "pref");
-    $options_countrys = array("arg", "par", "chi", "bol", "per", "uru");
+if (isset($fullname) && isset($username) && isset($email) && isset($dni) && isset($birthdate) && isset($gender) && isset($phone) && isset($country) && isset($password) && isset($password_repeat)){
 
-    if (in_array($gender, $options_genders)) {
-        if (in_array($country, $options_countrys)) {
-         // creacion de la cadena SQL
-         //$cadena = "INSERT INTO personas(nombre, apellido, edad) VALUES ('$Nombre','$Apellido','$Edad')";
-
-         // operacion SQL INSERT
-         $ResConsIns = MySqli_query( $ResConec , $cadena );
-        }
-
-            // Redireccionar a la lista de eventos
-             header("Location: events.php");
-             exit();
-    }
+    
 
     // Aquí debes agregar el código para guardar en la base de datos
     // Por ejemplo:

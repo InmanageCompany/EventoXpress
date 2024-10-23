@@ -3,9 +3,9 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 23-10-2024 a las 03:14:27
+-- Tiempo de generación: 23-10-2024 a las 16:02:15
 -- Versión del servidor: 10.4.32-MariaDB
--- Versión de PHP: 8.2.12
+-- Versión de PHP: 8.0.30
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -39,9 +39,21 @@ CREATE TABLE `categories` (
 --
 
 CREATE TABLE `countries` (
-  `id` int(4) NOT NULL,
+  `id` varchar(10) NOT NULL,
   `country_name` tinytext NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Volcado de datos para la tabla `countries`
+--
+
+INSERT INTO `countries` (`id`, `country_name`) VALUES
+('arg', 'Argentina'),
+('bol', 'Bolivia'),
+('chi', 'Chile'),
+('par', 'Paraguay'),
+('per', 'Peru'),
+('uru', 'Uruguay');
 
 -- --------------------------------------------------------
 
@@ -50,9 +62,19 @@ CREATE TABLE `countries` (
 --
 
 CREATE TABLE `genders` (
-  `id` int(4) NOT NULL,
+  `id` varchar(10) NOT NULL,
   `gender_name` tinytext NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Volcado de datos para la tabla `genders`
+--
+
+INSERT INTO `genders` (`id`, `gender_name`) VALUES
+('fem', 'Femenino'),
+('masc', 'Masculino'),
+('otr', 'Otro'),
+('pref', 'Prefiero no decirlo');
 
 -- --------------------------------------------------------
 
@@ -62,11 +84,18 @@ CREATE TABLE `genders` (
 
 CREATE TABLE `locations` (
   `id` int(4) NOT NULL,
-  `country_id` int(4) NOT NULL,
+  `country_id` varchar(10) NOT NULL,
   `locality` varchar(64) NOT NULL,
   `province` varchar(32) NOT NULL,
   `address` varchar(64) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Volcado de datos para la tabla `locations`
+--
+
+INSERT INTO `locations` (`id`, `country_id`, `locality`, `province`, `address`) VALUES
+(1, 'arg', 'Parque chacabuco', '', 'calle caperucita 1181');
 
 -- --------------------------------------------------------
 
@@ -87,8 +116,8 @@ CREATE TABLE `type_venue` (
 
 CREATE TABLE `users` (
   `id` int(4) NOT NULL,
-  `gender_id` int(4) NOT NULL,
-  `country_id` int(4) NOT NULL,
+  `gender_id` varchar(10) NOT NULL,
+  `country_id` varchar(10) NOT NULL,
   `full_name` text NOT NULL,
   `user_name` tinytext NOT NULL,
   `dni` int(16) NOT NULL,
@@ -187,22 +216,10 @@ ALTER TABLE `categories`
   MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
 
 --
--- AUTO_INCREMENT de la tabla `countries`
---
-ALTER TABLE `countries`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
-
---
--- AUTO_INCREMENT de la tabla `genders`
---
-ALTER TABLE `genders`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
-
---
 -- AUTO_INCREMENT de la tabla `locations`
 --
 ALTER TABLE `locations`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
 -- AUTO_INCREMENT de la tabla `type_venue`
@@ -230,23 +247,23 @@ ALTER TABLE `venues`
 -- Filtros para la tabla `locations`
 --
 ALTER TABLE `locations`
-  ADD CONSTRAINT `locations_id_countries` FOREIGN KEY (`country_id`) REFERENCES `countries` (`id`);
+  ADD CONSTRAINT `countries_id_locations` FOREIGN KEY (`country_id`) REFERENCES `countries` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 
 --
 -- Filtros para la tabla `users`
 --
 ALTER TABLE `users`
-  ADD CONSTRAINT `users_ibfk_1` FOREIGN KEY (`gender_id`) REFERENCES `genders` (`id`),
-  ADD CONSTRAINT `users_ibfk_2` FOREIGN KEY (`country_id`) REFERENCES `countries` (`id`);
+  ADD CONSTRAINT `countried_id_users` FOREIGN KEY (`country_id`) REFERENCES `countries` (`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+  ADD CONSTRAINT `genders_id_users` FOREIGN KEY (`gender_id`) REFERENCES `genders` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 
 --
 -- Filtros para la tabla `venues`
 --
 ALTER TABLE `venues`
-  ADD CONSTRAINT `categoryId_id_venues` FOREIGN KEY (`category_id`) REFERENCES `categories` (`id`),
-  ADD CONSTRAINT `locationsId_id_venues` FOREIGN KEY (`locations_id`) REFERENCES `locations` (`id`),
-  ADD CONSTRAINT `typeVenueId_id_venues` FOREIGN KEY (`type_venue_id`) REFERENCES `type_venue` (`id`),
-  ADD CONSTRAINT `users_id_venues` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`);
+  ADD CONSTRAINT `categoryId_id_venues` FOREIGN KEY (`category_id`) REFERENCES `categories` (`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+  ADD CONSTRAINT `locationsId_id_venues` FOREIGN KEY (`locations_id`) REFERENCES `locations` (`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+  ADD CONSTRAINT `typeVenueId_id_venues` FOREIGN KEY (`type_venue_id`) REFERENCES `type_venue` (`id`) ON DELETE CASCADE ON UPDATE CASCADE,
+  ADD CONSTRAINT `users_id_venues` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE ON UPDATE CASCADE;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
