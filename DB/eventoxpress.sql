@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 23-10-2024 a las 16:02:15
+-- Tiempo de generación: 23-10-2024 a las 16:29:25
 -- Versión del servidor: 10.4.32-MariaDB
 -- Versión de PHP: 8.0.30
 
@@ -126,8 +126,8 @@ CREATE TABLE `users` (
   `phone` int(16) NOT NULL,
   `photo` int(8) NOT NULL,
   `password` varchar(32) NOT NULL,
-  `created_at` date NOT NULL,
-  `deleted_at` date NOT NULL
+  `created_at` date NOT NULL DEFAULT current_timestamp(),
+  `deleted_at` date NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
@@ -148,8 +148,8 @@ CREATE TABLE `venues` (
   `image` int(11) NOT NULL,
   `name` varchar(64) NOT NULL,
   `suitable_for_all_audiences` int(2) NOT NULL,
-  `created_at` tinyint(1) NOT NULL,
-  `deleted_at` date NOT NULL
+  `created_at` tinyint(1) NOT NULL DEFAULT current_timestamp(),
+  `deleted_at` date NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --

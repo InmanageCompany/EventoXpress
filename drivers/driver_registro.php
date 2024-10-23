@@ -16,7 +16,7 @@ $password_repeat = $_POST['password_repeat'];
 
 // conexion a DB
 $ResConec = mysqli_connect($servidor,$usuario,$clave,$base);
-$cad = "INSERT INTO `users`(`id`, `gender_id`, `country_id`, `full_name`, `user_name`, `dni`, `e_mail`, `birthdate`, `phone`, `photo`, `password`, `created_at`, `deleted_at`) VALUES ('[value-1]','$gender','$country','[value-4]','[value-5]','[value-6]','[value-7]','[value-8]','[value-9]','[value-10]','[value-11]','[value-12]','[value-13]')";
+$cad = "INSERT INTO `users`(`gender_id`, `country_id`, `full_name`, `user_name`, `dni`, `e_mail`, `birthdate`, `phone`, `password`, `created_at`, `deleted_at`) VALUES ('','$gender','$country','$fullname','$username','$dni','$email','$birthdate','$phone','$password','','')";
 
 
 if (isset($fullname) && isset($username) && isset($email) && isset($dni) && isset($birthdate) && isset($gender) && isset($phone) && isset($country) && isset($password) && isset($password_repeat)){
