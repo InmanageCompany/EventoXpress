@@ -5,6 +5,7 @@
                 <p id="home-title">HACE REALIDAD TU EVENTO SOÑADO</p>
                 <p id="home-info-presentation">En EventoXpress, hace realidad tus sueños con eventos únicos e inolvidables. Nos encargamos de ser los intermediarios entre los usuarios y organizadores para que disfrutes al máximo de tu evento.</p>
                 <div id="register-login-box">
+                    <br>
                     <a href="<?php echo APP_URL ?>../register.php">
                         <button class="register">Registrarse</button>
                     </a>
