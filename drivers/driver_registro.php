@@ -16,7 +16,7 @@ $password_repeat = $_POST['password-repeat'];
 $servidor = "localhost";
 $usuario = "root";
 $clave = "";
-$base = "EventoXpress";
+$base = "eventoxpress";
 
 // conexion a DB
 $ResConec = mysqli_connect($servidor,$usuario,$clave,$base);

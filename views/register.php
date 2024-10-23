@@ -8,17 +8,17 @@
         </header>
         <main class="registrate">
             <form action="<?php echo APP_URL?>../successful_registration.php">
-                <input type="text" id="fullname" name="fullname" placeholder="Nombre Completo" required>
+                <input type="text" name="fullname" placeholder="Nombre Completo" required>
                 <br>
-                <input type="text" id="username" name="username" placeholder="Nombre de Usuario" required>
+                <input type="text" name="username" placeholder="Nombre de Usuario" required>
                 <br>
-                <input type="email" id="email" name="email" placeholder="Correo Eléctrónico" required>
+                <input type="email" name="email" placeholder="Correo Eléctrónico" required>
                 <br>
-                <input type="text" id="dni" name="dni" placeholder="DNI" required>
+                <input type="text" name="dni" placeholder="DNI" required>
                 <br>
-                <input type="date" id="birthdate" name="birthdate" required>
+                <input type="date" name="birthdate" required>
                 <br>
-                <select id="gender" name="gender" placeholder="Género" required>
+                <select name="gender" placeholder="Género" required>
                     <option value="" disabled selected>Género</option>
                     <option value="masc">Masculino</option>
                     <option value="fem">Femenino</option>
@@ -26,9 +26,9 @@
                     <option value="pref">Prefiero No Decirlo</option>
                 </select>
                 <br>
-                <input type="tel" id="phone" name="phone" placeholder="Télefono" required>
+                <input type="tel" name="phone" placeholder="Télefono" required>
                 <br>
-                <select id="country" name="country" placeholder="Seleccionar País" required>
+                <select name="country" placeholder="Seleccionar País" required>
                     <option value="" disabled selected>Seleccionar País</option>
                     <option value="arg">Argentina</option>
                     <option value="par">Paraguay</option>
@@ -38,9 +38,9 @@
                     <option value="uru">Uruguay</option>
                 </select>
                 <br>
-                <input type="password" id="password" name="password" placeholder="Ingrese Una Contraseña" required>
+                <input type="password" name="password" placeholder="Ingrese Una Contraseña" required>
                 <br>
-                <input type="password" id="password_repeat" name="password_repeat" placeholder="Repetir Contraseña" required>
+                <input type="password" name="password_repeat" placeholder="Repetir Contraseña" required>
                 <br>
                 <br>
                 <button type="submit">Registrarme</button>
