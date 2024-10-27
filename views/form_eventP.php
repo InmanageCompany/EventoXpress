@@ -13,9 +13,11 @@
                 <label for="country-destination">País Destino:</label><br>
                 <select id="country-destination" name="country-destination">
                   <option value="" disabled selected>Elija un país</option>
-                  <option value="country1">Argentina</option>
-                  <option value="country2">Venezuela</option>
-                  <option value="country3">Uruguay</option>
+                  <?php
+                    foreach ($countries as $country) {
+                        echo "<option value='" . $country['id'] . "'>" . $country['country_name'] . "</option>";
+                    }
+                  ?>
                 </select>
               </div>
 
@@ -23,8 +25,11 @@
                 <label for="event-type">Tipo de Evento:</label><br>
                 <select id="event-type" name="event-type">
                   <option value="" disabled selected>Elija un tipo de evento</option>
-                  <option value="event1">Público</option>
-                  <option value="event2">Privado</option>
+                  <?php
+                    foreach ($types as $type) {
+                        echo "<option value='" . $type['id'] . "'>" . $type['name'] . "</option>";
+                    }
+                  ?>
                 </select>
               </div>
             </div>

@@ -6,7 +6,7 @@
                 <p>Ingresa a tu cuenta de EventoXpress y disfruta de tus eventos favoritos.</p>
                 <br>
             </header>
-            <form action="../<?php echo APP_URL ?>home_user.php" method="POST">
+            <form action="../<?php echo APP_URL ?>validacion_phone.php" method="POST">
                 <div class="form-group">
                     <input type="tel" id="phone" name="phone" placeholder="Télefono" required>
                 </div>

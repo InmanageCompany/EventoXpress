@@ -6,7 +6,7 @@
                 <p>Ingresa a tu cuenta de EventoXpress y disfruta de tus eventos favoritos.</p>
                 <br>
             </header>
-            <form action="../<?php echo APP_URL ?>home_user.php" method="POST">
+            <form action="../<?php echo APP_URL ?>validacion_email.php" method="POST">
                 <div class="form-group">
                     <input type="email" id="email" name="email" placeholder="Correo Electrónico" required>
                 </div>

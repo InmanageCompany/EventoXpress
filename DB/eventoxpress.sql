@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 27-10-2024 a las 00:27:25
+-- Tiempo de generación: 27-10-2024 a las 15:51:18
 -- Versión del servidor: 10.4.32-MariaDB
 -- Versión de PHP: 8.2.12
 
@@ -108,6 +108,14 @@ CREATE TABLE `type_venue` (
   `name` varchar(64) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
+--
+-- Volcado de datos para la tabla `type_venue`
+--
+
+INSERT INTO `type_venue` (`id`, `name`) VALUES
+(1, 'Publico'),
+(2, 'Privado');
+
 -- --------------------------------------------------------
 
 --
@@ -121,14 +129,23 @@ CREATE TABLE `users` (
   `full_name` text NOT NULL,
   `user_name` tinytext NOT NULL,
   `dni` int(16) NOT NULL,
-  `e_mail` varchar(32) NOT NULL,
+  `email` varchar(32) NOT NULL,
   `birthdate` date DEFAULT NULL,
   `phone` int(16) NOT NULL,
-  `photo` int(8) NOT NULL,
+  `photo` int(8) DEFAULT NULL,
   `password` varchar(32) NOT NULL,
   `created_at` date NOT NULL DEFAULT current_timestamp(),
   `deleted_at` date NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Volcado de datos para la tabla `users`
+--
+
+INSERT INTO `users` (`id`, `gender_id`, `country_id`, `full_name`, `user_name`, `dni`, `email`, `birthdate`, `phone`, `photo`, `password`, `created_at`, `deleted_at`) VALUES
+(1, 2, 2, 'ced', 'kira yoshikage', 12323, 'pe@gmail.com', '2004-12-09', 12323, NULL, 'mer', '2024-10-27', '2024-10-27'),
+(2, 2, 1, 'ced', 'joseph joestar', 1237473, 'ningendurayo@gmail.com', '1986-09-05', 1147589, NULL, 'ker', '2024-10-27', '2024-10-27'),
+(3, 2, 5, 'ced', 'dio brando', 1237473, 'zawarudo@gmail.com', '1986-09-05', 1147589, NULL, 'konodioda', '2024-10-27', '2024-10-27');
 
 -- --------------------------------------------------------
 
@@ -237,13 +254,13 @@ ALTER TABLE `locations`
 -- AUTO_INCREMENT de la tabla `type_venue`
 --
 ALTER TABLE `type_venue`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- AUTO_INCREMENT de la tabla `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
 -- AUTO_INCREMENT de la tabla `venues`
