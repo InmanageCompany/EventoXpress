@@ -2,9 +2,12 @@
 // Incluye el archivo de configuración de la aplicación
 require_once "config.php";
 
-$sql = "SELECT * FROM countries";
-$result = mysqli_query($conn, $sql);
+$cadcount = "SELECT * FROM countries";
+$cadgend = "SELECT * FROM genders";
+$result = mysqli_query($conn, $cadcount);
+$result2 = mysqli_query($conn, $cadgend);
 $countries = mysqli_fetch_all($result, MYSQLI_ASSOC);
+$genders = mysqli_fetch_all($result2, MYSQLI_ASSOC);
 
 // Define la vista a usar
 $view = "register.php";

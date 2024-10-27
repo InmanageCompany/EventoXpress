@@ -7,7 +7,7 @@
             <br>
         </header>
         <main class="registrate">
-            <form action="<?php echo APP_URL ?>../drivers/driver_registro2.php" method="POST">
+            <form action="<?php echo APP_URL ?>../driver_registro.php" method="POST">
                 <input type="text" name="fullname" placeholder="Nombre Completo" required>
                 <br>
                 <input type="text" name="username" placeholder="Nombre de Usuario" required>
@@ -20,10 +20,11 @@
                 <br>
                 <select name="gender" placeholder="Género" required>
                     <option value="" disabled selected>Género</option>
-                    <option value="masc">Masculino</option>
-                    <option value="fem">Femenino</option>
-                    <option value="otr">Otro</option>
-                    <option value="pref">Prefiero No Decirlo</option>
+                    <?php
+                    foreach ($genders as $gender) {
+                        echo "<option value='" . $gender['id'] . "'>" . $gender['gender_name'] . "</option>";
+                    }
+                    ?>
                 </select>
                 <br>
                 <input type="tel" name="phone" placeholder="Télefono" required>
