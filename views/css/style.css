@@ -152,8 +152,64 @@ nav {
     cursor: pointer; /* Cambia el cursor para indicar que es clicable */
 }
 
+footer p.oracion{
+    font-size: 16px;
+    padding-left: 78px;
+    padding-top: 20px;
+}
+
+footer div.social{
+    padding-left: 70px;
+    padding-top: 60px;
+    display: flex;
+    gap: 40px; /* 10px de espacio entre cada elemento */
+}
+
+footer div.column2{
+    font-size: 16px;
+    display: flex; /* O usa grid */
+    flex-direction: column;
+    gap: -10px;
+}
+
+footer div.column3{
+    font-size: 16px;
+    text-align: left; /* Alinea el texto a la izquierda */
+    margin-left: -100px; /* O utiliza position: relative; left: -10px; */
+}
+
+footer p.p2{
+    font-weight: bold;
+}
+
+footer div.suscribite input{
+    border-radius: 8px;
+    width: 390px;
+    height: 48px;
+    border: 2px solid #fff;
+    text-indent: 10px; /*ingresar email, lo mueve hacia la derecha*/
+}
+
+footer div.suscribite input{
+    font-size: 16px;
+    background-color: rgb(17, 17, 17);
+    color: #fff;
+}
+
 footer.grid-footer .column3 #btn-subscribe {
-    background-color: #000;
+    background-color: #fff;
+    color: #000;
+    font-size: 16px;
+    font-weight: bold;
+    width: 120px; /* Asegúrate de que los botones tengan un ancho definido */
+    height: 40px; /* Asegúrate de que los botones tengan una altura definida */
+    border-radius: 8px;
+    border: 2px;
+    cursor: pointer; /* Cambia el cursor al pasar el mouse */
+    text-align: center;
+    margin-left: 266px;
+    position: relative;
+    top: -44px; 
 }
 
 
@@ -847,5 +903,51 @@ main#login button{
 }
 
 main#login button[type="submit"]:hover{
+    color: rgb(152, 151, 136); 
+}
+
+/*parte de message_buys_presential*/
+
+main#message_buys_presential{
+    text-align: center;
+}
+
+main#message_buys_presential div#buys_presential{
+    margin: -50px auto 0 auto;
+}
+
+main#message_buys_presential p{
+    color: #bfbfbf;
+}
+
+main#message_buys_presential div.text-01{
+    display: inline-block;
+    text-align: left;
+    margin-top: 1em;
+    margin: 0 0 1em;
+    list-style-position: inside;
+    padding-left: 0;
+    margin: 0;
+    padding-right: 80px;
+}
+
+main#message_buys_presential div.text-02{
+    display: inline-block;
+    text-align: left;
+}
+
+main#message_buys_presential button[type="submit"]{
+    background-color: #000;
+    font-size: 18px;
+    color: #fff;
+    color: rgb(255, 255, 255);
+    width: 120px; /* Asegúrate de que los botones tengan un ancho definido */
+    height: 50px; /* Asegúrate de que los botones tengan una altura definida */
+    border-radius: 13px;
+    border: 2px solid #404040;
+    cursor: pointer; /* Cambia el cursor al pasar el mouse */
+}
+
+main#message_buys_presential button[type="submit"]:hover{
     color: rgb(152, 151, 136); 
 }

@@ -37,8 +37,8 @@
     <footer class="grid-footer">
         <div id="column1">
             <div style="display: flex; justify-content: center; align-items: center;">
-                <img src="views/img/logop.png" alt="Logo de EventoXpress" width="70" height="70" style="margin-rigth: 7px">  
-                <p id="EveXpr" style="margin-left: 7px">EVENTOXPRESS</p>
+                <img src="views/img/logop.png" alt="Logo de EventoXpress" width="65" height="65" style="margin-rigth: 6px">  
+                <p id="EveXpr" style="margin-left: 6px; font-size:40px;">EVENTOXPRESS</p>
             </div>
             <p class="oracion">Elíjanos para poder tener la mejor experiencia en <br> el lugar de tus sueños.</p>
             <div class="social">
@@ -49,19 +49,19 @@
         </div>
 
         <div class="column2">
-            <a href="#" class="info2" style="font-size: 18px">Conócenos</a><br>
-            <a href="#" class="info2" style="font-size: 18px">Desarrolladores</a><br>
-            <a href="#" class="info2" style="font-size: 18px">Contacto</a><br>
-            <a href="#" class="info2" style="font-size: 18px">Términos y Política de Privacidad</a><br>
+            <a href="#" class="info2">Conócenos</a><br>
+            <a href="#" class="info2">Desarrolladores</a><br>
+            <a href="#" class="info2">Contacto</a><br>
+            <a href="#" class="info2">Términos y Política de Privacidad</a><br>
         </div>
 
         <div class="column3">
-            <p>Suscríbete para recibir novedades, descuentos y adelantos.</p>
+            <p class="p2" style="font-size: 16px">Suscríbete para recibir novedades, descuentos y adelantos.</p> <br>
             <div class="suscribite">
                 <input type="email" placeholder="Ingresar Email" aria-label="Correo electrónico para suscripción">
                 <button id="btn-subscribe" type="button">SUSCRIBITE</button>
-            </div>
-            <p>© 2024 Todos los derechos reservados: EventoXpress®</p>
+            </div> 
+            <p style="font-size: 16px;">© 2024 Todos los derechos reservados: EventoXpress®</p>
         </div>
     </footer>
 
