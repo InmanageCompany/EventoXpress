@@ -926,7 +926,7 @@ main#message_buys_presential div.text-01{
     margin-top: 1em;
     margin: 0 0 1em;
     list-style-position: inside;
-    padding-left: 0;
+    padding-left: 85px;
     margin: 0;
     padding-right: 80px;
 }
@@ -949,5 +949,92 @@ main#message_buys_presential button[type="submit"]{
 }
 
 main#message_buys_presential button[type="submit"]:hover{
+    color: rgb(152, 151, 136); 
+}
+
+/*parte de message_creation_presential*/
+
+main#message_creation_presential{
+    text-align: center;
+}
+
+main#message_creation_presential div#creation_presential{
+    margin: -50px auto 0 auto;
+}
+
+main#message_creation_presential p{
+ color: #bfbfbf;
+}
+
+main#message_creation_presential div.text-creation{
+    display: inline-block;
+    text-align: left;
+    margin-top: 1em;
+    margin: 0 0 1em;
+    list-style-position: inside;
+    padding-left: 0;
+    margin: 0;
+    padding-right: 80px;
+}
+
+main#message_creation_presential button[type="submit"]{
+    background-color: #000;
+    font-size: 18px;
+    color: #fff;
+    color: rgb(255, 255, 255);
+    width: 120px; /* Asegúrate de que los botones tengan un ancho definido */
+    height: 50px; /* Asegúrate de que los botones tengan una altura definida */
+    border-radius: 13px;
+    border: 2px solid #404040;
+    cursor: pointer; /* Cambia el cursor al pasar el mouse */
+}
+
+main#message_creation_presential button[type="submit"]:hover{
+    color: rgb(152, 151, 136); 
+}
+
+/*parte de message_buys_streaming*/
+
+main#message_buys_streaming{
+    text-align: center;
+}
+
+main#message_buys_streaming div#buys_streaming{
+    margin: -50px auto 0 auto;
+}
+
+main#message_buys_streaming p{
+    color: #bfbfbf;
+}
+
+main#message_buys_streaming div.text-streaming-01{
+    display: inline-block;
+    text-align: left;
+    margin-top: 1em;
+    margin: 0 0 1em;
+    list-style-position: inside;
+    padding-left: 20px;
+    margin: 0;
+    padding-right: 80px;
+}
+
+main#message_buys_streaming div.text-streaming-02{
+    display: inline-block;
+    text-align: left;
+}
+
+main#message_buys_streaming button[type="submit"]{
+    background-color: #000;
+    font-size: 18px;
+    color: #fff;
+    color: rgb(255, 255, 255);
+    width: 120px; /* Asegúrate de que los botones tengan un ancho definido */
+    height: 50px; /* Asegúrate de que los botones tengan una altura definida */
+    border-radius: 13px;
+    border: 2px solid #404040;
+    cursor: pointer; /* Cambia el cursor al pasar el mouse */
+}
+
+main#message_buys_streaming button[type="submit"]:hover{
     color: rgb(152, 151, 136); 
 }

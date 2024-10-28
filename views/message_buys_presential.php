@@ -5,13 +5,13 @@
                 <h1>¡Compra Exitosa!</h1>
                 <br>
                 <p class="petit">Tu transacción ha sido completada con éxito. Ahora estás <br>
-                   un paso más cerca de participar en “tu showroom o pop <br>
-                   up store en palermo”. A continuación, encontrarás los <br>
+                   un paso más cerca de participar en “TU SHOWROOM O POP <br>
+                   UP STORE EN PALERMO”. A continuación, encontrarás los <br>
                    detalles de tu compra:
                 </p> 
 
                     <div class="text-01">
-                        <p>• Evento: tu showroom o pop up store en palermo
+                        <p>• Evento: TU SHOWROOM O POP UP STORE EN PALERMO
                         <br>
                         • Fecha y Hora: 05/08/2024 - 10:00hrs
                         <br>
