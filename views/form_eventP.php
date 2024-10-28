@@ -38,8 +38,8 @@
               <label for="age-restriction">Este evento es para personas mayores de edad:</label><br>
               <select id="age-restriction" name="age-restriction">
                 <option value="" disabled selected>Seleccione...</option>
-                <option value="yes">Sí</option>
-                <option value="no">No</option>
+                <option value="Si">Sí</option>
+                <option value="No">No</option>
               </select>
             </div>
 
@@ -102,7 +102,7 @@
             <div class="fila11">
               <div class="form-group">
                 <label for="vip-tickets">VIP Platinum:</label>
-                <input type="number" id="vip-tickets" name="vip-tickets" min="0 value="0" placeholder="0">
+                <input type="number" id="vip-tickets" name="vip-tickets" min="0" value="0" placeholder="0">
               </div>
 
               <div class="form-group">

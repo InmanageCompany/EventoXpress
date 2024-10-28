@@ -1,0 +1,41 @@
+<?php
+require_once "config.php";
+
+$country = $_POST['country-destination'];
+$type = $_POST['event-type'];
+$suitable = $_POST['age-restriction'];
+$event_name = $_POST['event-name'];
+$category = $_POST['event-category'];
+$description = $_POST['event-description'];
+$datest = $_POST['event-start-date'];
+$timest = $_POST['event-start-time'];
+$dateend = $_POST['event-end-date'];
+$timeend = $_POST['event-end-time'];
+$province = $_POST['province'];
+$locality = $_POST['locality'];
+$address = $_POST['address'];
+
+
+$beggining = $datest . 'T' . $timest;
+$ending = $datend . 'T' . $timeend;
+
+
+
+if (isset($country) && isset($type) && isset($suitable) && isset($event_name) && isset($category) && isset($description) && isset($beggining) && isset($ending) && isset($province) && isset($localidad) && isset($direccion)){
+    $cadlocal = "INSERT INTO locations (id, country_id, locality, province, address) VALUES (null,'$country','$locality','$province','$address')";
+    $id_local = "SELECT id FROM locations WHERE country_id = '$country' AND locality = '$locality' AND province = '$province' AND address = '$address'"
+    
+    $cadcat = "INSERT INTO categories (id, name) VALUES (null,'$category')";
+    $id_cat = "SELECT id FROM categories WHERE name = '$category'";
+
+    $cadevent = "INSERT INTO venues (id, type_venue_id, user_id, category_id, locations_id, description, beginning, ending, image, name, suitable_for_all_audiences, created_at, deleted_at) VALUES (null,'$type','[value-3]','$id_cat','$id_local','$description','$beggining','$ending',null,'$event_name','$suitable',current_timestamp(),current_timestamp())";
+    mysqli_query($conn, $cad2);
+
+    header("Location: presential.php");
+}
+else{
+    header("Location: register.php");
+}
+
+
+?>
