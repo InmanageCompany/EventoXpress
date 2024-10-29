@@ -1038,3 +1038,307 @@ main#message_buys_streaming button[type="submit"]{
 main#message_buys_streaming button[type="submit"]:hover{
     color: rgb(152, 151, 136); 
 }
+/* parte del formulario */
+
+main#form_eventP{
+    position: center;
+}
+main#form_eventP .form-left {
+    display: flex;
+    flex-direction: column;
+    background-color: #131313; /* Fondo oscuro */ 
+    border: 5px solid rgb(99, 98, 98);
+    border-radius: 20px; /* Bordes redondeados */
+    padding: 20px; /* Espaciado interno */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+    color: white; /* Texto en blanco para contraste */
+    width: 950px; /* Asegura que ocupe todo el espacio disponible */
+    max-width: 800px; /* Limita el ancho máximo para pantallas grandes */
+    margin: 1.9% 40px 40px 7.5%; 
+ 
+}
+main#form_eventP .linea1{
+    display: flex;
+    padding-left: 0px;
+
+}
+main#form_eventP .form-left h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #fff;
+    text-align:center;
+}
+
+main#form_eventP .form-left .form-groupp {
+    margin-bottom: 15px; /* Espaciado entre campos del formulario */
+}
+
+main#form_eventP .form-left input[type="text"],
+main#form_eventP .form-left input[type="number"],
+main#form_eventP .form-left input[type="date"],
+main#form_eventP .form-left input[type="time"],
+main#form_eventP .form-left select,
+main#form_eventP .form-left textarea {
+    
+    border: 2px solid #404040; /* Borde oscuro */
+    border-radius: 13px;
+    background-color: #000; /* Fondo más oscuro */
+    color: #ffffff; /* Texto blanco */
+    font-size: 1rem;
+    margin-left: 0px; 
+    
+}
+main#form_eventP .form-left #country-destination , #event-type {
+    padding: 4px;
+    width: 220px; 
+    max-width: 490px; 
+    height: 48px; 
+    resize:none;
+
+}
+main#form_eventP .form-left #age-restriction {
+    
+    width: 141px; 
+    max-width: 490px; 
+    height: 48px; 
+    resize:none;
+
+}
+main#form_eventP .form-left #event-name {
+    
+    width: 600px; 
+    max-width: 490px; 
+    height: 48px; 
+    resize:none;
+
+}
+
+main#form_eventP .form-left #event-category {
+
+    width: 600px; 
+    max-width: 490px; 
+    height: 48px; 
+    resize:none;
+
+}
+main#form_eventP .form-left #event-description {
+
+    width: 700px; 
+    max-width: 550px; 
+    height: 240px; 
+    resize:none;
+    
+
+}
+
+main#form_eventP .form-left #event-start-date, #event-start-time {
+
+    width: 243px; 
+    max-width: 550px; 
+    height:49px; 
+    resize:none;
+    
+
+}
+
+main#form_eventP .form-left #event-end-date, #event-end-time {
+
+    width: 243px; 
+    max-width: 550px; 
+    height:49px; 
+    resize:none;
+    
+
+}
+
+main#form_eventP .form-left #province {
+
+    width: 243px; 
+    max-width: 550px; 
+    height:49px; 
+    resize:none;
+    
+
+}
+main#form_eventP .form-left #locality {
+
+    width: 243px; 
+    max-width: 550px; 
+    height:49px; 
+    resize:none;
+    
+
+}
+main#form_eventP .form-left #address {
+    
+    width: 600px; 
+    max-width: 490px; 
+    height: 48px; 
+    resize:none;
+
+}
+main#form_eventP .form-left #available-tickets {
+    
+    width: 141px; 
+    max-width: 490px; 
+    height: 48px; 
+    resize:none;
+
+}
+main#form_eventP .form-left #vip-tickets, #premium-tickets, #general-tickets {
+    margin: px 20px 0% 10px;
+    width: 124px; 
+    max-width: 490px; 
+    height: 48px; 
+    resize:none;
+
+}
+
+/*
+main#form_eventP .form-left input[type="text"],
+main#form_eventP .form-left input[type="number"],
+main#form_eventP .form-left input[type="date"],
+main#form_eventP .form-left input[type="time"],
+main#form_eventP .form-left select,
+main#form_eventP .form-left textarea {
+    width: 75%;  Ancho completo del campo 
+    padding: 10px 0;
+    border: 2px solid #404040; /* Borde oscuro 
+    border-radius: 8px;
+    background-color: #000; /* Fondo más oscuro 
+    color: #ffffff; /* Texto blanco 
+    font-size: 1rem;
+    margin-left: 4px;
+   
+    
+}*/
+
+main#form_eventP .form-left label {
+    color: #ddd; /* Color del texto de las etiquetas */
+    font-size: 1.3em;
+    margin-bottom: 55px;
+    
+}
+
+main#form_eventP .form-left button {
+    background-color: #555;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+main#form_eventP  .form-left button:hover {
+    background-color: #666;
+}
+
+/* Sombra para agregar más profundidad */
+main#form_eventP .form-left {
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+main#form_eventP .fila1{
+    display: flex;
+    padding-left: 0px; 
+}
+main#form_eventP .fila1 .form-groupp{
+    margin-right: 50px;
+}
+main#form_eventP .fila11 {
+    display: flex;
+    padding-left: 0px; 
+}
+
+main#form_eventP .fila11 .form-groupp{
+    margin-right: 10px;
+}
+main#form_eventP .movemove{
+    padding-left: 30px;
+}
+
+main#form_eventP .form-groupp {
+    margin-bottom: 5px; 
+}
+
+main#form_eventP .form-groupp select {
+    width: 45px; 
+    max-width: 100px; 
+    box-sizing: border-box;
+}
+
+
+
+/* main#form_eventP .form-right {  
+    box-sizing: border-box; 
+    background-color: #131313;  Fondo oscuro 
+    border: 5px solid rgb(99, 98, 98);
+    border-radius: 20px; /* Bordes redondeados 
+    padding: 20px; /* Espaciado interno  
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra ligera 
+    color: white; /* Texto en blanco para contraste 
+    width: 309px; /* Asegura que ocupe todo el espacio disponible 
+    max-width: 800px; /* Limita el ancho máximo para pantallas grandes 
+   /* margin: 4%; 
+ 
+}*/
+
+main#form_eventP  .form-right{
+    align-self: center;
+    width: 309px;
+   
+   
+    gap: 10px; 
+   
+}
+
+main#form_eventP  .image-upload {
+    
+    font-size: 1.5rem;
+    justify-content: center;
+    height: 596px;
+    border-radius: 20px;
+    border: 5px solid rgb(99, 98, 98);
+    background-color: rgb(15, 15, 15);
+    padding: 20px;
+     flex-direction: column;
+    text-align: center;
+    display: flex;
+    
+}
+
+main#form_eventP  .image-upload p {
+    align-self: center;
+    margin: 0;
+    padding-bottom: 10px;
+}
+
+main#form_eventP  .image-upload input[type="file"] {
+    display: block;
+    margin: 0 auto;
+}
+
+main#form_eventP  .buttons {
+    display: flex;
+    flex-direction: column; 
+    
+}
+
+main#form_eventP .buttons button {
+    font-size: 1.8rem;
+    height: 66px;
+    width: 100%;
+    border: 3px solid rgb(99, 98, 98);
+    background-color: rgb(99,98,98);
+    border-radius: 50px;
+    border: none;
+    padding: 10px ;
+    cursor: pointer;
+    color: #ffffff;
+    margin-bottom:10;
+ 
+}
+
+
+
+/* parte del formulario */

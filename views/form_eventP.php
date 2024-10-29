@@ -1,7 +1,6 @@
 <main id="form_eventP">
-  <div class="container">
-    <main>
-      <div class="form-left">
+  <div class="linea1">
+    <section class="form-left">
         <!-- Cuadrado grande para la información -->
         <form>
           <h2 class="sub-title">Crea tu evento presencial</h2>
@@ -20,7 +19,7 @@
                   ?>
                 </select>
               </div>
-
+              <br>
               <div class="form-group">
                 <label for="event-type">Tipo de Evento:</label><br>
                 <select id="event-type" name="event-type">
@@ -33,16 +32,16 @@
                 </select>
               </div>
             </div>
-
+            <br>
             <div class="form-group">
-              <label for="age-restriction">Este evento es para personas mayores de edad:</label><br>
+              <label for="age-restriction">Evento para mayores de edad:</label><br>
               <select id="age-restriction" name="age-restriction">
                 <option value="" disabled selected>Seleccione...</option>
                 <option value="Si">Sí</option>
                 <option value="No">No</option>
               </select>
             </div>
-
+            <br>
             <label for="event-name">Nombre del Evento:</label><br>
             <input type="text" id="event-name" name="event-name" placeholder="Escriba aquí el nombre de su evento" required>
             <br><br>
@@ -58,13 +57,13 @@
               <input type="date" id="event-start-date" name="event-start-date" required>
               <input type="time" id="event-start-time" name="event-start-time" required>
             </div>
-
+            <br>
             <div class="form-group">
               <label for="event-end">Fecha y Hora de Finalización del Evento:</label><br>
               <input type="date" id="event-end-date" name="event-end-date" required>
               <input type="time" id="event-end-time" name="event-end-time" required>
             </div>
-            <br>
+            <br><br>
             <div class="fila1">
               <div class="form-group">
                 <label for="province">Provincia:</label><br>
@@ -75,7 +74,7 @@
                   <option value="mendoza">Mendoza</option>
                 </select>
               </div>
-
+              <br>
               <div class="form-group">
                 <label for="locality">Localidad:</label><br>
                 <select id="locality" name="locality">
@@ -101,52 +100,41 @@
             <!-- fila11-->
             <div class="fila11">
               <div class="form-group">
-                <label for="vip-tickets">VIP Platinum:</label>
+                <label for="vip-tickets">VIP Platinum:</label><br>
                 <input type="number" id="vip-tickets" name="vip-tickets" min="0" value="0" placeholder="0">
               </div>
 
               <div class="form-group">
-                <label for="premium-tickets">Premium:</label>
+                <label for="premium-tickets">Premium:</label><br>
                 <input type="number" id="premium-tickets" name="premium-tickets" min="0" value="0" placeholder="0">
               </div>
 
               <div class="form-group">
-                <label for="general-tickets">General:</label>
+                <label for="general-tickets">General:</label><br>
                 <input type="number" id="general-tickets" name="general-tickets" min="0" value="0" placeholder="0">
               </div>
             </div>
           </div>
         </form>
-      </div>
-    </main>
-    <aside>
+  </section>
+
+  
+    <section class="form-right">
       <!-- Cuadrado pequeño para la imagen y botones -->
-      <div class="form-right">
+      <div class="right">
         <div class="image-upload">
           <p>Inserte una imagen:</p>
           <input type="file" id="image" name="image" required>
         </div>
 
-        <br>
+        <br><br><br>
       </div>
       <div class="buttons">
         <button type="button">Cancelar</button> <br>
         <button type="submit" form="eventForm">Crear</button>
       </div>
-    </aside>
+   
+ 
+     </section> 
   </div>
-  <!--
-  <script>
-      // JavaScript para manejar la selección de provincia
-      document.addEventListener('DOMContentLoaded', function() {
-          const selectElement = document.getElementById('province');
-
-          selectElement.addEventListener('change', function() {
-              // Aquí se actualiza el valor seleccionado en la casilla
-              // Si se requiere alguna acción adicional, se puede agregar aquí
-              console.log('Provincia seleccionada:', this.value);
-          });
-      });
-  </script>
-  -->
-    </main>
+</main>
