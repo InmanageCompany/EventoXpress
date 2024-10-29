@@ -2,13 +2,13 @@
 // Incluye el archivo de configuración
 require_once "config.php";
 
-/* $cadcount = "SELECT * FROM countries";
+$cadcount = "SELECT * FROM countries";
 $result = mysqli_query($conn, $cadcount);
 $countries = mysqli_fetch_all($result, MYSQLI_ASSOC);
 
 $cadtype = "SELECT * FROM type_venue";
 $result2 = mysqli_query($conn, $cadtype);
-$types = mysqli_fetch_all($result2, MYSQLI_ASSOC); */
+$types = mysqli_fetch_all($result2, MYSQLI_ASSOC); 
 
 // Define la vista //
 $view = "form_eventP.php";
