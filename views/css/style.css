@@ -218,6 +218,13 @@ main#home {
     margin: 0% 5.55%;
 }
 
+main#home .general{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
 main#home #imgcontainerhero {
     width: 471px;
     height: 565px;
@@ -1060,7 +1067,8 @@ main#form_eventP .form-left {
 main#form_eventP .linea1{
     display: flex;
     padding-left: 0px;
-
+    justify-content: center;
+    align-items: center;
 }
 main#form_eventP .form-left h2 {
     font-size: 2.5em;

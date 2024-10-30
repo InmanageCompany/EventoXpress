@@ -27,13 +27,13 @@
 
     <section class="general">
         <!-- Que es -->
-        <div style="width: 900px; text-align: center; margin: 0% 23%;">
+        <div style="width: 900px; text-align: center;">
             <p style="font-size: 75px; font-weight: bold; margin-bottom: 2.73%;">EventoXpress</p>
             <p style="font-size: 30px; margin-bottom: 2.73%;">Nuestra plataforma en línea es un recurso integral diseñado para transformar la manera en que se crean, gestionan y participan en eventos. Actuamos como un intermediario eficaz entre organizadores, participantes y proveedores de servicios, facilitando cada paso del proceso.</p>
         </div>
 
         <!-- Beneficios para organizadores -->
-        <div style="margin: 0% 6.24%;">
+        <div style="width: 1050px;">
             <div>
                 <p style="text-align: center; font-size: 64px; font-weight: bold; margin-bottom: 2.73%;">Beneficios para Organizadores</p>
                 <ul>
