@@ -46,7 +46,7 @@
 
     <footer class="grid-footer">
         <div id="column1">
-            <div style="display: flex; justify-content: center; align-items: center;">
+            <div style="display: flex; align-items: center; margin-left: 7.5%">
                 <img src="views/img/logop.png" alt="Logo de EventoXpress" width="65" height="65" style="margin-rigth: 6px">  
                 <p id="EveXpr" style="margin-left: 6px; font-size:40px;">EVENTOXPRESS</p>
             </div>
