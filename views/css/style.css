@@ -1038,11 +1038,14 @@ main#message_buys_streaming button[type="submit"]{
 main#message_buys_streaming button[type="submit"]:hover{
     color: rgb(152, 151, 136); 
 }
+
+
 /* parte del formulario */
 
 main#form_eventP{
     position: center;
 }
+
 main#form_eventP .form-left {
     display: flex;
     flex-direction: column;
@@ -1054,13 +1057,15 @@ main#form_eventP .form-left {
     color: white; /* Texto en blanco para contraste */
     width: 950px; /* Asegura que ocupe todo el espacio disponible */
     max-width: 800px; /* Limita el ancho máximo para pantallas grandes */
-    margin: 1.9% 40px 40px 7.5%; 
+    margin: 1.9% 40px 40px 0%; 
+
  
 }
 main#form_eventP .linea1{
     display: flex;
     padding-left: 0px;
-
+    justify-content: center;
+    align-items: center;
 }
 main#form_eventP .form-left h2 {
     font-size: 2.5em;
@@ -1090,10 +1095,11 @@ main#form_eventP .form-left textarea {
 }
 main#form_eventP .form-left #country-destination , #event-type {
     padding: 4px;
-    width: 220px; 
+    width: 180px; 
     max-width: 490px; 
     height: 48px; 
     resize:none;
+    margin:0px 50px 0% 0%;
 
 }
 main#form_eventP .form-left #age-restriction {
@@ -1158,8 +1164,9 @@ main#form_eventP .form-left #province {
     height:49px; 
     resize:none;
     
+    
 
-}
+} 
 main#form_eventP .form-left #locality {
 
     width: 243px; 
@@ -1169,6 +1176,10 @@ main#form_eventP .form-left #locality {
     
 
 }
+main#form_eventP .form-left #province,#locality{
+   margin:0px 50px 0% 0%; 
+}
+
 main#form_eventP .form-left #address {
     
     width: 600px; 
@@ -1186,7 +1197,7 @@ main#form_eventP .form-left #available-tickets {
 
 }
 main#form_eventP .form-left #vip-tickets, #premium-tickets, #general-tickets {
-    margin: px 20px 0% 10px;
+    margin: 0px 40px 0% 0px;
     width: 124px; 
     max-width: 490px; 
     height: 48px; 
