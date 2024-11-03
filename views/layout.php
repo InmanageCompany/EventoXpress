@@ -33,7 +33,7 @@
     <main class="container">
         <?php include_once "views/" . ('../' . ($view ?? "home.php")); ?>
     </main>
-     <br><br><br>
+    <br><br><br>
     <footer class="grid-footer">
         <div id="column1">
             <div style="display: flex; align-items: center; margin-left: 7.5%; width: 390px;">
