@@ -29,10 +29,11 @@ if (isset($country) && isset($type) && isset($suitable) && isset($event_name) &&
     /* $id_local = "SELECT id FROM locations WHERE country_id = '$country' AND locality = '$locality' AND province = '$province' AND address = '$address'"; */
 
     $cadcat = "INSERT INTO categories (id, name) VALUES (null,'$category')";
-    $id_cat = "SELECT id FROM categories WHERE name = '$category'";
+    mysqli_query($conn, $cadcat);
+    $cad_cat_id = mysqli_insert_id($conn);
 
     $cadevent = "INSERT INTO venues (id, type_venue_id, user_id, category_id, locations_id, description, beginning, ending, image, name, suitable_for_all_audiences, created_at, deleted_at)
-                VALUES (null,'$type','" . $_SESSION['user']['id'] . "','$id_cat','$cad_local_id','$description','$beggining','$ending',null,'$event_name','$suitable',current_timestamp(),current_timestamp())";
+                VALUES (null,'$type','" . $_SESSION['user']['id'] . "','$cad_cat_id','$cad_local_id','$description','$beggining','$ending',null,'$event_name','$suitable',current_timestamp(),current_timestamp())";
     mysqli_query($conn, $cad2);
 
     header("Location: presential.php");
