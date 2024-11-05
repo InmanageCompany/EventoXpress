@@ -3,11 +3,31 @@
         <!-- Tarjeta 1 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/showroom.PNG"></img>
-            <div class="presential-event-info">
-                <span>Showroom Palermo</span>
-                <p>Tu showroom o pop up store en Palermo.</p>
+            <div style="margin: 16px">
+                <div class="presential-event-info">
+                    <div style="display: flex; opacity: 75%; margin-bottom: 8px;">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg" style=" margin-right: 2px;"></img>
+                        <p style="font-size: 16px; margin-left: 2px;">Showroom Palermo</p>
+                    </div>
+                    <p style="font-size: 20px; margin-bottom: 8px;">Tu showroom o pop up store en Palermo.</p>
+                </div>
+                <div style="display: flex;">
+                    <div style="display: flex; align-items: center; margin-left: 4px;">
+                        <div class="presential-event-date" style="font-size: 28px; font-weight: bold; margin-right: 2px;">05</div>
+                        <div style="display: flex; flex-direction: column; font-size: 12px; margin-left: 2px;">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div style="display: flex; align-items: center; margin-left: 4px;">
+                        <div class="presential-event-date" style="font-size: 28px; font-weight: bold; margin-right: 2px;">10</div>
+                        <div style="display: flex; flex-direction: column; font-size: 12px; margin-left: 2px;">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="presential-event-date">05 Ago 2024<br>10 Hrs</div>
         </div>
 
         <!-- Tarjeta 2 -->

@@ -15,11 +15,8 @@ $province = $_POST['province'];
 $locality = $_POST['locality'];
 $address = $_POST['address'];
 
-
 $beggining = $datest . 'T' . $timest;
 $ending = $datend . 'T' . $timeend;
-
-
 
 if (isset($country) && isset($type) && isset($suitable) && isset($event_name) && isset($category) && isset($description) && isset($beggining) && isset($ending) && isset($province) && isset($localidad) && isset($direccion)) {
     $cadlocal = "INSERT INTO locations (id, country_id, locality, province, address) VALUES (null,'$country','$locality','$province','$address')";
