@@ -1,27 +1,29 @@
 <main id="presential">
+
     <div class="presential-main-container">
-        <!-- Tarjeta 1 -->
+        
+        <!-- Tarjeta 1 --><a href="#">
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/showroom.PNG"></img>
-            <div style="margin: 16px">
-                <div class="presential-event-info">
-                    <div style="display: flex; opacity: 75%; margin-bottom: 8px;">
-                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg" style=" margin-right: 2px;"></img>
-                        <p style="font-size: 16px; margin-left: 2px;">Showroom Palermo</p>
-                    </div>
-                    <p style="font-size: 20px; margin-bottom: 8px;">Tu showroom o pop up store en Palermo.</p>
+           
+            <div class="presential-event-info">
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Showroom Palermo</p>
                 </div>
-                <div style="display: flex;">
-                    <div style="display: flex; align-items: center; margin-left: 4px;">
-                        <div class="presential-event-date" style="font-size: 28px; font-weight: bold; margin-right: 2px;">05</div>
-                        <div style="display: flex; flex-direction: column; font-size: 12px; margin-left: 2px;">
+                <p class="sub-title">TU SHOWROOM O POP UP STORE EN PALERMO</p>
+
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
                             <div>Ago</div>
                             <div>2024</div>
                         </div>
                     </div>
-                    <div style="display: flex; align-items: center; margin-left: 4px;">
-                        <div class="presential-event-date" style="font-size: 28px; font-weight: bold; margin-right: 2px;">10</div>
-                        <div style="display: flex; flex-direction: column; font-size: 12px; margin-left: 2px;">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">10</div>
+                        <div class="date-info">
                             <div>00</div>
                             <div>Hrs</div>
                         </div>
@@ -29,156 +31,455 @@
                 </div>
             </div>
         </div>
-
-        <!-- Tarjeta 2 -->
+        </a>
+        
+        <!-- Tarjeta 2-->
+         <a href="#">
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/bar.PNG"></img>
             <div class="presential-event-info">
-                <span>Showroom Palermo</span>
-                <p>Tu showroom o pop up store en Palermo.</p>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Varias Locaciones</p>
+                </div>
+                <p class="sub-title">BAR PARA FIESTAS PRIVADAS</p>
+
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">11</div>
+                        <div class="date-info">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="presential-event-date">05 Ago 2024<br>10 Hrs</div>
-        </div>
+        </div></a>
 
         <!-- Tarjeta 3 -->
+         <a href="#">
         <div class="presential-event-card">
-        <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/fiesta.PNG"></img>
+            <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/fiesta.PNG"></img>
             <div class="presential-event-info">
-                <span>Showroom Palermo</span>
-                <p>Tu showroom o pop up store en Palermo.</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>10 Hrs</div>
-        </div>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Variasl Locaciones</p>
+                </div>
+                <p class="sub-title">ORGANIZA FIESTA PARA RECAUDAR FONDOS</p>
 
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">13</div>
+                        <div class="date-info">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div></a>
+
+        <a href="#">
         <!-- Tarjeta 4 -->
         <div class="presential-event-card">
-        <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/salaspriv.PNG"></img>
+            <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/salaspriv.PNG"></img>
             <div class="presential-event-info">
-                <span>Salas privadas de Karaoke</span>
-                <p>Ven a conocer salas privadas de Karaoke.</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>14 Hrs</div>
-        </div>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Premium BA</p>
+                </div>
+                <p class="sub-title">SALAS PRIVADAS DE KARAOKE</p>
 
-        <!-- Tarjeta 5 -->
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">14</div>
+                        <div class="date-info">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div></a>
+
+        <a href="#"> <!-- Tarjeta 5 -->
         <div class="presential-event-card">
-        <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/winter.PNG"></img>
+            <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/winter.PNG"></img>
             <div class="presential-event-info">
-                <span>Fiesta del Montañés</span>
-                <p>Lun 5 Ago - Fiesta del Montañés.</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>17 Hrs</div>
-        </div>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Ufo Point</p>
+                </div>
+                <p class="sub-title">Lun 5 Ago - Fiesta Del Montañes</p>
 
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">17</div>
+                        <div class="date-info">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </a>
+        <a href="#">
         <!-- Tarjeta 6 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/tour.PNG"></img>
             <div class="presential-event-info">
-                <span>Tour de Bares y Boliches</span>
-                <p>En Palermo, pizza libre, karaoke, drinks.</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>18 Hrs</div>
-        </div>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Tour De Bares</p>
+                </div>
+                <p class="sub-title">TOUR DE BARES Y BOLICHES EN PALERMO</p>
 
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">18</div>
+                        <div class="date-info">
+                            <div>55</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </a>
+        <a href="#">
         <!-- Tarjeta 7 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/cine.PNG"></img>
             <div class="presential-event-info">
-                <span>Las Vírgenes Suicidas</span>
-                <p>En Post Street Bar.</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>19:40 Hrs</div>
-        </div>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Post Street Bar</p>
+                </div>
+                <p class="sub-title">Las Virgenes Suicidas - En POST STREET BAR - PoS</p>
 
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">19</div>
+                        <div class="date-info">
+                            <div>40</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </a>
+        <a href="#">
         <!-- Tarjeta 8 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/ligia.PNG"></img>
             <div class="presential-event-info">
-                <span>Ligia Piro</span>
-                <p>Presenta su nuevo disco "Volumen 2".</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>20 Hrs</div>
-        </div>
-        
-        <!-- Tarjeta 9 -->
-       <div class="presential-event-card">
-        <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/lalaland.PNG"></img>
-            <div class="presential-event-info">
-                <span>Fiesta del Montañés</span>
-                <p>Lun 5 Ago - Fiesta del Montañés.</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>17 Hrs</div>
-        </div>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Beepop Club</p>
+                </div>
+                <p class="sub-title">Ligia Pio 05/08/2024</p>
 
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">20</div>
+                        <div class="date-info">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </a>
+        <a href="#">
+        <!-- Tarjeta 9 -->
+        <div class="presential-event-card">
+            <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/lalaland.PNG"></img>
+            <div class="presential-event-info">
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Casa Tempre</p>
+                </div>
+                <p class="sub-title">Lala Land - En CASA TEMPLE - PoS</p>
+
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">20</div>
+                        <div class="date-info">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </a>
+        <a href="#">
         <!-- Tarjeta 10 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/proyeccion.PNG"></img>
             <div class="presential-event-info">
-                <span>Tour de Bares y Boliches</span>
-                <p>En Palermo, pizza libre, karaoke, drinks.</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>18 Hrs</div>
-        </div>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Centro Cultural Armoza</p>
+                </div>
+                <p class="sub-title">Proyección Final De Temporada House Of The Dragon</p>
 
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">20</div>
+                        <div class="date-info">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </a>
+        <a href="#">
         <!-- Tarjeta 11 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/salavip.PNG"></img>
             <div class="presential-event-info">
-                <span>Las Vírgenes Suicidas</span>
-                <p>En Post Street Bar.</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>19:40 Hrs</div>
-        </div>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Centro Cultural Armoza</p>
+                </div>
+                <p class="sub-title">Sala VIP Cava De Vinos </p>
 
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">20</div>
+                        <div class="date-info">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </a>
+        <a href="#">
         <!-- Tarjeta 12 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/mesavip.PNG"></img>
             <div class="presential-event-info">
-                <span>Ligia Piro</span>
-                <p>Presenta su nuevo disco "Volumen 2".</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>20 Hrs</div>
-        </div>
-    
-     <!-- Tarjeta 13 -->
-     <div class="presential-event-card">
-        <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/poetas.PNG"></img>
-            <div class="presential-event-info">
-                <span>Fiesta del Montañés</span>
-                <p>Lun 5 Ago - Fiesta del Montañés.</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>17 Hrs</div>
-        </div>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Centro Cultural Armoza</p>
+                </div>
+                <p class="sub-title">Mesa VIP Terraza </p>
 
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">20</div>
+                        <div class="date-info">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </a>
+        <a href="#">
+        <!-- Tarjeta 13 -->
+        <div class="presential-event-card">
+            <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/poetas.PNG"></img>
+            <div class="presential-event-info">
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Post Streer Bar</p>
+                </div>
+                <p class="sub-title">La Sociedad De los Poetas Muertos - En POST STREET BAR - PoS</p>
+
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">20</div>
+                        <div class="date-info">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div></a>
+        <a href="#">
         <!-- Tarjeta 14 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/florida.PNG"></img>
             <div class="presential-event-info">
-                <span>Tour de Bares y Boliches</span>
-                <p>En Palermo, pizza libre, karaoke, drinks.</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>18 Hrs</div>
-        </div>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Input</p>
+                </div>
+                <p class="sub-title">LA FLORIDA || SGALIA & MORE || INPUT(+18) || </p>
 
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">04</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">23</div>
+                        <div class="date-info">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div></a>
+
+        <a href="#">
         <!-- Tarjeta 15 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/lunes.PNG"></img>
             <div class="presential-event-info">
-                <span>Las Vírgenes Suicidas</span>
-                <p>En Post Street Bar.</p>
-            </div>
-            <div class="presential-event-date">05 Ago 2024<br>19:40 Hrs</div>
-        </div>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Meseum</p>
+                </div>
+                <p class="sub-title">TERRIBLE LUNES En MUSEUM </p>
 
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">05</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">23</div>
+                        <div class="date-info">
+                            <div>55</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div></a>
+        <a href="#">
         <!-- Tarjeta 16 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/encuentro.PNG"></img>
             <div class="presential-event-info">
-                <span>Ligia Piro</span>
-                <p>Presenta su nuevo disco "Volumen 2".</p>
+                <div class= "location">
+                        <img src="<?php echo APP_URL ?>../views/icons/ubicacion.svg"></img>
+                        <p>Predio Ferial Parque</p>
+                </div>
+                <p class="sub-title"h>LEDA - ADORACIÓN EUCARÍSTICA Y BENDICIÓN</p>
+
+               <div class="presential-event-container">
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">06</div>
+                        <div class="date-info">
+                            <div>Ago</div>
+                            <div>2024</div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="presential-event-date large-text">08</div>
+                        <div class="date-info">
+                            <div>00</div>
+                            <div>Hrs</div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="presential-event-date">05 Ago 2024<br>20 Hrs</div>
-        </div>
+        </div></a>
     </div>
 
     <div class="presential-button-container">
