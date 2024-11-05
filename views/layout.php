@@ -23,7 +23,7 @@
                     </div>
                     <ul class="dropdown-menu">
                         <li><a href="<?php echo APP_URL ?>../presential.php">Presencial</a></li>
-                        <li><a href="#">Streaming</a></li>
+                        <li><a href="<?php echo APP_URL ?>../streaming.php">Streaming</a></li>
                     </ul>
                 </div>
             </nav>
