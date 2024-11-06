@@ -25,7 +25,9 @@
         <div class="profile-info">
             <div class="image_profile">
                <img src="<?php echo APP_URL ?>../views/img/foto-de-perfil.png" alt="perfil" class="profile">
-               <button type="button" class="buttprofile">Editar perfil</button>
+               <form action="<?php echo APP_URL ?>../form_eventP.php">
+                    <button type="submit" class="buttprofile">Editar perfil</button>
+               </form>
             </div>
             <h1>Mi perfil</h1>
             <h2>Joestar</h2>

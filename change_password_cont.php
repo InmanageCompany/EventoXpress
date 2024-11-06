@@ -14,5 +14,6 @@ if($new_password == $repeat_password){
     header("Location: ");
 }
 else{
+    echo "el usuario NO existe";
     header("Location: change_password.php?error=La%20contraseña%20no%20es%20la%20misma");
 }

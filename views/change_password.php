@@ -12,6 +12,11 @@
                 <br><br>
                 <button type="submit">Cambiar contraseña</button>
                 <br><br>
+                <?php
+                    error_reporting(0);
+                    $Mensaje = $_GET['error'];
+                    echo $Mensaje;
+                ?>
                 <button type="button" onclick="history.back()">Volver</button> <!-- Cambié a button de tipo button para no enviar el formulario -->
             </form>
         </div>
