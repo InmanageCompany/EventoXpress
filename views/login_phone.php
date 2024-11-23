@@ -5,6 +5,11 @@
                 <h1>Iniciar Sesión</h1>
                 <p>Ingresa a tu cuenta de EventoXpress y disfruta de tus eventos favoritos.</p>
                 <br>
+                <?php 	
+                error_reporting(0);
+                $Mensaje = $_GET['error'];
+                echo $Mensaje;
+                ?>
             </header>
             <form action="../<?php echo APP_URL ?>validacion_phone.php" method="POST">
                 <div class="form-group">

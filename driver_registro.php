@@ -30,7 +30,7 @@ if (isset($fullname) && isset($username) && isset($email) && isset($dni) && isse
         }
     }
     else{
-        header("Location: register.php?error=La%20contraseña%20no%20es%20la%20misma");
+        header("Location:register.php?error=La%20contraseña%20no%20es%20la%20misma");
     }
 }
 

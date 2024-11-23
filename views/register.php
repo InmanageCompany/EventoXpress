@@ -5,6 +5,11 @@
             <p>Registra tu cuenta en Eventoxpress y disfruta de tus <br> eventos favoritos.</p>
             <br>
             <br>
+                <?php 	
+                error_reporting(0);
+                $Mensaje = $_GET['error'];
+                echo $Mensaje;
+                ?>
         </header>
         <main class="registrate">
             <form action="<?php echo APP_URL ?>../driver_registro.php" method="POST">
