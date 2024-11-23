@@ -17,27 +17,30 @@
             <nav>
                 <a class="logo" href="<?php echo APP_URL ?>../home_user.php">EVENTOXPRESS</a>
                 <!-- Menu dentro del nav -->
-                <div class="dropdown2">
-                    <div class="menu-icon" onclick="toggleMenu()">
-                        <img src="<?php echo APP_URL ?>../views/img/mingcute--user.png" alt="Usuario" class="dropbtn">
-                    </div>
-                    <ul class="dropdown-menu">
-                        <li><a href="<?php echo APP_URL ?>../my_profile.php">Mi Perfil</a></li>
-                        <li><a href="<?php echo APP_URL ?>../log_out.php">Cerrar sesión</a></li>
-                    </ul>
-                </div>
 
-                <div class="dropdown2">
-                    <div class="menu-icon" onclick="toggleMenu()">
-                        <img src="<?php echo APP_URL ?>../views/img/menu.png" alt="Menú" class="dropbtn">
-                    </div>
-                    <ul class="dropdown-menu">
-                        <li><a href="<?php echo APP_URL ?>../presential.php">Presencial</a></li>
-                        <li><a href="#">Streaming</a></li>
-                    </ul>
-                </div>
-            </nav>
-        </div>
+                
+                <div class="dropdown2" id="userMenu">
+    <div class="menu-icon" onclick="toggleMenu('userMenu')">
+        <img src="<?php echo APP_URL ?>../views/img/mingcute--user.png" alt="Usuario" class="dropbtn">
+    </div>
+    <ul class="dropdown-menu">
+        <li><a href="<?php echo APP_URL ?>../my_profile.php">Mi Perfil</a></li>
+        <li><a href="<?php echo APP_URL ?>../log_out.php">Cerrar sesión</a></li>
+    </ul>
+</div>
+
+<div class="dropdown2" id="mainMenu">
+    <div class="menu-icon" onclick="toggleMenu('mainMenu')">
+        <img src="<?php echo APP_URL ?>../views/img/menu.png" alt="Menú" class="dropbtn">
+    </div>
+    <ul class="dropdown-menu">
+        <li><a href="<?php echo APP_URL ?>../presential.php">Presencial</a></li>
+        <li><a href="<?php echo APP_URL ?>../streaming.php">Streaming</a></li>
+    </ul>
+</div>
+
+
+
     </header>
 
     <main id="container">
@@ -77,33 +80,43 @@
 
     <!-- Script para manejar el menú desplegable -->
     <script>
-        function toggleMenu() {
-            const menu = document.querySelector('.dropdown-menu');
-            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+function toggleMenu(menuId) {
+    const menu = document.querySelector(`#${menuId} .dropdown-menu`);
+    const isMenuOpen = menu.style.display === 'block';
+
+    // Cierra todos los menús primero
+    const allMenus = document.querySelectorAll('.dropdown-menu');
+    allMenus.forEach(m => m.style.display = 'none');
+
+    // Si el menú clickeado no estaba abierto, lo abre
+    if (!isMenuOpen) {
+        menu.style.display = 'block';
+    }
+}
+
+document.addEventListener('click', function(event) {
+    const allMenus = document.querySelectorAll('.dropdown-menu');
+    const allIcons = document.querySelectorAll('.menu-icon');
+    let clickedInsideMenu = false;
+
+    allIcons.forEach(icon => {
+        if (icon.contains(event.target)) {
+            clickedInsideMenu = true;
         }
+    });
 
-        document.addEventListener('click', function(event) {
-            const menu = document.querySelector('.dropdown-menu');
-            const menuIcon = document.querySelector('.menu-icon');
+    allMenus.forEach(menu => {
+        if (menu.contains(event.target)) {
+            clickedInsideMenu = true;
+        }
+    });
 
-            // Cierra el menú si se hace clic fuera de él
-            if (!menu.contains(event.target) && !menuIcon.contains(event.target)) {
-                menu.style.display = 'none';
-            }
-        });
+    // Cierra los menús si no se hizo clic dentro de un menú o ícono
+    if (!clickedInsideMenu) {
+        allMenus.forEach(menu => (menu.style.display = 'none'));
+    }
+});
 
-
-        // Seleccionar el elemento con la clase "eventoxpress"
-        const eventoxpressElement = document.querySelector('#EveXpr');
-
-        // Agregar evento de clic
-        eventoxpressElement.addEventListener('click', function() {
-            // Función para desplazarse hacia arriba con suavidad
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
     </script>
 </body>
 </html>
