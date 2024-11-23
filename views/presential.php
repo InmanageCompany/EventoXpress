@@ -2,7 +2,7 @@
 
     <div class="presential-main-container">
         
-        <!-- Tarjeta 1 --><a href="#">
+        <!-- Tarjeta 1 --><a href="<?php echo APP_URL ?>../verification_user.php">
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/showroom.PNG"></img>
            
@@ -34,7 +34,7 @@
         </a>
         
         <!-- Tarjeta 2-->
-         <a href="#">
+         <a href="<?php echo APP_URL ?>../verification_user.php">
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/bar.PNG"></img>
             <div class="presential-event-info">
@@ -64,7 +64,7 @@
         </div></a>
 
         <!-- Tarjeta 3 -->
-         <a href="#">
+         <a href="<?php echo APP_URL ?>../verification_user.php">
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/fiesta.PNG"></img>
             <div class="presential-event-info">
@@ -94,7 +94,7 @@
             
         </div></a>
 
-        <a href="#">
+        <a href="<?php echo APP_URL ?>../verification_user.php">
         <!-- Tarjeta 4 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/salaspriv.PNG"></img>
@@ -124,7 +124,7 @@
             </div>
         </div></a>
 
-        <a href="#"> <!-- Tarjeta 5 -->
+        <a href="<?php echo APP_URL ?>../verification_user.php"> <!-- Tarjeta 5 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/winter.PNG"></img>
             <div class="presential-event-info">
@@ -153,7 +153,7 @@
             </div>
         </div>
         </a>
-        <a href="#">
+        <a href="<?php echo APP_URL ?>../verification_user.php">
         <!-- Tarjeta 6 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/tour.PNG"></img>
@@ -183,7 +183,7 @@
             </div>
         </div>
         </a>
-        <a href="#">
+        <a href="<?php echo APP_URL ?>../verification_user.php">
         <!-- Tarjeta 7 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/cine.PNG"></img>
@@ -213,7 +213,7 @@
             </div>
         </div>
         </a>
-        <a href="#">
+        <a href="<?php echo APP_URL ?>../verification_user.php">
         <!-- Tarjeta 8 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/ligia.PNG"></img>
@@ -243,7 +243,7 @@
             </div>
         </div>
         </a>
-        <a href="#">
+        <a href="<?php echo APP_URL ?>../verification_user.php">
         <!-- Tarjeta 9 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/lalaland.PNG"></img>
@@ -273,7 +273,7 @@
             </div>
         </div>
         </a>
-        <a href="#">
+        <a href="<?php echo APP_URL ?>../verification_user.php">
         <!-- Tarjeta 10 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/proyeccion.PNG"></img>
@@ -303,7 +303,7 @@
             </div>
         </div>
         </a>
-        <a href="#">
+        <a href="<?php echo APP_URL ?>../verification_user.php">
         <!-- Tarjeta 11 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/salavip.PNG"></img>
@@ -333,7 +333,7 @@
             </div>
         </div>
         </a>
-        <a href="#">
+        <a href="<?php echo APP_URL ?>../verification_user.php">
         <!-- Tarjeta 12 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/mesavip.PNG"></img>
@@ -363,7 +363,7 @@
             </div>
         </div>
         </a>
-        <a href="#">
+        <a href="<?php echo APP_URL ?>../verification_user.php">
         <!-- Tarjeta 13 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/poetas.PNG"></img>
@@ -392,7 +392,7 @@
                 </div>
             </div>
         </div></a>
-        <a href="#">
+        <a href="<?php echo APP_URL ?>../verification_user.php">
         <!-- Tarjeta 14 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/florida.PNG"></img>
@@ -422,7 +422,7 @@
             </div>
         </div></a>
 
-        <a href="#">
+        <a href="<?php echo APP_URL ?>../verification_user.php">
         <!-- Tarjeta 15 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/lunes.PNG"></img>
@@ -451,7 +451,7 @@
                 </div>
             </div>
         </div></a>
-        <a href="#">
+        <a href="<?php echo APP_URL ?>../verification_user.php">
         <!-- Tarjeta 16 -->
         <div class="presential-event-card">
             <img class="presential-event-image" src="<?php echo APP_URL ?>../views/img/encuentro.PNG"></img>
