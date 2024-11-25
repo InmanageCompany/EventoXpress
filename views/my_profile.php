@@ -12,6 +12,16 @@ if (!isset($_SESSION['user'])) {
 // Usar directamente los datos del usuario de la sesión
 $user = $_SESSION['user']; // Información del usuario guardada en la sesión
 
+// Mostrar mensaje de éxito si la actualización fue exitosa
+if (isset($_GET['success'])) {
+    echo "<p style='color: green;'>¡Perfil actualizado con éxito!</p>";
+}
+
+// Mostrar mensaje de error si la contraseña es incorrecta
+if (isset($_GET['error'])) {
+    echo "<p style='color: red;'>Error: " . htmlspecialchars($_GET['error']) . "</p>";
+}
+
 // Conectar a la base de datos
 $conn = new mysqli('localhost', 'root', '', 'eventoxpress');
 
@@ -19,8 +29,6 @@ $conn = new mysqli('localhost', 'root', '', 'eventoxpress');
 if ($conn->connect_error) {
     die('Error de conexión: ' . $conn->connect_error);
 }
-
-// Aquí ya no es necesario hacer una consulta SQL porque ya tienes los datos en la sesión
 ?>
 
 <main id="profile">
@@ -50,7 +58,8 @@ if ($conn->connect_error) {
         <div class="profile-info">
             <div class="image_profile">
                 <img src="<?php echo !empty($user['photo']) ? APP_URL . '../views/img/' . $user['photo'] : APP_URL . '../views/img/foto-de-perfil.png'; ?>" alt="perfil" class="profile">
-                <form action="<?php echo APP_URL ?>../form_eventP.php">
+                <!-- Botón de editar perfil -->
+                <form action="<?php echo APP_URL ?>update_profile.php" method="POST">
                     <button type="submit" class="buttprofile">Editar perfil</button>
                 </form>
             </div>
@@ -71,6 +80,36 @@ if ($conn->connect_error) {
                 <p class="feature">Teléfono:</p>
                 <p><?php echo htmlspecialchars($user['phone']); ?></p>
             </div>
+
+            <!-- Formulario para editar datos -->
+            <form action="update_profile.php" method="POST">
+                <h3>Editar Datos</h3>
+                <label for="full_name">Nombre Completo</label>
+                <input type="text" id="full_name" name="full_name" value="<?php echo htmlspecialchars($user['full_name']); ?>" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" value="<?php echo htmlspecialchars($user['email']); ?>" required>
+
+                <label for="phone">Teléfono</label>
+                <input type="text" id="phone" name="phone" value="<?php echo htmlspecialchars($user['phone']); ?>" required>
+
+                <!-- Sección de contraseña -->
+                <label for="change_password">¿Deseas cambiar la contraseña?</label>
+                <input type="checkbox" id="change_password" name="change_password" onclick="togglePasswordFields()">
+
+                <div id="password_fields" style="display: none;">
+                    <label for="current_password">Contraseña Actual</label>
+                    <input type="password" id="current_password" name="current_password" placeholder="Contraseña actual" required>
+
+                    <label for="new_password">Nueva Contraseña</label>
+                    <input type="password" id="new_password" name="new_password" placeholder="Nueva contraseña">
+
+                    <label for="confirm_new_password">Confirmar Nueva Contraseña</label>
+                    <input type="password" id="confirm_new_password" name="confirm_new_password" placeholder="Confirmar nueva contraseña">
+                </div>
+
+                <button type="submit">Guardar cambios</button>
+            </form>
         </div>
     </div>
     <br><br><br><br>
@@ -79,3 +118,10 @@ if ($conn->connect_error) {
 <?php
 $conn->close();
 ?>
+
+<script>
+function togglePasswordFields() {
+    var passwordFields = document.getElementById('password_fields');
+    passwordFields.style.display = (passwordFields.style.display === 'none') ? 'block' : 'none';
+}
+</script>
