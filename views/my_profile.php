@@ -12,16 +12,6 @@ if (!isset($_SESSION['user'])) {
 // Usar directamente los datos del usuario de la sesión
 $user = $_SESSION['user']; // Información del usuario guardada en la sesión
 
-// Mostrar mensaje de éxito si la actualización fue exitosa
-if (isset($_GET['success'])) {
-    echo "<p style='color: green;'>¡Perfil actualizado con éxito!</p>";
-}
-
-// Mostrar mensaje de error si la contraseña es incorrecta
-if (isset($_GET['error'])) {
-    echo "<p style='color: red;'>Error: " . htmlspecialchars($_GET['error']) . "</p>";
-}
-
 // Conectar a la base de datos
 $conn = new mysqli('localhost', 'root', '', 'eventoxpress');
 
@@ -58,58 +48,60 @@ if ($conn->connect_error) {
         <div class="profile-info">
             <div class="image_profile">
                 <img src="<?php echo !empty($user['photo']) ? APP_URL . '../views/img/' . $user['photo'] : APP_URL . '../views/img/foto-de-perfil.png'; ?>" alt="perfil" class="profile">
-                <!-- Botón de editar perfil -->
-                <form action="<?php echo APP_URL ?>update_profile.php" method="POST">
-                    <button type="submit" class="buttprofile">Editar perfil</button>
-                </form>
             </div>
             <h1>Mi perfil</h1>
             <h2><?php echo htmlspecialchars($user['user_name']); ?></h2>
             <div class="posbarra">
                 <hr class="barra">
             </div>
+
+            <!-- Nombre Completo -->
             <p class="feature">Nombre completo:</p>
-            <p><?php echo htmlspecialchars($user['full_name']); ?></p>
+            <div class="agrupp_p">
+                <p id="full_name_display"><?php echo htmlspecialchars($user['full_name']); ?></p>
+                <img src="<?php echo APP_URL ?>../views/icons/pencil.png" id="edit_full_name" onclick="showEditForm('full_name')" style="cursor: pointer;">
+                <form id="full_name_form" action="update_profile.php" method="POST" style="display: none;">
+                    <input type="text" name="full_name" value="<?php echo htmlspecialchars($user['full_name']); ?>" required>
+                    <button type="submit">Actualizar</button>
+                </form>
+            </div>
+
+            <!-- Email -->
             <p class="feature">E-mail:</p>
-            <p><?php echo htmlspecialchars($user['email']); ?></p>
+            <div class="agrupp_p">
+                <p id="email_display"><?php echo htmlspecialchars($user['email']); ?></p>
+                <img src="<?php echo APP_URL ?>../views/icons/pencil.png" id="edit_email" onclick="showEditForm('email')" style="cursor: pointer;">
+                <form id="email_form" action="update_profile.php" method="POST" style="display: none;">
+                    <input type="email" name="email" value="<?php echo htmlspecialchars($user['email']); ?>" required>
+                    <button type="submit">Actualizar</button>
+                </form>
+            </div>
+
+            <!-- Teléfono -->
+            <p class="feature">Teléfono:</p>
+            <div class="agrupp_p">
+                <p id="phone_display"><?php echo htmlspecialchars($user['phone']); ?></p>
+                <img src="<?php echo APP_URL ?>../views/icons/pencil.png" id="edit_phone" onclick="showEditForm('phone')" style="cursor: pointer;">
+                <form id="phone_form" action="update_profile.php" method="POST" style="display: none;">
+                    <input type="tel" name="phone" value="<?php echo htmlspecialchars($user['phone']); ?>" required>
+                    <button type="submit">Actualizar</button>
+                </form>
+            </div>
+
+            <!-- Contraseña -->
+            <p class="feature">Contraseña:</p>
+            <div class="agrupp_p">
+                <p>******</p>
+                <a href="<?php echo APP_URL ?>../change_password.php">
+                    <img src="<?php echo APP_URL ?>../views/icons/pencil.png" alt="Editar Contraseña">
+                </a>
+            </div>   
+
+            <!-- Datos adicionales -->
             <p class="feature">DNI:</p>
             <p><?php echo htmlspecialchars($user['dni']); ?></p>
             <p class="feature">Fecha de nacimiento:</p>
             <p><?php echo htmlspecialchars($user['birthdate']); ?></p>
-            <div class="agrupp_p">
-                <p class="feature">Teléfono:</p>
-                <p><?php echo htmlspecialchars($user['phone']); ?></p>
-            </div>
-
-            <!-- Formulario para editar datos -->
-            <form action="update_profile.php" method="POST">
-                <h3>Editar Datos</h3>
-                <label for="full_name">Nombre Completo</label>
-                <input type="text" id="full_name" name="full_name" value="<?php echo htmlspecialchars($user['full_name']); ?>" required>
-
-                <label for="email">E-mail</label>
-                <input type="email" id="email" name="email" value="<?php echo htmlspecialchars($user['email']); ?>" required>
-
-                <label for="phone">Teléfono</label>
-                <input type="text" id="phone" name="phone" value="<?php echo htmlspecialchars($user['phone']); ?>" required>
-
-                <!-- Sección de contraseña -->
-                <label for="change_password">¿Deseas cambiar la contraseña?</label>
-                <input type="checkbox" id="change_password" name="change_password" onclick="togglePasswordFields()">
-
-                <div id="password_fields" style="display: none;">
-                    <label for="current_password">Contraseña Actual</label>
-                    <input type="password" id="current_password" name="current_password" placeholder="Contraseña actual" required>
-
-                    <label for="new_password">Nueva Contraseña</label>
-                    <input type="password" id="new_password" name="new_password" placeholder="Nueva contraseña">
-
-                    <label for="confirm_new_password">Confirmar Nueva Contraseña</label>
-                    <input type="password" id="confirm_new_password" name="confirm_new_password" placeholder="Confirmar nueva contraseña">
-                </div>
-
-                <button type="submit">Guardar cambios</button>
-            </form>
         </div>
     </div>
     <br><br><br><br>
@@ -120,8 +112,11 @@ $conn->close();
 ?>
 
 <script>
-function togglePasswordFields() {
-    var passwordFields = document.getElementById('password_fields');
-    passwordFields.style.display = (passwordFields.style.display === 'none') ? 'block' : 'none';
-}
+    function showEditForm(field) {
+        // Ocultar los datos visibles
+        document.getElementById(field + '_display').style.display = 'none';
+        
+        // Mostrar el formulario de edición
+        document.getElementById(field + '_form').style.display = 'block';
+    }
 </script>
