@@ -19,8 +19,6 @@ $conn = new mysqli('localhost', 'root', '', 'eventoxpress');
 if ($conn->connect_error) {
     die('Error de conexión: ' . $conn->connect_error);
 }
-
-// Aquí ya no es necesario hacer una consulta SQL porque ya tienes los datos en la sesión
 ?>
 
 <main id="profile">
@@ -56,26 +54,50 @@ if ($conn->connect_error) {
             <div class="posbarra">
                 <hr class="barra">
             </div>
+
+            <!-- Nombre Completo -->
             <p class="feature">Nombre completo:</p>
             <div class="agrupp_p">
-                <p><?php echo htmlspecialchars($user['full_name']); ?></p>
-                <img src="<?php echo APP_URL ?>../views/icons/pencil.png">
+                <p id="full_name_display"><?php echo htmlspecialchars($user['full_name']); ?></p>
+                <img src="<?php echo APP_URL ?>../views/icons/pencil.png" id="edit_full_name" onclick="showEditForm('full_name')" style="cursor: pointer;">
+                <form id="full_name_form" action="update_profile.php" method="POST" style="display: none;">
+                    <input type="text" name="full_name" value="<?php echo htmlspecialchars($user['full_name']); ?>" required>
+                    <button type="submit">Actualizar</button>
+                </form>
             </div>
+
+            <!-- Email -->
             <p class="feature">E-mail:</p>
             <div class="agrupp_p">
-                <p><?php echo htmlspecialchars($user['email']); ?></p>
-                <img src="<?php echo APP_URL ?>../views/icons/pencil.png">
+                <p id="email_display"><?php echo htmlspecialchars($user['email']); ?></p>
+                <img src="<?php echo APP_URL ?>../views/icons/pencil.png" id="edit_email" onclick="showEditForm('email')" style="cursor: pointer;">
+                <form id="email_form" action="update_profile.php" method="POST" style="display: none;">
+                    <input type="email" name="email" value="<?php echo htmlspecialchars($user['email']); ?>" required>
+                    <button type="submit">Actualizar</button>
+                </form>
             </div>
+
+            <!-- Teléfono -->
             <p class="feature">Teléfono:</p>
             <div class="agrupp_p">
-                <p><?php echo htmlspecialchars($user['phone']); ?></p>
-                <img src="<?php echo APP_URL ?>../views/icons/pencil.png">
+                <p id="phone_display"><?php echo htmlspecialchars($user['phone']); ?></p>
+                <img src="<?php echo APP_URL ?>../views/icons/pencil.png" id="edit_phone" onclick="showEditForm('phone')" style="cursor: pointer;">
+                <form id="phone_form" action="update_profile.php" method="POST" style="display: none;">
+                    <input type="tel" name="phone" value="<?php echo htmlspecialchars($user['phone']); ?>" required>
+                    <button type="submit">Actualizar</button>
+                </form>
             </div>
-            <p class="feature">Contraseña</p>
+
+            <!-- Contraseña -->
+            <p class="feature">Contraseña:</p>
             <div class="agrupp_p">
-                <p><?php echo htmlspecialchars($user['password']); ?></p>
-                <a href="<?php echo APP_URL ?>../change_password.php"><img src="<?php echo APP_URL ?>../views/icons/pencil.png"></a>
-            </div>         
+                <p>******</p>
+                <a href="<?php echo APP_URL ?>../change_password.php">
+                    <img src="<?php echo APP_URL ?>../views/icons/pencil.png" alt="Editar Contraseña">
+                </a>
+            </div>   
+
+            <!-- Datos adicionales -->
             <p class="feature">DNI:</p>
             <p><?php echo htmlspecialchars($user['dni']); ?></p>
             <p class="feature">Fecha de nacimiento:</p>
@@ -88,3 +110,13 @@ if ($conn->connect_error) {
 <?php
 $conn->close();
 ?>
+
+<script>
+    function showEditForm(field) {
+        // Ocultar los datos visibles
+        document.getElementById(field + '_display').style.display = 'none';
+        
+        // Mostrar el formulario de edición
+        document.getElementById(field + '_form').style.display = 'block';
+    }
+</script>
