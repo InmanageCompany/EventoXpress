@@ -3,9 +3,9 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 27-10-2024 a las 15:51:18
+-- Tiempo de generación: 27-11-2024 a las 00:49:36
 -- Versión del servidor: 10.4.32-MariaDB
--- Versión de PHP: 8.2.12
+-- Versión de PHP: 8.0.30
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -32,6 +32,13 @@ CREATE TABLE `categories` (
   `name` varchar(64) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
+--
+-- Volcado de datos para la tabla `categories`
+--
+
+INSERT INTO `categories` (`id`, `name`) VALUES
+(1, 'tipo disney');
+
 -- --------------------------------------------------------
 
 --
@@ -54,6 +61,35 @@ INSERT INTO `countries` (`id`, `country_name`) VALUES
 (4, 'Paraguay'),
 (5, 'Peru'),
 (6, 'Uruguay');
+
+-- --------------------------------------------------------
+
+--
+-- Estructura de tabla para la tabla `events`
+--
+
+CREATE TABLE `events` (
+  `id` int(11) NOT NULL,
+  `country_destination` varchar(255) DEFAULT NULL,
+  `event_type` varchar(255) DEFAULT NULL,
+  `age_restriction` varchar(10) DEFAULT NULL,
+  `event_name` varchar(255) DEFAULT NULL,
+  `event_category` varchar(255) DEFAULT NULL,
+  `event_description` text DEFAULT NULL,
+  `event_start_date` date DEFAULT NULL,
+  `event_start_time` time DEFAULT NULL,
+  `event_end_date` date DEFAULT NULL,
+  `event_end_time` time DEFAULT NULL,
+  `province` varchar(255) DEFAULT NULL,
+  `locality` varchar(255) DEFAULT NULL,
+  `address` varchar(255) DEFAULT NULL,
+  `available_tickets` int(11) DEFAULT NULL,
+  `vip_tickets` int(11) DEFAULT NULL,
+  `premium_tickets` int(11) DEFAULT NULL,
+  `general_tickets` int(11) DEFAULT NULL,
+  `image` varchar(255) DEFAULT NULL,
+  `user_id` int(11) DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- --------------------------------------------------------
 
@@ -95,7 +131,8 @@ CREATE TABLE `locations` (
 --
 
 INSERT INTO `locations` (`id`, `country_id`, `locality`, `province`, `address`) VALUES
-(1, 1, 'Parque chacabuco', '', 'calle caperucita 1181');
+(1, 1, 'Parque chacabuco', '', 'calle caperucita 1181'),
+(2, 1, 'montevideo', 'rio-negro', ' Santa Miria 2006');
 
 -- --------------------------------------------------------
 
@@ -145,7 +182,8 @@ CREATE TABLE `users` (
 INSERT INTO `users` (`id`, `gender_id`, `country_id`, `full_name`, `user_name`, `dni`, `email`, `birthdate`, `phone`, `photo`, `password`, `created_at`, `deleted_at`) VALUES
 (1, 2, 2, 'ced', 'kira yoshikage', 12323, 'pe@gmail.com', '2004-12-09', 12323, NULL, 'mer', '2024-10-27', '2024-10-27'),
 (2, 2, 1, 'ced', 'joseph joestar', 1237473, 'ningendurayo@gmail.com', '1986-09-05', 1147589, NULL, 'ker', '2024-10-27', '2024-10-27'),
-(3, 2, 5, 'ced', 'dio brando', 1237473, 'zawarudo@gmail.com', '1986-09-05', 1147589, NULL, 'konodioda', '2024-10-27', '2024-10-27');
+(3, 2, 5, 'ced', 'dio brando', 1237473, 'zawarudo@gmail.com', '1986-09-05', 1147589, NULL, 'konodioda', '2024-10-27', '2024-10-27'),
+(4, 4, 1, 'sansan', 'sansan', 23344556, 'sansan223@gmail.com', '2222-02-22', 1123232233, NULL, 'sansansan', '2024-11-25', '2024-11-25');
 
 -- --------------------------------------------------------
 
@@ -162,12 +200,19 @@ CREATE TABLE `venues` (
   `description` varchar(6000) NOT NULL,
   `beginning` date NOT NULL,
   `ending` date NOT NULL,
-  `image` int(11) NOT NULL,
+  `image` varchar(255) NOT NULL,
   `name` varchar(64) NOT NULL,
   `suitable_for_all_audiences` int(2) NOT NULL,
   `created_at` tinyint(1) NOT NULL DEFAULT current_timestamp(),
   `deleted_at` date NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Volcado de datos para la tabla `venues`
+--
+
+INSERT INTO `venues` (`id`, `type_venue_id`, `user_id`, `category_id`, `locations_id`, `description`, `beginning`, `ending`, `image`, `name`, `suitable_for_all_audiences`, `created_at`, `deleted_at`) VALUES
+(1, 1, 4, 1, 2, 'tipo disney pero trucho', '2222-02-22', '2222-02-22', 'wos.jpg', 'WORDLAND 10MA Edición\r\n1, 2, 3 de Septiembre', 0, 127, '2024-11-26');
 
 --
 -- Índices para tablas volcadas
@@ -184,6 +229,13 @@ ALTER TABLE `categories`
 --
 ALTER TABLE `countries`
   ADD PRIMARY KEY (`id`);
+
+--
+-- Indices de la tabla `events`
+--
+ALTER TABLE `events`
+  ADD PRIMARY KEY (`id`),
+  ADD KEY `fk_user` (`user_id`);
 
 --
 -- Indices de la tabla `genders`
@@ -230,13 +282,19 @@ ALTER TABLE `venues`
 -- AUTO_INCREMENT de la tabla `categories`
 --
 ALTER TABLE `categories`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
 -- AUTO_INCREMENT de la tabla `countries`
 --
 ALTER TABLE `countries`
   MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+
+--
+-- AUTO_INCREMENT de la tabla `events`
+--
+ALTER TABLE `events`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 
 --
 -- AUTO_INCREMENT de la tabla `genders`
@@ -248,7 +306,7 @@ ALTER TABLE `genders`
 -- AUTO_INCREMENT de la tabla `locations`
 --
 ALTER TABLE `locations`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- AUTO_INCREMENT de la tabla `type_venue`
@@ -260,17 +318,23 @@ ALTER TABLE `type_venue`
 -- AUTO_INCREMENT de la tabla `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
 -- AUTO_INCREMENT de la tabla `venues`
 --
 ALTER TABLE `venues`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT;
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
 -- Restricciones para tablas volcadas
 --
+
+--
+-- Filtros para la tabla `events`
+--
+ALTER TABLE `events`
+  ADD CONSTRAINT `fk_user` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE;
 
 --
 -- Filtros para la tabla `locations`

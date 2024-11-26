@@ -38,7 +38,7 @@ if ($conn->connect_error) {
                 <button type="submit" id="buttagrup">Mi perfil</button>
             </form>
 
-            <form action="">
+            <form action="form_eventP.php">
                 <button type="submit" id="buttagrup2">Mis eventos</button>
             </form>
 
