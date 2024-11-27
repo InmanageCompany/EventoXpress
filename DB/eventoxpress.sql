@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 27-11-2024 a las 16:42:49
+-- Tiempo de generación: 27-11-2024 a las 17:38:43
 -- Versión del servidor: 10.4.32-MariaDB
 -- Versión de PHP: 8.2.12
 
@@ -46,7 +46,11 @@ INSERT INTO `categories` (`id`, `name`) VALUES
 (7, 'shshhshs'),
 (8, 'shshhshs'),
 (9, 'shshhshs'),
-(10, 'shshhshs');
+(10, 'shshhshs'),
+(11, 'dtravestis'),
+(12, 'dtravestis'),
+(13, 'anashe'),
+(14, 'estación de tren');
 
 -- --------------------------------------------------------
 
@@ -150,7 +154,11 @@ INSERT INTO `locations` (`id`, `country_id`, `locality`, `province`, `address`) 
 (8, 1, 'montevideo', 'mendoza', 'erctvyb'),
 (9, 1, 'montevideo', 'mendoza', 'erctvyb'),
 (10, 1, 'montevideo', 'mendoza', 'erctvyb'),
-(11, 1, 'montevideo', 'mendoza', 'erctvyb');
+(11, 1, 'montevideo', 'mendoza', 'erctvyb'),
+(12, 1, 'cañuelas', 'rio-negro', 'fdfdfdfdf'),
+(13, 1, 'cañuelas', 'rio-negro', 'fdfdfdfdf23'),
+(14, 1, 'montevideo', 'chubut', ' Valencia - Frente Bioparc'),
+(15, 1, 'montevideo', 'chubut', 'Rioja - San Luis');
 
 -- --------------------------------------------------------
 
@@ -226,6 +234,14 @@ CREATE TABLE `venues` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 --
+-- Volcado de datos para la tabla `venues`
+--
+
+INSERT INTO `venues` (`id`, `type_venue_id`, `user_id`, `category_id`, `locations_id`, `description`, `beginning`, `ending`, `image`, `name`, `suitable_for_all_audiences`, `created_at`, `deleted_at`) VALUES
+(13, 1, 4, 13, 14, 'sdasdasdsad', '2093-02-22', '1099-01-22', 'views/img/uploads/wos.jpg', 'WONDER_LAND EN VALENCIA', 0, 127, '2024-11-27'),
+(14, 1, 4, 14, 15, 'COntraseña', '1009-02-01', '1005-02-13', 'views/img/uploads/guidara_blanca.jpg', 'CONFERENCIA', 0, 127, '2024-11-27');
+
+--
 -- Índices para tablas volcadas
 --
 
@@ -293,7 +309,7 @@ ALTER TABLE `venues`
 -- AUTO_INCREMENT de la tabla `categories`
 --
 ALTER TABLE `categories`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=15;
 
 --
 -- AUTO_INCREMENT de la tabla `countries`
@@ -317,7 +333,7 @@ ALTER TABLE `genders`
 -- AUTO_INCREMENT de la tabla `locations`
 --
 ALTER TABLE `locations`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
 
 --
 -- AUTO_INCREMENT de la tabla `type_venue`
@@ -335,7 +351,7 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT de la tabla `venues`
 --
 ALTER TABLE `venues`
-  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+  MODIFY `id` int(4) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=15;
 
 --
 -- Restricciones para tablas volcadas
