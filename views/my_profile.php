@@ -10,7 +10,7 @@ if (!isset($_SESSION['user'])) {
 }
 
 // Usar directamente los datos del usuario de la sesión
-$user = $_SESSION['user']; // Información del usuario guardada en la sesión
+$user = $_SESSION['user'];
 
 // Conectar a la base de datos
 $conn = new mysqli('localhost', 'root', '', 'eventoxpress');
@@ -23,28 +23,26 @@ if ($conn->connect_error) {
 
 <main id="profile">
     <div class="container">
+        <!-- Botones de navegación -->
         <div class="agrupbutton">
             <form action="">
                 <button type="submit" id="buttagrup">Mi perfil</button>
             </form>
-
             <form action="">
                 <button type="submit" id="buttagrup2">Mis eventos</button>
             </form>
-
             <form action="">
                 <button type="submit" id="buttagrup3">Favoritos</button>
             </form>
-
             <form action="<?php echo APP_URL ?>../log_out.php">
                 <button type="submit" id="buttagrup4">Cerrar sesión</button>
             </form>
-
             <form>
                 <button onclick="history.back()" type="button" id="buttagrup5">Volver</button>
             </form>
         </div>
 
+        <!-- Información del perfil -->
         <div class="profile-info">
             <div class="image_profile">
                 <img src="<?php echo !empty($user['photo']) ? APP_URL . '../views/img/' . $user['photo'] : APP_URL . '../views/img/foto-de-perfil.png'; ?>" alt="perfil" class="profile">
@@ -95,13 +93,20 @@ if ($conn->connect_error) {
                 <a href="<?php echo APP_URL ?>../change_password.php">
                     <img src="<?php echo APP_URL ?>../views/icons/pencil.png" alt="Editar Contraseña">
                 </a>
-            </div>   
+            </div>
 
             <!-- Datos adicionales -->
             <p class="feature">DNI:</p>
             <p><?php echo htmlspecialchars($user['dni']); ?></p>
             <p class="feature">Fecha de nacimiento:</p>
             <p><?php echo htmlspecialchars($user['birthdate']); ?></p>
+
+            <!-- Mensajes de éxito o error -->
+            <?php if (isset($_GET['success']) && $_GET['success'] == 1): ?>
+                <p style="color: green;">¡Datos actualizados con éxito!</p>
+            <?php elseif (isset($_GET['error'])): ?>
+                <p style="color: red;"><?php echo htmlspecialchars($_GET['error']); ?></p>
+            <?php endif; ?>
         </div>
     </div>
     <br><br><br><br>
@@ -113,10 +118,7 @@ $conn->close();
 
 <script>
     function showEditForm(field) {
-        // Ocultar los datos visibles
         document.getElementById(field + '_display').style.display = 'none';
-        
-        // Mostrar el formulario de edición
         document.getElementById(field + '_form').style.display = 'block';
     }
 </script>

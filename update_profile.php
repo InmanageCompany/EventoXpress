@@ -17,80 +17,40 @@ if ($conn->connect_error) {
 
 // Verificar si se enviaron los datos por POST
 if ($_SERVER['REQUEST_METHOD'] == 'POST') {
-    // Obtener los datos del formulario
-    $full_name = $_POST['full_name'];
-    $email = $_POST['email'];
-    $phone = $_POST['phone'];
-    $current_password = $_POST['current_password'];
-    $new_password = $_POST['new_password'];
-    $confirm_new_password = $_POST['confirm_new_password'];
-    
-    $error = ''; // Variable para guardar mensajes de error
+    // Datos del formulario
+    $full_name = $_POST['full_name'] ?? $user['full_name'];
+    $email = $_POST['email'] ?? $user['email'];
+    $phone = $_POST['phone'] ?? $user['phone'];
 
-    // Validación del email
+    // Validaciones
+    if (strlen($full_name) < 2) {
+        header("Location: my_profile.php?error=Nombre completo no válido.");
+        exit();
+    }
     if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
-        $error = "El correo electrónico no es válido.";
+        header("Location: my_profile.php?error=Correo electrónico no válido.");
+        exit();
     }
-
-    // Validación del teléfono
     if (!preg_match('/^[0-9\+\-\(\) ]+$/', $phone)) {
-        $error = "El teléfono no tiene un formato válido.";
+        header("Location: my_profile.php?error=Teléfono no válido.");
+        exit();
     }
 
-    // Validación de contraseñas si se desean cambiar
-    if ($new_password && $new_password !== $confirm_new_password) {
-        $error = "Las contraseñas no coinciden.";
-    } elseif ($new_password && strlen($new_password) < 8) {
-        $error = "La nueva contraseña debe tener al menos 8 caracteres.";
-    }
+    // Actualización en la base de datos
+    $stmt = $conn->prepare("UPDATE users SET full_name = ?, email = ?, phone = ? WHERE id = ?");
+    $stmt->bind_param("sssi", $full_name, $email, $phone, $user['id']);
 
-    // Si hay error, mostrarlo y detener el proceso
-    if ($error) {
-        header("Location: my_profile.php?error=" . urlencode($error));
-        exit(); // Detener la ejecución para que el error se vea
-    }
-
-    // Obtener la contraseña actual del usuario desde la base de datos
-    $stmt = $conn->prepare("SELECT password FROM usuarios WHERE id = ?");
-    $stmt->bind_param("i", $user['id']);
-    $stmt->execute();
-    $stmt->bind_result($stored_password);
-    $stmt->fetch();
-    $stmt->close();
-
-    // Verificar si la contraseña actual es correcta
-    if (password_verify($current_password, $stored_password)) {
-        // Si la contraseña es correcta, proceder con la actualización
-
-        // Si se proporciona una nueva contraseña, encriptarla
-        if ($new_password) {
-            $new_password_hashed = password_hash($new_password, PASSWORD_DEFAULT);
-            $update_stmt = $conn->prepare("UPDATE usuarios SET full_name = ?, email = ?, phone = ?, password = ? WHERE id = ?");
-            $update_stmt->bind_param("ssssi", $full_name, $email, $phone, $new_password_hashed, $user['id']);
-        } else {
-            $update_stmt = $conn->prepare("UPDATE usuarios SET full_name = ?, email = ?, phone = ? WHERE id = ?");
-            $update_stmt->bind_param("sssi", $full_name, $email, $phone, $user['id']);
-        }
-
-        $update_stmt->execute();
-        $update_stmt->close();
-
-        // Actualizar los datos en la sesión
+    if ($stmt->execute()) {
         $_SESSION['user']['full_name'] = $full_name;
         $_SESSION['user']['email'] = $email;
         $_SESSION['user']['phone'] = $phone;
-        if ($new_password) {
-            $_SESSION['user']['password'] = $new_password_hashed;
-        }
-
-        // Redirigir con mensaje de éxito
         header("Location: my_profile.php?success=1");
     } else {
-        // Si la contraseña actual no es correcta
-        header("Location: my_profile.php?error=La contraseña actual es incorrecta.");
+        header("Location: my_profile.php?error=Error al actualizar.");
     }
 
+    $stmt->close();
+    $conn->close();
     exit();
 }
 ?>
-
