@@ -30,7 +30,7 @@
             <div class="event-container">
                 <?php if ($result && $result->num_rows > 0): ?>
                 
-                    <a href="detalle_evento.php?id=<?php echo $row['register.php']; ?>">
+                    <a href="detalle_evento.php?id=<?php echo $row['id']; ?>">
                         <div class="presential-event-card">
                           <img class="presential-event-image" src="<?php echo $row['image']; ?>" alt="<?php echo $row['name']; ?>">
                             <div class="presential-event-info">
