@@ -1,34 +1,41 @@
 <?php
-// Incluye el archivo de configuración de la aplicación
-require_once "config.php";
+require_once "config.php"; 
 
 $old_password = $_POST['old_password'];
 $new_password = $_POST['new_password'];
 $repeat_password = $_POST['repeat_password'];
 
-if($password == $password_repeat){
-    $cons = "SELECT * FROM users WHERE email = '" . $_POST['email'] . "'";
-    $per = mysqli_query($conn, $cons);
+if ($new_password == $repeat_password) {
+    $user = $_SESSION['user'];
+    $email = $user['email'];
     
-    if(mysqli_num_rows($per) == 1){
-        header('Location: register.php?error=este%20gmail%20esta%20repetido');
-    }else{
-        $cad = "INSERT INTO users (id, gender_id, country_id, full_name, user_name, dni, email, birthdate, phone, photo, password, created_at, deleted_at) VALUES (NULL,'$gender','$country','$fullname','$username','$dni','$email','$birthdate','$phone',null,'$password',current_timestamp() ,current_timestamp())";
-        mysqli_query($conn, $cad);
+    $sql = "SELECT password FROM users WHERE email = '$email'";
+    $result = mysqli_query($conn, $sql);
 
-        header("Location: successful_registration.php");
+    if (mysqli_num_rows($result) === 1) {
+        $row = mysqli_fetch_assoc($result);
+        $db_password = $row['password'];
+
+        if ($old_password === $db_password) {
+            $update_sql = "UPDATE users SET password = '$new_password' WHERE email = '$email'";
+            $update_result = mysqli_query($conn, $update_sql);
+
+            if ($update_result) {
+                echo "¡Contraseña cambiada correctamente!";
+                header("Location: my_profile.php?success=Contraseña%20actualizada%20correctamente");
+            } else {
+                echo "Hubo un problema al cambiar la contraseña.";
+                header("Location: change_password.php?error=No%20se%20pudo%20actualizar%20la%20contraseña");
+            }
+        } else {
+            echo "La contraseña antigua no es correcta.";
+            header("Location: change_password.php?error=La%20contraseña%20anterior%20no%20es%20correcta");
+        }
+    } else {
+        echo "No se encontró el usuario.";
+        header("Location: change_password.php?error=Usuario%20no%20encontrado");
     }
-}
-else{
-    header("Location:register.php?error=La%20contraseña%20no%20es%20la%20misma");
-}
-if($new_password == $repeat_password){
-    $cad = "UPDATE users SET password='$new_password' WHERE password = '$old_password'";
-    mysqli_query($conn, $cad);
-
-    header("Location: my_profile.php");
-}
-else{
-    echo "el usuario NO existe";
-    header("Location: change_password.php?error=La%20contraseña%20no%20es%20la%20misma");
+} else {
+    echo "Las contraseñas nuevas no coinciden.";
+    header("Location: change_password.php?error=Las%20contraseñas%20no%20coinciden");
 }

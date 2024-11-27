@@ -89,7 +89,7 @@ if ($conn->connect_error) {
             <!-- Contraseña -->
             <p class="feature">Contraseña:</p>
             <div class="agrupp_p">
-                <p>******</p>
+                <p>**</p>
                 <a href="<?php echo APP_URL ?>../change_password.php">
                     <img src="<?php echo APP_URL ?>../views/icons/pencil.png" alt="Editar Contraseña">
                 </a>
