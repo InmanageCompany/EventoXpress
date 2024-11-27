@@ -26,9 +26,10 @@
          $result = $conn->query($sql);
         ?>
         <!-- Mostrar las tarjetas de eventos -->
-        <div class="event-container">
-            <?php if ($result && $result->num_rows > 0): ?>
-                <?php while($row = $result->fetch_assoc()): ?>
+         <?php while($row = $result->fetch_assoc()): ?>
+            <div class="event-container">
+                <?php if ($result && $result->num_rows > 0): ?>
+                
                     <a href="detalle_evento.php?id=<?php echo $row['id']; ?>">
                         <div class="presential-event-card">
                           <img class="presential-event-image" src="<?php echo $row['image']; ?>" alt="<?php echo $row['name']; ?>">
@@ -61,11 +62,12 @@
                             </div>
                         </div>
                     </a>
-                <?php endwhile; ?>
+                
             <?php else: ?>
                 <p>No hay eventos disponibles.</p>
             <?php endif; ?>
-        </div>
+            </div>
+        <?php endwhile; ?>
         <?php
         $conn->close();
         ?>
