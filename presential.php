@@ -6,4 +6,8 @@ $view = "presential.php";
 require_once "config.php";
 
 // Incluye el archivo de diseño de la vista
-require_once "views/layout.php";
+if(isset($_SESSION['user'])){
+    require_once "views/layout_user.php";
+}else{
+    require_once "views/layout.php";
+}

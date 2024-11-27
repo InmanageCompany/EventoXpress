@@ -6,4 +6,4 @@ $view = "form_eventS.php";
 require_once "config.php";
 
 // Incluye el archivo de diseño de la vista
-require_once "views/layout.php";
+require_once "views/layout_user.php";

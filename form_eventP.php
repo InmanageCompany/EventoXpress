@@ -14,4 +14,4 @@ $types = mysqli_fetch_all($result2, MYSQLI_ASSOC);
 $view = "form_eventP.php";
 
 // Incluye el archivo de diseño de la vista
-require_once "views/layout.php";
+require_once "views/layout_user.php";
