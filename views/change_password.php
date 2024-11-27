@@ -1,57 +1,3 @@
-<?php
-// Verificar si la sesión ya está iniciada antes de llamarla
-if (session_status() == PHP_SESSION_NONE) {
-    session_start();
-}
-
-// Verificar si el usuario está autenticado
-if (!isset($_SESSION['user'])) {
-    die('Error: Usuario no autenticado.');
-}
-
-// Conectar a la base de datos
-$conn = new mysqli('localhost', 'root', '', 'eventoxpress');
-
-// Verificar conexión
-if ($conn->connect_error) {
-    die('Error de conexión: ' . $conn->connect_error);
-}
-
-// Verificar si el formulario fue enviado
-if ($_SERVER['REQUEST_METHOD'] == 'POST') {
-    $user_id = $_SESSION['user']['id'];
-    $old_password = $_POST['old_password'];
-    $new_password = $_POST['new_password'];
-    $repeat_password = $_POST['repeat_password'];
-
-    // Verificar si la nueva contraseña y la repetida coinciden
-    if ($new_password !== $repeat_password) {
-        $error = "Las contraseñas no coinciden.";
-    } elseif (strlen($new_password) < 8 || !preg_match('/[A-Z]/', $new_password) || !preg_match('/[a-z]/', $new_password) || !preg_match('/[0-9]/', $new_password)) {
-        $error = "La nueva contraseña debe tener al menos 8 caracteres, con una mayúscula, una minúscula y un número.";
-    } else {
-        // Obtener la contraseña actual del usuario
-        $result = $conn->query("SELECT password FROM users WHERE id = $user_id");
-        $user = $result->fetch_assoc();
-
-        // Verificar si la contraseña actual es correcta
-        if (!password_verify($old_password, $user['password'])) {
-            $error = "La contraseña anterior es incorrecta.";
-        } else {
-            // Encriptar la nueva contraseña
-            $hashed_password = password_hash($new_password, PASSWORD_BCRYPT);
-
-            // Actualizar la contraseña en la base de datos
-            $conn->query("UPDATE users SET password = '$hashed_password' WHERE id = $user_id");
-
-            // Redirigir al perfil con un mensaje de éxito
-            header('Location: my_profile.php?success=2');
-            exit();
-        }
-    }
-}
-?>
-
 <main id="change_password">
     <div class="container">
         <div class="cover">
@@ -76,6 +22,3 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         </div>
     </div>
 </main>
-<?php
-$conn->close();
-?>

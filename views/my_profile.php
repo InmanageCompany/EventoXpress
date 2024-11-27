@@ -29,7 +29,7 @@ if ($conn->connect_error) {
                 <button type="submit" id="buttagrup">Mi perfil</button>
             </form>
             <form action="form_eventP.php">
-                <button type="submit" id="buttagrup2">Crear evento</button>
+                <button type="submit" id="buttagrup2">Mis eventos</button>
             </form>
             <form action="">
                 <button type="submit" id="buttagrup3">Favoritos</button>
@@ -89,7 +89,7 @@ if ($conn->connect_error) {
             <!-- Contraseña -->
             <p class="feature">Contraseña:</p>
             <div class="agrupp_p">
-                <p>**</p>
+                <p></p>
                 <a href="<?php echo APP_URL ?>../change_password.php">
                     <img src="<?php echo APP_URL ?>../views/icons/pencil.png" alt="Editar Contraseña">
                 </a>
